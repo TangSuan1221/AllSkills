@@ -1,0 +1,4426 @@
+# #-#-#-#-#  openscad-tmp.pot (OpenSCAD 2024.01.06)  #-#-#-#-#
+# Swedish translation for OpenSCAD.
+# Copyright (C) 2025 OpenSCAD
+# This file is distributed under the same license as the OpenSCAD package.
+# Daniel Nylander <github@danielnylander.se>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenSCAD\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-15 00:54+0100\n"
+"PO-Revision-Date: 2026-09-05 00:00+0000\n"
+"Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
+"Language-Team: sv\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:102
+#: src/gui/AboutDialog.h:22
+msgid "About PythonSCAD"
+msgstr "Om PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:104
+msgid ""
+"<html><head/><body>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Script-based 3D modeling app with Python support</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+msgstr ""
+"<html><head/><body>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: green;\">OpenSCAD</span></p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Programmerarens solida 3D CAD-modellerare</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:111
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:110
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:186
+msgid "OK"
+msgstr "OK"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:275
+msgid "Animate"
+msgstr "Animera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:276
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:278
+msgid "Toggle animation pause/unpause"
+msgstr "Växla mellan paus och uppspelning för animering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:280
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:282
+msgid "Move to beginning (first frame)"
+msgstr "Flytta till början (första bildrutan)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:284
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:286
+msgid "Step one frame back"
+msgstr "Gå en bildruta bakåt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:288
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:290
+msgid "Step one frame forward"
+msgstr "Gå en bildruta framåt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:292
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:294
+msgid "Move to end (last frame)"
+msgstr "Hoppa till slutet (sista bildrutan)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:296
+msgid "Time:"
+msgstr "Tid:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:297
+msgid "FPS:"
+msgstr "Bildfrekvens:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:298
+msgid "Steps:"
+msgstr "Steg:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:299
+msgid "Dump Pictures"
+msgstr "Dumpning av bilder"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:852
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:362
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:214
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2613
+msgid "Preferences"
+msgstr "Inställningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:853
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:854
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:858
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:862
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:864
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:866
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:868
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:870
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:881
+msgid "Trim"
+msgstr "Trim"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:855
+msgid "Reset Trim"
+msgstr "Återställ trim"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:856
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:859
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:860
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:861
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:863
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:865
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:867
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:869
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:880
+msgid "DeadZone"
+msgstr "Dödzon"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:857
+msgid "Auto Trim Axes"
+msgstr "Automatisk trim av axlar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:871
+msgid "Axis 2"
+msgstr "Axel 2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:872
+msgid "Axis 0"
+msgstr "Axel 0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:873
+msgid "Axis 3"
+msgstr "Axel 3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:874
+msgid "Axis 6"
+msgstr "Axel 6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:875
+msgid "Axis 8"
+msgstr "Axel 8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:876
+msgid "Axis 7"
+msgstr "Axel 7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:877
+msgid "Axis 5"
+msgstr "Axel 5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:878
+msgid "Axis 1"
+msgstr "Axel 1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:879
+msgid "Axis 4"
+msgstr "Axel 4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:882
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:279
+msgid "Rotation"
+msgstr "Rotation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:883
+msgid "Zoom"
+msgstr "Zooma"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:884
+msgid "X"
+msgstr "X"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:885
+msgid "Gain"
+msgstr "Ökning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:886
+msgid "Y"
+msgstr "Y"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:887
+msgid "Z"
+msgstr "Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:888
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:280
+msgid "Translation"
+msgstr "Översättning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:889
+msgid "ViewPort rel.<br/>Translation"
+msgstr "ViewPort rel.<br/>översättning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:890
+msgid "ViewPort rel.<br />Rotation"
+msgstr "ViewPort rel.<br />rotation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:891
+msgid "Axis Setup:"
+msgstr "Inställning av axel:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:892
+msgid "<b>Driver selection:</b> <i>(changes require restarting PythonSCAD)</i>"
+msgstr ""
+"<b>Val av drivrutin:</b> <i>(ändringar kräver omstart av PythonSCAD)</i>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:893
+msgid "SpaceNav"
+msgstr "SpaceNav"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:894
+msgid "HIDAPI"
+msgstr "HIDAPI"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:895
+msgid "QGamepad"
+msgstr "QGamepad"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:896
+msgid "Joystick"
+msgstr "Styrspak"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:897
+msgid "DBus"
+msgstr "DBus"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:898
+msgid "Axes Mapping:"
+msgstr "Axelmappning:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:899
+msgid "Status:"
+msgstr "Status:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:900
+msgid "TextLabel"
+msgstr "TextLabel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:901
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2617
+msgid "Update"
+msgstr "Uppdatera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:363
+msgid "Button 19"
+msgstr "Knapp 19"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:364
+msgid "Button 5"
+msgstr "Knapp 5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:365
+msgid "Button 14"
+msgstr "Knapp 14"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:366
+msgid "Button 7"
+msgstr "Knapp 7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:367
+msgid "Button 16"
+msgstr "Knapp 16"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:368
+msgid "Button 20"
+msgstr "Knapp 20"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:369
+msgid "Button 1"
+msgstr "Knapp 1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:370
+msgid "Button 21"
+msgstr "Knapp 21"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:371
+msgid "Button 18"
+msgstr "Knapp 18"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:372
+msgid "Button 0"
+msgstr "Knapp 0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:373
+msgid "Button 4"
+msgstr "Knapp 4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:374
+msgid "Button 10"
+msgstr "Knapp 10"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:375
+msgid "Button 6"
+msgstr "Knapp 6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:376
+msgid "Button 8"
+msgstr "Knapp 8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:377
+msgid "Button 15"
+msgstr "Knapp 15"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:378
+msgid "Button 11"
+msgstr "Knapp 11"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:379
+msgid "Button 3"
+msgstr "Knapp 3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:380
+msgid "Button 23"
+msgstr "Knapp 23"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:381
+msgid "Button 9"
+msgstr "Knapp 9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:382
+msgid "Button 2"
+msgstr "Knapp 2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:383
+msgid "Button 13"
+msgstr "Knapp 13"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:384
+msgid "Button 12"
+msgstr "Knapp 12"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:385
+msgid "Button 17"
+msgstr "Knapp 17"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:386
+msgid "Button 22"
+msgstr "Knapp 22"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:194
+msgid "AI Chat"
+msgstr "AI-chatt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:195
+#: src/gui/ai/ChatWidget.cc:138
+msgid "AI Assistant"
+msgstr "AI-assistent"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:197
+msgid "Chat options"
+msgstr "Chattalternativ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:199
+msgid "☰"
+msgstr "☰"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:201
+#: src/gui/ai/ChatWidget.cc:140
+msgid "Clear chat history"
+msgstr "Rensa chatthistorik"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:203
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:42
+#: src/gui/ai/ChatWidget.cc:139
+msgid "Clear"
+msgstr "Töm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:204
+#: src/gui/ai/ChatWidget.cc:141 src/gui/ai/ChatWidget.cc:630
+msgid "Send"
+msgstr "Skicka"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:206
+msgid "Grab active 3D viewport frame and camera metadata"
+msgstr "Fånga aktiv 3D-vyruta och kamerametadata"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:208
+msgid "Analyze Screen"
+msgstr "Analysera skärm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:210
+msgid "Attach local image file"
+msgstr "Bifoga lokal bildfil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:212
+#: src/gui/ai/ChatWidget.cc:508
+msgid "Attach Image"
+msgstr "Bifoga bild"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:214
+msgid ""
+"Agentic mode: allow the AI to call tools in multiple automatic turns per "
+"request"
+msgstr ""
+"Agentiskt läge: låt AI anropa verktyg i flera automatiska steg per begäran"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:216
+msgid "Agentic"
+msgstr "Agentisk"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:399
+msgid "Color List"
+msgstr "Färglista"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:400
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:402
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:404
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:406
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:292
+msgid "Reset Sample Text"
+msgstr "Återställ exempeltext"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:408
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:410
+msgid "Copy Color Name"
+msgstr "Kopiera färgnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:412
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:414
+msgid "Copy Color RGB"
+msgstr "Kopiera färgens RGB-värde"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:416
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:305
+msgid "Filter"
+msgstr "Filtrera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:417
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:446
+msgid "Color name"
+msgstr "Färgnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:418
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:309
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2675
+#: src/core/Settings.cc:161 src/core/Settings.cc:519
+msgid "Fixed"
+msgstr "Fast"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:419
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:310
+#: src/core/Settings.cc:520
+msgid "Wildcard"
+msgstr "Jokertecken"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:420
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:311
+#: src/core/Settings.cc:521
+msgid "RegExp"
+msgstr "Reguljärt uttryck"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:422
+msgid "Sort order"
+msgstr "Sorteringsordning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:423
+msgid "Ascending"
+msgstr "Stigande"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:424
+msgid "Descending"
+msgstr "Fallande"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:425
+msgid "Alphabetically"
+msgstr "Alfabetiskt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:426
+#: src/core/Settings.cc:531
+msgid "By color"
+msgstr "Efter färg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:427
+#: src/core/Settings.cc:532
+msgid "By color warmth"
+msgstr "Efter färgtemperatur"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:428
+#: src/core/Settings.cc:533
+msgid "By lightness"
+msgstr "Efter ljushet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:430
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:316
+msgid "Selection"
+msgstr "Markering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:433
+msgid "Reset background color"
+msgstr "Återställ bakgrundsfärg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:435
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:439
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:451
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:455
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:476
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:477
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:513
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:620
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:621
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:627
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:628
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:631
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:209
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:210
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:216
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:217
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:220
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:177
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2751
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2758
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2816
+msgid "..."
+msgstr "…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:437
+msgid "Select background color"
+msgstr "Välj bakgrundsfärg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:440
+msgid "Color RGB"
+msgstr "Färgens RGB-värde"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:441
+msgid "As Foreground"
+msgstr "Som förgrund"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:442
+msgid "As Background"
+msgstr "Som bakgrund"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:443
+msgid "R:"
+msgstr "R:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:444
+msgid "G:"
+msgstr "G:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:445
+msgid "B:"
+msgstr "B:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:449
+msgid "Reset foreground color"
+msgstr "Återställ förgrundsfärg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:453
+msgid "Select foreground color"
+msgstr "Välj förgrundsfärg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:44
+msgid "Clear console"
+msgstr "Töm konsol"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:46
+#: src/gui/TabManager.cc:2186
+msgid "Save As..."
+msgstr "Spara som..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:48
+msgid "Save console content to file"
+msgstr "Spara konsolens innehåll i en fil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:92
+msgid "Error Log"
+msgstr "Fellogg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:93
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:267
+msgid "RowSelected"
+msgstr "RowSelected"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:95
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:269
+msgid "Return"
+msgstr "Tillbaka"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:98
+msgid "double click to jump to file and line"
+msgstr "dubbelklicka för att hoppa till fil och rad"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:100
+msgid "&Show"
+msgstr "V&isa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:101
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:306
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1396
+msgid "All"
+msgstr "Alla"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:102
+msgid "ERROR"
+msgstr "FEL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:103
+msgid "WARNING"
+msgstr "VARNING"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:104
+msgid "UI-WARNING"
+msgstr "GRÄNSSNITTSVARNING"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:105
+msgid "FONT-WARNING"
+msgstr "TYPSNITTSVARNING"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:106
+msgid "EXPORT-WARNING"
+msgstr "EXPORTVARNING"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:107
+msgid "EXPORT-ERROR"
+msgstr "EXPORTFEL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:108
+msgid "DEPRECATED"
+msgstr "FÖRÅLDRAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:457
+msgid "Export 3MF Options"
+msgstr "Alternativ för 3MF-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:459
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:552
+msgid ""
+"<html><head/><body><p>Set the PDF page (paper) size.  </p></body></html>"
+msgstr ""
+"<html><head/><body><p>Ställ in PDF-sidans (papperets) storlek.  </p></body></"
+"html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:461
+msgid "Unit"
+msgstr "Enhet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:462
+#: src/core/Settings.cc:454
+msgid "Micron"
+msgstr "Mikrometer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:463
+msgid "Millimeter (default)"
+msgstr "Millimeter (standard)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:464
+#: src/core/Settings.cc:456
+msgid "Centimeter"
+msgstr "Centimeter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:465
+#: src/core/Settings.cc:457
+msgid "Meter"
+msgstr "Meter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:466
+#: src/core/Settings.cc:458
+msgid "Inch"
+msgstr "Tum"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:467
+msgid "Foot"
+msgstr "Fot"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:471
+msgid "Colors"
+msgstr "Färger"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:472
+msgid "Use colors from model and color scheme"
+msgstr "Använd färger från modellen och färgschemat"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:473
+#: src/core/Settings.cc:447
+msgid "No colors"
+msgstr "Inga färger"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:474
+msgid "Use selected color for all objects"
+msgstr "Använd vald färg för alla objekt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:478
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:563
+msgid "Meta data"
+msgstr "Metadata"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:479
+msgid ""
+"The fields Title, Application and CreationDate are always filled in the "
+"exported file when meta data is enabled."
+msgstr ""
+"Fälten Titel, Program och Skapandedatum fylls alltid i den exporterade filen "
+"när metadata är aktiverade."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:481
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:572
+msgid "A copyright associated with this document"
+msgstr "En upphovsrätt som är kopplad till detta dokument"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:483
+msgid "Copyright"
+msgstr "Upphovsrätt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:484
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:569
+msgid "Title, leave empty to use the file name"
+msgstr "Titel, lämna tomt för att använda filnamnet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:485
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:100
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:101
+msgid "Description"
+msgstr "Beskrivning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:486
+msgid "Designer"
+msgstr "Konstruktör"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:487
+msgid "License terms"
+msgstr "Licensvillkor"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:489
+msgid "An industry rating associated with this document"
+msgstr "En branschklassificering som är kopplad till detta dokument"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:494
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:576
+msgid "A name for a designer of this document"
+msgstr "Namnet på dokumentets konstruktör"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:498
+msgid "Rating"
+msgstr "Klassificering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:500
+msgid "License information associated with this document"
+msgstr "Licensinformation som är kopplad till detta dokument"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:504
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:566
+msgid "A description of the document"
+msgstr "En beskrivning av dokumentet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:507
+msgid "Format"
+msgstr "Format"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:508
+msgid "Decimal precision"
+msgstr "Decimalprecision"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:509
+msgid "Export colors as"
+msgstr "Exportera färger som"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:511
+msgid "Reset value to the default decimal precision value."
+msgstr "Återställ värdet till standardvärdet för decimalprecision."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:514
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:632
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:184
+msgid "Always show dialog"
+msgstr "Visa alltid dialogrutan"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:515
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:189
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:633
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:221
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:109
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:185
+#: src/gui/MainWindow.cc:3723 src/gui/MainWindow.cc:3756
+#: src/gui/MainWindow.cc:3817 src/gui/UnsavedChangesDialog.cc:60
+#: src/openscad_gui.cc:196 src/openscad_gui.cc:871
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:516
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:190
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:634
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:222
+#: src/gui/MainWindow.cc:3714 src/gui/MainWindow.cc:3747
+#: src/gui/MainWindow.cc:3783 src/gui/MainWindow.cc:3804
+#: src/gui/MainWindow.cc:3836 src/gui/MainWindow.cc:3843
+#: src/gui/MainWindow.cc:4157 src/gui/MainWindow.cc:4298
+#: src/gui/MainWindow.cc:4302 src/gui/MainWindow.cc:4326
+#: src/gui/MainWindow.cc:4341 src/gui/MainWindow.cc:4356
+msgid "Export"
+msgstr "E&xportera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:179
+msgid "Export GCODE Options"
+msgstr "Alternativ för GCODE-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:180
+msgid "Laser Power and Speed"
+msgstr "Lasereffekt och hastighet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:181
+msgid "Laser Speed:"
+msgstr "Laserhastighet:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:182
+msgid "Laser Power:"
+msgstr "Lasereffekt:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:183
+msgid "Laser Mode:"
+msgstr "Laserläge:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:184
+msgid "Constant Power"
+msgstr "Konstant effekt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:185
+msgid "Dynamic Power"
+msgstr "Dynamisk effekt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:187
+msgid "Init Code:"
+msgstr "Startkod:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:188
+msgid "Exit Code:"
+msgstr "Avslutningskod:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:550
+msgid "Export PDF Options"
+msgstr "Alternativ för PDF-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:554
+msgid "Page Size"
+msgstr "Sidstorlek"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:555
+#: src/core/Settings.cc:399
+msgid "A6 (105 x 148 mm)"
+msgstr "A6 (105 × 148 mm)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:556
+#: src/core/Settings.cc:400
+msgid "A5 (148 x 210 mm)"
+msgstr "A5 (148 × 210 mm)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:557
+#: src/core/Settings.cc:401
+msgid "A4 (210x297 mm)"
+msgstr "A4 (210x297 mm)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:558
+#: src/core/Settings.cc:402
+msgid "A3 (297x420 mm)"
+msgstr "A3 (297x420 mm)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:559
+#: src/core/Settings.cc:403
+msgid "Letter (8.5x11 in)"
+msgstr "Brev (8,5x11 tum)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:560
+#: src/core/Settings.cc:404
+msgid "Legal (8.5x14 in)"
+msgstr "Legal (8,5x14 tum)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:561
+#: src/core/Settings.cc:405
+msgid "Tabloid (11x17 in)"
+msgstr "Tabloidformat (11x17 tum)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:564
+msgid ""
+"The fields Title, Creator and CreateDate are always filled in the exported "
+"file when meta data is enabled."
+msgstr ""
+"Fälten Titel, Skapare och Skapandedatum fylls alltid i den exporterade filen "
+"när metadata är aktiverade."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:570
+msgid "Subject"
+msgstr "Ämne"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:574
+msgid "Keywords"
+msgstr "Nyckelord"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:579
+msgid "Author"
+msgstr "Författare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:582
+msgid ""
+"<html><head/><body><p>Set the direction of the largest page dimension.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Ställ in riktningen för den största siddimensionen.</"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:584
+msgid "Page Orientation"
+msgstr "Sidorientering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:585
+#: src/core/Settings.cc:409
+msgid "Portrait (Vertical)"
+msgstr "Stående (vertikal)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:587
+#: src/core/Settings.cc:410
+msgid "Landscape (Horizontal)"
+msgstr "Liggande (horisontell)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:589
+msgid ""
+"<html><head/><body><p>Determine best orientation based on maximum geometry "
+"dimension.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Bestäm bästa orientering baserat på maximal "
+"geometridimension.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:591
+#: src/core/Settings.cc:411
+msgid "Auto"
+msgstr "Automatisk"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:592
+msgid "Annotations"
+msgstr "Anteckningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:594
+msgid ""
+"<html><head/><body><p>Include design filename on page.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Inkludera designens filnamn på sidan.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:596
+msgid "Show Design Filename"
+msgstr "Visa designens filnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:598
+msgid ""
+"<html><head/><body><p>Include rulers on page to confirm 1:1 printing scale.</"
+"p></body></html>"
+msgstr ""
+"<html><head/><body><p>Inkludera linjaler på sidan för att bekräfta "
+"tryckskalan 1:1.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:600
+msgid "Show Scale"
+msgstr "Visa skala"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:602
+msgid ""
+"<html><head/><body><p>Include a grid of the selected size on the page.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Inkludera ett rutnät av den valda storleken på sidan.</"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:604
+msgid "Show Grid"
+msgstr "Visa rutnät"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:605
+msgid "2mm"
+msgstr "2 mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:606
+msgid "2.5mm"
+msgstr "2.5 mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:607
+msgid "4mm"
+msgstr "4 mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:608
+msgid "5mm"
+msgstr "5 mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:609
+msgid "10mm"
+msgstr "10 mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:611
+msgid ""
+"<html><head/><body><p>Include text describing usage of scale.</p></body></"
+"html>"
+msgstr ""
+"<html><head/><body><p>Inkludera text som beskriver användningen av skalan.</"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:613
+msgid "Show Scale Usage"
+msgstr "Visa skalanvändning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:614
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:203
+msgid "Fill and Stroke"
+msgstr "Fyllning och kontur"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:616
+msgid ""
+"<html><head/><body><p>Enable filling of exported geometry with a color.</p></"
+"body></html>"
+msgstr "<html><head/><body><p>Aktivera färgfyllning av exporterad geometri.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:618
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:207
+msgid "Fill Geometry"
+msgstr "Fyll geometri"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:623
+msgid ""
+"<html><head/><body><p>Enable outline stroke for exported geometry.</p></"
+"body></html>"
+msgstr "<html><head/><body><p>Aktivera konturlinje för exporterad geometri.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:625
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:214
+msgid "Stroke Outline"
+msgstr "Rita kontur"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:629
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:218
+msgid "Stroke Width:"
+msgstr "Linjebredd:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:630
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:219
+msgid " mm"
+msgstr " mm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:202
+msgid "Export SVG Options"
+msgstr "Alternativ för SVG-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:205
+msgid "Enable filling of exported geometry with a color."
+msgstr "Aktivera färgfyllning av exporterad geometri."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:212
+msgid "Enable outline stroke for exported geometry."
+msgstr "Aktivera konturlinje för exporterad geometri."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:291
+msgid "Font List"
+msgstr "Teckensnittslista"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:293
+msgid "Open Font Folder"
+msgstr "Öppna teckensnittsmapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:294
+msgid "Copy Font Folder"
+msgstr "Kopiera teckensnittsmapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:295
+msgid "Copy Full Path to Font"
+msgstr "Kopiera fullständig sökväg till teckensnitt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:296
+msgid "Copy Font Style"
+msgstr "Kopiera teckensnittsstil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:297
+msgid "Copy Font Name"
+msgstr "Kopiera teckensnittsnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:298
+msgid "Show Font Name"
+msgstr "Visa teckensnittsnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:299
+msgid "Show Styled Font Name"
+msgstr "Visa formaterat teckensnittsnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:300
+msgid "Show Font Style"
+msgstr "Visa teckensnittsstil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:301
+msgid "Show Sample Text"
+msgstr "Visa exempeltext"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:302
+msgid "ShowFileName"
+msgstr "Visa filnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:303
+msgid "Show File Path"
+msgstr "Visa filsökväg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:304
+msgid "Reset Columns"
+msgstr "Återställ kolumner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:307
+msgid "Any"
+msgstr "Alla"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:313
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:317
+#: src/gui/FontList.cc:402
+msgid "Font name"
+msgstr "Teckensnittsnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:314
+#: src/gui/FontList.cc:406
+msgid "Sample text"
+msgstr "Exempeltext"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:315
+msgid "Chars"
+msgstr "Tecken"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:318
+msgid "Font path"
+msgstr "Teckensnittssökväg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:319
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2674
+msgid "Style"
+msgstr "Stil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:293
+msgid "Welcome to PythonSCAD"
+msgstr "Välkommen till PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:294
+msgid "New"
+msgstr "Ny"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:295
+msgid "Open"
+msgstr "Öppna"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:296
+msgid "Help"
+msgstr "Hjälp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:297
+msgid "Recents"
+msgstr "Tidigare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:298
+msgid "Open Recent"
+msgstr "Öppna tidigare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:299
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:301
+msgid "Examples"
+msgstr "Exempel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:302
+msgid "Open Example"
+msgstr "Öppna exempel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:304
+msgid ""
+"<html><head/><body>\n"
+"\t\t<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Script-based 3D modeling app with Python support</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+msgstr "<html><head/><body>\n\t\t<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: 2em;\">Skriptbaserat 3D-modelleringsprogram med Python-stöd</p>\n</body></html>\n\n\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:311
+msgid "Don't show again"
+msgstr "Visa inte igen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:312
+msgid "Version"
+msgstr "Version"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:75
+msgid "Lib & Build Info"
+msgstr "Lib & Build-information"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:76
+msgid "PythonSCAD Detailed Library and Build Information"
+msgstr "PythonSCAD Detaljerad biblioteks- och bygginformation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:77
+msgid "&OK"
+msgstr "&Ok"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LoadShareDesignDialog.h:62
+msgid "Loading a shared Design from pythonscad.org"
+msgstr "Läser in en delad design från pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LoadShareDesignDialog.h:63
+msgid "Select Design"
+msgstr "Välj design"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1065
+#: src/gui/MainWindow.cc:5432
+msgid "Welcome..."
+msgstr "Välkommen..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1066
+msgid "&New File"
+msgstr "&Ny fil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1068
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1070
+msgid "New &Window"
+msgstr "Nytt fönster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1071
+msgid "&Open File..."
+msgstr "Ö&ppna fil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1073
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1075
+msgid "Open in New Windo&w"
+msgstr "Öppna i nytt fönster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1076
+msgid "&Save"
+msgstr "&Spara"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1078
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1080
+msgid "Save &As..."
+msgstr "Spara s&om…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1082
+msgid "Ctrl+Shift+S"
+msgstr "Ctrl+Shift+S"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1084
+msgid "Save a C&opy..."
+msgstr "Spara en kopia"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1085
+msgid "S&ave All"
+msgstr "Spara alla"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1086
+msgid "&Reload"
+msgstr "Uppdat&era"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1088
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1090
+#: src/gui/MainWindow.cc:5433
+msgid "Close &Window"
+msgstr "Stäng &fönster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1092
+msgid "Alt+F4"
+msgstr "Alt+F4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1094
+msgid "&Quit"
+msgstr "A&vsluta"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1096
+msgid "Ctrl+Q"
+msgstr "Ctrl+Q"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1098
+msgid "&Undo"
+msgstr "Å&ngra"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1100
+msgid "Ctrl+Z"
+msgstr "Ctrl+Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1102
+msgid "&Redo"
+msgstr "&Gör om"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1104
+msgid "Ctrl+Shift+Z"
+msgstr "Ctrl+Shift+Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1107
+msgid "Ctrl+Y"
+msgstr "Ctrl+Y"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1109
+msgid "Cu&t"
+msgstr "Klipp &ut"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1111
+msgid "Ctrl+X"
+msgstr "Ctrl+X"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1113
+msgid "&Copy"
+msgstr "&Kopiera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1115
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1117
+msgid "&Paste"
+msgstr "Klistra &in"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1119
+msgid "Ctrl+V"
+msgstr "Ctrl+V"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1121
+msgid "&Indent"
+msgstr "&Indrag"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1123
+msgid "Ctrl+I"
+msgstr "Ctrl+I"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1125
+msgid "C&omment"
+msgstr "K&ommentar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1127
+msgid "Ctrl+D"
+msgstr "Ctrl+D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1129
+msgid "Unco&mment"
+msgstr "Ta bort kommenta&r"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1131
+msgid "Ctrl+Shift+D"
+msgstr "Ctrl+Shift+D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1133
+msgid "Mo&ve Line Up"
+msgstr "Flytta rad &uppåt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1135
+msgid "Ctrl+Alt+Up"
+msgstr "Ctrl+Alt+Up"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1137
+msgid "Mo&ve Line Down"
+msgstr "Flytta rad &nedåt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1139
+msgid "Ctrl+Alt+Down"
+msgstr "Ctrl+Alt+Down"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1141
+msgid "Show &Next Tab"
+msgstr "Visa nästa flik"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1143
+msgid "Ctrl+Tab"
+msgstr "Ctrl+Tab"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1145
+msgid "Show P&revious Tab"
+msgstr "Visa föregående flik"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1147
+msgid "Ctrl+Shift+Tab"
+msgstr "Ctrl+Shift+Tab"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1149
+msgid "Copy Viewport Ima&ge"
+msgstr "Kopiera vyfältets &bild"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1151
+msgid "Ctrl+Shift+C"
+msgstr "Ctrl+Shift+C"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1153
+msgid "Copy Viewport Transl&ation"
+msgstr "Kopiera vyfältets &förskjutning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1155
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1157
+msgid "Cop&y Viewport Rotation"
+msgstr "Kopiera vyfältets r&otation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1158
+msgid "Copy Vie&wport Distance"
+msgstr "Kopiera vy&fältets avstånd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1159
+msgid "Copy Vie&wport FOV"
+msgstr "Kopiera vyfältets s&ynfält"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1160
+msgid "Increase Font &Size"
+msgstr "Öka typsnittets s&torlek"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1162
+msgid "Ctrl++"
+msgstr "Ctrl + +"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1164
+msgid "Decrease Font Si&ze"
+msgstr "Minska typsnittets stor&lek"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1166
+msgid "Ctrl+-"
+msgstr "Ctrl+-"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1168
+msgid "&Reload and Preview"
+msgstr "&Uppdatera och förhandsvisa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1170
+msgid "F4"
+msgstr "F4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1172
+msgid "&Preview"
+msgstr "&Förhandsvisning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1174
+msgid "F5"
+msgstr "F5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1176
+msgid "R&ender"
+msgstr "R&endera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1178
+msgid "F6"
+msgstr "F6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1180
+msgid "&3D Print"
+msgstr "&3D-utskrift"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1182
+msgid "F8"
+msgstr "F8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1184
+msgid "Measure &Distance"
+msgstr "Mät &avstånd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1186
+msgid "D"
+msgstr "D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1188
+msgid "Measure &Angle"
+msgstr "Mät &vinkel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1190
+msgid "A"
+msgstr "A"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1192
+msgid "Find Handle"
+msgstr "Hitta handtag"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1193
+msgid "&Share Design"
+msgstr "&Dela design"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1194
+msgid "&Load shared Design"
+msgstr "&Läs in delad design"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1195
+msgid "&Check Validity"
+msgstr "&Kontrollera giltighet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1196
+msgid "Display A&ST"
+msgstr "Visa A&ST..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1197
+msgid "Display Python conversion"
+msgstr "Visa Python-konvertering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1198
+msgid "Display CSG &Tree"
+msgstr "Visa CSG-&träd..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1199
+msgid "Display CSG Pr&oducts"
+msgstr "Visa CSG-pr&odukter..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1200
+#: src/gui/MainWindow.cc:4073
+msgid "&Export..."
+msgstr "&Exportera..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1202
+msgid "F7"
+msgstr "F7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1204
+msgid "Export &as..."
+msgstr "Exportera &som..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1206
+msgid "Ctrl+F7"
+msgstr "Ctrl+F7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1208
+msgid "Export as &STL (binary)..."
+msgstr "Exportera som &STL (binär)…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1209
+msgid "Export as &STL (ascii)..."
+msgstr "Exportera som &STL (ASCII)…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1210
+msgid "Export as &OBJ..."
+msgstr "Exportera som &OBJ..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1211
+msgid "Export as &POV..."
+msgstr "Exportera som &POV…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1212
+msgid "Export as &OFF..."
+msgstr "Exportera som O&FF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1213
+msgid "Export as &WRL..."
+msgstr "Exportera som &WRL..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1214
+msgid "Export as &Foldable PS..."
+msgstr "Exportera som &vikbar PS..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1215
+msgid "Export as &Step..."
+msgstr "Exportera som &STEP..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1216
+msgid "Export as &GCode..."
+msgstr "Exportera som &GCode..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1217
+msgid "P&review"
+msgstr "Förhandsvisa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1219
+msgid "F9"
+msgstr "F9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1221
+msgid "T&hrown Together"
+msgstr "Kastade tillsammans"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1223
+msgid "F12"
+msgstr "F12"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1225
+msgid "&Show Edges"
+msgstr "Visa kanter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1227
+msgid "Ctrl+1"
+msgstr "Ctrl+1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1229
+msgid "Show A&xes"
+msgstr "Visa axlar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1231
+msgid "Ctrl+2"
+msgstr "Ctrl+2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1233
+msgid "Show &Crosshairs"
+msgstr "Visa hårkors"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1235
+msgid "Ctrl+3"
+msgstr "Ctrl+3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1237
+msgid "Show Scale &Markers"
+msgstr "Visa skalmarkeringar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1238
+msgid "&Top"
+msgstr "&Topp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1240
+msgid "Ctrl+4"
+msgstr "Ctrl+4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1242
+msgid "&Bottom"
+msgstr "&Botten"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1244
+msgid "Ctrl+5"
+msgstr "Ctrl+5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1246
+msgid "&Left"
+msgstr "&Vänster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1248
+msgid "Ctrl+6"
+msgstr "Ctrl+6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1250
+msgid "&Right"
+msgstr "&Höger"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1252
+msgid "Ctrl+7"
+msgstr "Ctrl+7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1254
+msgid "&Front"
+msgstr "&Fram"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1256
+msgid "Ctrl+8"
+msgstr "Ctrl+8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1258
+msgid "Bac&k"
+msgstr "&Bak"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1260
+msgid "Ctrl+9"
+msgstr "Ctrl+9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1262
+msgid "&Diagonal"
+msgstr "&Diagonal"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1264
+msgid "Ctrl+0"
+msgstr "Ctrl+0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1266
+msgid "Ce&nter"
+msgstr "Ce&nter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1268
+msgid "Ctrl+Shift+0"
+msgstr "Ctrl+Shift+0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1270
+msgid "&Perspective"
+msgstr "&Perspektiv"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1271
+msgid "&Orthogonal"
+msgstr "&Ortogonal"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1272
+msgid "&About"
+msgstr "&Om"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1273
+msgid "&Documentation"
+msgstr "&Dokumentation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1274
+msgid "&Offline Documentation"
+msgstr "&Offline-dokumentation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1275
+msgid "&Offline Cheat Sheet"
+msgstr "&Offline-fusklapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1276
+msgid "Clear Recent"
+msgstr "Töm tidigare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1277
+msgid "Export as &DXF..."
+msgstr "Exportera som &DXF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1278
+msgid "&Trust Current Design"
+msgstr "&Lita på aktuell design"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1280
+msgid "Toggle trust for the active saved Python design"
+msgstr "Växla tillit för den aktiva sparade Python-designen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1282
+msgid "&Revoke Trust for All Python Designs..."
+msgstr "&Återkalla tillit för alla Python-designer..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1284
+msgid "Revoke trust for all Python designs and clear the trust store"
+msgstr "Återkalla tillit för alla Python-designer och töm tillitslagret"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1286
+msgid "&Close"
+msgstr "S&täng"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1288
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1290
+msgid "&Preferences"
+msgstr "&Inställningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1291
+msgid "&Find..."
+msgstr "&Sök..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1293
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1295
+msgid "Fin&d and Replace..."
+msgstr "Sök och &ersätt..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1297
+msgid "Ctrl+Alt+F"
+msgstr "Ctrl+Alt+F"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1299
+msgid "Find Ne&xt"
+msgstr "Hitta &nästa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1301
+msgid "Ctrl+G"
+msgstr "Ctrl+G"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1303
+msgid "Find Pre&vious"
+msgstr "Hitta &föregående"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1305
+msgid "Ctrl+Shift+G"
+msgstr "Ctrl+Shift+G"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1307
+msgid "Use Se&lection for Find"
+msgstr "Använd ma&rkering för att söka"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1309
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1311
+msgid "J&ump to Next Error"
+msgstr "Hoppa till nästa fel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1313
+msgid "Ctrl+Alt+E"
+msgstr "Ctrl+Alt+E"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1315
+msgid "&Flush Caches"
+msgstr "&Töm cache"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1316
+msgid "&PythonSCAD Homepage"
+msgstr "Webbsidan för &PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1317
+msgid "&Automatic Reload and Preview"
+msgstr "&Automatisk uppdatering och förhandsvisning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1318
+msgid "Export as &Image..."
+msgstr "Exportera som &bild..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1319
+msgid "Export as &CSG..."
+msgstr "Exportera som &CSG..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1320
+msgid "&Library Info"
+msgstr "&Biblioteksinfo"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1321
+msgid "Report issue..."
+msgstr "Rapportera problem..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1322
+msgid "Show &Library Folder"
+msgstr "Visa &biblioteksmapp..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1323
+msgid "Show Backup Files"
+msgstr "Visa säkerhetskopior"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1324
+msgid "Reset &View"
+msgstr "Återställ vy"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1325
+msgid "Export as S&VG..."
+msgstr "Exportera som S&VG..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1326
+msgid "Export as &3MF..."
+msgstr "Exportera som &3MF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1327
+msgid "Zoom &In"
+msgstr "Zooma in"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1329
+msgid "Ctrl+]"
+msgstr "Ctrl+]"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1331
+msgid "&Zoom Out"
+msgstr "Zooma ut"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1333
+msgid "Ctrl+["
+msgstr "Ctrl+["
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1335
+msgid "View &All"
+msgstr "Visa alla"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1337
+msgid "Ctrl+Shift+V"
+msgstr "Ctrl+Shift+V"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1339
+msgid "Conv&ert Tabs to Spaces"
+msgstr "Konvertera &tabbar till blanksteg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1340
+msgid "&Toggle Bookmark"
+msgstr "Växla bokmärke"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1342
+msgid "Ctrl+F2"
+msgstr "Ctrl+F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1344
+msgid "Jump to Next &Bookmark"
+msgstr "Hoppa till nästa bokmärke"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1346
+msgid "F2"
+msgstr "F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1348
+msgid "Jump to &Previous Bookmark"
+msgstr "Hoppa till föregående bokmärke"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1350
+msgid "Shift+F2"
+msgstr "Skift+F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1352
+msgid "&Full Screen"
+msgstr "&Helskärm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1354
+msgid "F11"
+msgstr "F11"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1356
+msgid "&Hide Editor Toolbar"
+msgstr "Dölj redigeringsverktygsfält"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1357
+msgid "U&nindent"
+msgstr "Återställ indra&g"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1359
+msgid "Ctrl+Shift+I"
+msgstr "Ctrl+Shift+I"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1361
+msgid "&Cheat Sheet"
+msgstr "&Fusklapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1362
+msgid "&Python Cheat Sheet"
+msgstr "&Fusklapp för Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1363
+msgid "Export as PDF..."
+msgstr "Exportera som PDF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1364
+msgid "Hide &3D View Toolbar"
+msgstr "Dölj verktygsfält för 3D-vy"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1365
+msgid "&Next Window\tCtrl+K"
+msgstr "&Nästa fönster\tCtrl+K"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1366
+msgid "&Previous Window\tCtrl+H"
+msgstr "&Föregående fönster\tCtrl+H"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1367
+msgid "Insert Template"
+msgstr "Infoga mall"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1369
+msgid "Alt+Ins"
+msgstr "Alt+Inn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1371
+msgid "Fold/Unfold All"
+msgstr "Fäll ihop/fäll ut alla"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1372
+msgid "&Jump To"
+msgstr "Gå till …"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1374
+msgid "Ctrl+J"
+msgstr "Ctrl+J"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1376
+msgid "Create Virtual &Environment..."
+msgstr "Skapa virtuell &miljö..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1377
+msgid "&Select Virtual Environment..."
+msgstr "&Välj virtuell miljö..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1378
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:107
+msgid "Message"
+msgstr "Meddelande"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1381
+msgid "&File"
+msgstr "&Arkiv"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1382
+msgid "Recen&t Files"
+msgstr "&Tidigare filer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1383
+msgid "&Examples"
+msgstr "&Exempel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1384
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2628
+#: src/gui/Editor.cc:206 src/gui/Editor.cc:211 examples
+msgid "Python"
+msgstr "Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1385
+msgid "&Edit"
+msgstr "R&edigera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1386
+msgid "&Design"
+msgstr "&Design"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1387
+msgid "&View"
+msgstr "&Visa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1388
+msgid "&Help"
+msgstr "&Hjälp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1389
+msgid "&Window"
+msgstr "&Fönster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1390
+msgid "Find"
+msgstr "Sök"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1391
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1395
+msgid "Replace"
+msgstr "Ersätt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1393
+msgid "Search string"
+msgstr "Söksträng"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1394
+msgid "Replacement string"
+msgstr "Ersättningssträng"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1397
+msgid "Previous"
+msgstr "Föregående"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1398
+msgid "Next"
+msgstr "Nästa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1399
+msgid "Done"
+msgstr "Färdig"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1400
+msgid "Customizer Widget"
+msgstr "Anpassningswidget"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:215
+msgid "Ctrl + Shift + Middle-click"
+msgstr "Ctrl + Skift + mittenklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:216
+msgid "Left-click"
+msgstr "Vänsterklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:217
+msgid "Ctrl + Left-click"
+msgstr "Ctrl + vänsterklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:218
+msgid "Shift + Left-click"
+msgstr "Skift + vänsterklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:219
+msgid "Ctrl + Shift + Right-click"
+msgstr "Ctrl + Skift + högerklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:220
+msgid "Preset"
+msgstr "Förinställning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:221
+msgid "Right-click"
+msgstr "Högerklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:222
+msgid "Ctrl + Middle-click"
+msgstr "Ctrl + mittenklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:223
+msgid "Shift + Middle-click"
+msgstr "Skift + mittenklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:224
+msgid "Ctrl + Right-click"
+msgstr "Ctrl + högerklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:225
+msgid "Ctrl + Shift + Left-click"
+msgstr "Ctrl + Skift + vänsterklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:226
+msgid "Shift + Right-click"
+msgstr "Skift + högerklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:227
+msgid "Middle-click"
+msgstr "Mittenklick"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:106
+msgid "OctoPrint API Key Request"
+msgstr "Begäran om OctoPrint API-nyckel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:108
+#: src/openscad_gui.cc:869
+msgid "Retry"
+msgstr "Försök igen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:76
+msgid "OpenGL Warning"
+msgstr "OpenGL-varning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:77
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+"css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Lucida Grande'; font-size:13pt; "
+"font-weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+"css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Lucida Grande'; font-size:13pt; "
+"font-weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:82
+msgid "Show this message again"
+msgstr "Visa detta meddelande igen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:83
+msgid "Close"
+msgstr "Stäng"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterCheckBox.h:60
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterComboBox.h:56
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:98
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterSlider.h:86
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterSpinBox.h:69
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterText.h:55
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterVector.h:108
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:154
+msgid "Form"
+msgstr "Formulär"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:99
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2752
+msgid "Parameter"
+msgstr "Parameter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:155
+msgid "Automatic Preview"
+msgstr "Automatisk förhandsvisning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:156
+msgid "Show Details"
+msgstr "Visa detaljer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:157
+msgid "Inline Details"
+msgstr "Inline-detaljer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:158
+msgid "Hide Details"
+msgstr "Dölj detaljer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:159
+msgid "Description Only"
+msgstr "Endast beskrivning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:161
+#: src/gui/parameter/ParameterWidget.cc:232
+#: src/gui/parameter/ParameterWidget.cc:336
+#: src/gui/parameter/ParameterWidget.cc:504
+msgid "<design default>"
+msgstr "<designstandard>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:164
+msgid "preset selection"
+msgstr "val av förinställning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:167
+msgid "Add new preset"
+msgstr "Lägg till ny förinställning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:169
+msgid "+"
+msgstr "+"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:171
+msgid "Remove current preset"
+msgstr "Ta bort aktuell förinställning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:173
+msgid "-"
+msgstr "-"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:175
+msgid "More actions"
+msgstr "Fler åtgärder"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2614
+msgid "3D View"
+msgstr "3D-vy"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2615
+msgctxt "preferences"
+msgid "Advanced"
+msgstr "Avancerat"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2616
+msgid "Editor"
+msgstr "Redigerare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2618
+msgid "Experimental"
+msgstr "Experimentellt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2620
+msgid "Enable/Disable experimental features"
+msgstr "Aktivera/inaktivera experimentella funktioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2622
+msgid "Axes"
+msgstr "Axlar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2624
+msgid "Input driver configuration and Axis mapping"
+msgstr "Konfiguration av ingångsdrivrutiner och axelmappning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2626
+msgid "Buttons"
+msgstr "Knappar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2627
+msgid "Mouse"
+msgstr "Mus"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2630
+msgid "Python Settings"
+msgstr "Python-inställningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2632
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:178
+#: src/gui/MainWindow.cc:3714 src/gui/MainWindow.cc:3747
+#: src/gui/MainWindow.cc:3804
+msgid "3D Print"
+msgstr "3D-utskrift"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2634
+msgid "3D Printing Services"
+msgstr "3D-utskriftstjänster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2636
+msgid "Dialogs"
+msgstr "Dialogrutor"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2637
+msgid "AI"
+msgstr "AI"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2639
+msgid "AI and LLM configurations"
+msgstr "Konfigurationer för AI och LLM"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2641
+msgid "Directory of the output file"
+msgstr "Mapp för utdatafilen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2642
+msgid "Extension of the output file without leading dot"
+msgstr "Utdatafilens filändelse utan inledande punkt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2643
+msgid "Full path to the main source file"
+msgstr "Fullständig sökväg till huvudkällfilen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2644
+msgid "Directory of the main source file"
+msgstr "Mapp för huvudkällfilen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2645
+msgid "Full path to the output file"
+msgstr "Fullständig sökväg till utdatafilen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2646
+msgid "Color scheme:"
+msgstr "Färgschema:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2647
+msgid "Show Warnings and Errors in 3D View"
+msgstr "Visa varningar och fel i 3D-vyn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2648
+msgid "mouse centric zoom"
+msgstr "muscentrerad zoom"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2649
+msgid "Number Scroll"
+msgstr "Nummerrullning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2650
+#: src/core/Settings.cc:198
+msgid "Alt"
+msgstr "Alt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2651
+#: src/core/Settings.cc:199
+msgid "Left Mouse Button"
+msgstr "Vänster musknapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2652
+#: src/core/Settings.cc:200
+msgid "Either"
+msgstr "Båda"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2654
+msgid "Step Size"
+msgstr "Stegstorlek"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2655
+msgid "Number Scroll Via Mouse Wheel"
+msgstr "Nummerrullning via mushjulet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2656
+msgid "Modifier For Wheel Scroll "
+msgstr "Modifierare för hjulrullning "
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2657
+msgid "Autocomplete"
+msgstr "Automatisk komplettering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2658
+msgid " Include defined modules"
+msgstr " Inkludera definierade moduler"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2659
+msgid "Character Threshold"
+msgstr "Tröskelvärde för tecken"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2660
+msgid " Include defined functions"
+msgstr " Inkludera definierade funktioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2661
+msgid "Enable Autocompletion"
+msgstr "Aktivera automatisk komplettering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2662
+msgid " Include defined variables"
+msgstr " Inkludera definierade variabler"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2663
+msgid "Mode"
+msgstr "Läge"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2664
+#: src/core/Settings.cc:540
+msgid "Parsed File Mode"
+msgstr "Tolkat filläge"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2665
+#: src/core/Settings.cc:541
+msgid "Regex Input Text Mode"
+msgstr "Textläge för regex-indata"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2667
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2692
+msgid "Line wrap"
+msgstr "Radbrytning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2668
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2681
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2687
+#: src/core/Settings.cc:45 src/core/Settings.cc:155 src/core/Settings.cc:166
+#: src/core/Settings.cc:172 src/gui/input/ButtonConfigWidget.cc:248
+msgid "None"
+msgstr "Ingen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2669
+#: src/core/Settings.cc:156
+msgid "Wrap at character boundaries"
+msgstr "Börja om vid teckengränser"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2670
+#: src/core/Settings.cc:157
+msgid "Wrap at word boundaries"
+msgstr "Börja om vid ordgränser"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2672
+msgid "Line wrap indentation"
+msgstr "Indragning med radbrytning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2673
+msgid "Line wrap visualization"
+msgstr "Visualisering av radbrytning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2676
+#: src/core/Settings.cc:161
+msgid "Same"
+msgstr "Samma"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2677
+#: src/core/Settings.cc:161
+msgid "Indented"
+msgstr "Indragen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2679
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2711
+#: src/core/Settings.cc:189
+msgid "Indent"
+msgstr "Dra in"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2680
+msgid "Start"
+msgstr "Början"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2682
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2688
+#: src/core/Settings.cc:167 src/core/Settings.cc:173
+msgid "Text"
+msgstr "Text"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2683
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2689
+#: src/core/Settings.cc:168 src/core/Settings.cc:174
+msgid "Border"
+msgstr "Ram"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2684
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2690
+#: src/core/Settings.cc:169 src/core/Settings.cc:175
+msgid "Margin"
+msgstr "Marginal"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2686
+msgid "End"
+msgstr "Slut"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2693
+msgid "Display"
+msgstr "Visning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2694
+msgid "Highlight current line"
+msgstr "Markera aktuell rad"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2695
+msgid "Display Line Numbers"
+msgstr "Visa radnummer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2696
+msgid "Enable brace matching"
+msgstr "Aktivera klammermatchning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2697
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2776
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2792
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2794
+msgid "Font"
+msgstr "Typsnitt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2698
+msgid "Color syntax highlighting"
+msgstr "Färgmarkering för syntax"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2699
+msgid "Ctrl/Cmd-Mouse-wheel zooms text"
+msgstr "Ctrl/Cmd-Mushjulet zoomar texten"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2700
+msgid "Use gvim as editor (requires restart)"
+msgstr "Använd gvim som redigerare (kräver omstart)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2701
+msgid "Indentation"
+msgstr "Indragning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2702
+msgid "Auto Indent"
+msgstr "Automatisk indragning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2703
+msgid "Backspace unindents"
+msgstr "Backsteg avindenterar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2704
+msgid "Indent using"
+msgstr "Dra in med"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2705
+#: src/core/Settings.cc:187
+msgid "Spaces"
+msgstr "Blanksteg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2706
+#: src/core/Settings.cc:187
+msgid "Tabs"
+msgstr "Flikar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2708
+msgid "Indentation width"
+msgstr "Indragningsbredd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2709
+msgid "Tab width"
+msgstr "Tabulatorbredd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2710
+msgid "Tab key function"
+msgstr "Tabbtangentens funktion"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2712
+#: src/core/Settings.cc:190
+msgid "Insert Tab"
+msgstr "Infoga tabulator"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2714
+msgid "Show whitespace"
+msgstr "Visa blanksteg"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2715
+#: src/core/Settings.cc:178
+msgid "Never"
+msgstr "Aldrig"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2716
+#: src/core/Settings.cc:179
+msgid "Always"
+msgstr "Alltid"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2717
+msgid "Only after indentation"
+msgstr "Endast efter indragning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2719
+msgid "Size"
+msgstr "Storlek"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2720
+msgid "Automatically check for updates"
+msgstr "Leta automatiskt efter uppdateringar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2721
+msgid "Include development snapshots"
+msgstr "Inkludera ögonblicksbilder av utvecklingsversioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2722
+msgid "Check Now"
+msgstr "Kontrollera nu"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2723
+msgid "Last checked: "
+msgstr "Senast kontrollerad: "
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2724
+msgid "Experimental Features"
+msgstr "Experimentella funktioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2725
+msgid ""
+"These features are experimental.  They may change or be removed entirely "
+"without notice. You may enable them and use them and comment on them, but "
+"you must assume that they may not be in their final form and may never "
+"appear in an OpenSCAD release in any form."
+msgstr ""
+"Dessa funktioner är experimentella. De kan ändras eller tas bort helt utan "
+"förvarning. Du kan aktivera, använda och kommentera dem, men måste utgå från "
+"att de kanske inte är slutgiltiga och kanske aldrig dyker upp i en OpenSCAD-"
+"utgåva."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2726
+msgid "General"
+msgstr "Allmänt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2727
+msgid "Default Print Service"
+msgstr "Standardutskriftstjänst"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2728
+msgid "Enable remote print services"
+msgstr "Aktivera fjärrutskriftstjänster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2729
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:181
+#: src/gui/Preferences.cc:655
+msgid "OctoPrint"
+msgstr "OctoPrint"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2730
+msgid "URL"
+msgstr "URL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2731
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2835
+msgid "API Key"
+msgstr "API-nyckel"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2732
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2733
+msgid "Load"
+msgstr "Läs in"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2735
+msgid "Check"
+msgstr "Kontrollera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2736
+msgid "Slicing Profile"
+msgstr "Skärningsprofil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2737
+msgid "Slicing Engine"
+msgstr "Skärningsmotor"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2738
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2744
+msgid "File Format"
+msgstr "Filformat"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2739
+msgid "Action"
+msgstr "Åtgärd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2740
+msgid "Request"
+msgstr "Begäran"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2741
+msgid "Show"
+msgstr "Visa"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2742
+msgid "Note: The API key is stored unencrypted in the application settings."
+msgstr "Observera: API-nyckeln lagras okrypterad i programmets inställningar."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2743
+#: src/gui/Preferences.cc:656
+msgid "Local Application"
+msgstr "Lokal applikation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2745
+msgid "File"
+msgstr "Fil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2750
+msgid "Executable"
+msgstr "Körbar fil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2754
+msgid ""
+"Directory for storing the exported file, leave empty to use the default "
+"system location."
+msgstr ""
+"Mapp för den exporterade filen; lämna tomt för att använda systemets "
+"standardplats."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2757
+msgid "Temp Dir"
+msgstr "Temporär mapp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2759
+msgid "3D Preview (OpenCSG)"
+msgstr "3D-förhandsvisning (OpenCSG)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2760
+msgid "Show capability warning"
+msgstr "Visa kapacitetsvarning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2761
+msgid "Turn off rendering at "
+msgstr "Stäng av rendering vid "
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2762
+msgid "elements"
+msgstr "element"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2763
+msgid "Force Goldfeather"
+msgstr "Tvinga Goldfeather"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2764
+msgid "3D Rendering"
+msgstr "3D-rendering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2765
+msgid "Backend"
+msgstr "Bakände"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2766
+msgid "CGAL Cache size"
+msgstr "Storlek för CGAL-cache"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2767
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2769
+msgid "MB"
+msgstr "MB"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2768
+msgid "PolySet Cache size"
+msgstr "Storlek för PolySet-cache"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2770
+msgid "User Interface"
+msgstr "Användargränssnitt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2771
+msgid "GUI theme"
+msgstr "Tema för gränssnittet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2772
+msgid "Light"
+msgstr "Ljust"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2773
+msgid "Dark"
+msgstr "Mörkt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2774
+msgid "Auto (follow system)"
+msgstr "Auto (följ systemet)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2777
+msgid "Enable docking helper widgets in different places"
+msgstr "Aktivera dockning av hjälpwidgetar på olika platser"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2778
+msgid "Enable undocking of helper widgets to separate windows"
+msgstr "Aktivera avdockning av hjälpwidgetar till separata fönster"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2779
+msgid "Enable user interface localization (requires restart of PythonSCAD)"
+msgstr ""
+"Aktivera lokalisering av användargränssnitt (kräver omstart av PythonSCAD)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2780
+msgid "Bring window to front after automatic reload"
+msgstr "Ta fram fönstret efter automatisk omläsning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2781
+msgid "Play sound notification on render complete"
+msgstr "Spela upp ett ljudmeddelande när renderingen är klar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2782
+msgid "Play sound when render completion time is at least"
+msgstr "Spela ljud när renderingstiden är minst"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2783
+msgid "sec"
+msgstr "s"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2784
+#: src/gui/Preferences.cc:453
+msgid "When launching another instance with files:"
+msgstr "När en annan instans startas med filer:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2785
+#: src/gui/Preferences.cc:455
+msgid "Enable session management (save/restore tabs on quit, requires restart)"
+msgstr "Aktivera sessionshantering (spara/återställ flikar vid avslut, kräver omstart)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2786
+#: src/gui/Preferences.cc:457
+msgid "Autosave session in background for crash recovery"
+msgstr "Spara sessionen automatiskt i bakgrunden för återställning efter krasch"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2787
+#: src/gui/Preferences.cc:458
+msgid "Autosave interval:"
+msgstr "Intervall för autosparande:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2788
+msgid "Console"
+msgstr "Konsol"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2789
+msgid "Clear console before Preview/Render"
+msgstr "Töm konsolen före Förhandsvisa/Rendera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2790
+msgid "Maximum lines for Console to keep:"
+msgstr "Maximalt antal rader för konsolen att behålla:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2791
+msgid "(0 for unlimited)"
+msgstr "(0 för obegränsad)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2793
+msgid "Customizer"
+msgstr "Anpassare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2795
+msgid "OpenSCAD Language Features"
+msgstr "Språkfunktioner i OpenSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2796
+msgid "Warnings"
+msgstr "Varningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2797
+msgid "Stop on the first warning"
+msgstr "Stoppa vid första varningen"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2798
+msgid "Check the parameter range for builtin modules"
+msgstr "Kontrollera parameterintervallet för inbyggda moduler"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2799
+msgid "Warn when there is a parameter mismatch in user module calls"
+msgstr ""
+"Varning när en parameter inte stämmer överens i anrop till användarmodul"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2800
+msgid "Trace"
+msgstr "Spåra"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2801
+msgid "Trace depth:"
+msgstr "Spårningsdjup:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2802
+msgid "(max. number or trace messages)"
+msgstr "(max. antal eller spårningsmeddelanden)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2803
+msgid "Show parameters of usermodule calls in trace"
+msgstr "Visa parametrar för usermodule-anrop i spårning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2804
+msgid "Render Summary"
+msgstr "Sammanfattning av rendering"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2805
+msgid "Camera"
+msgstr "Kamera"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2806
+msgid "Bounding Box"
+msgstr "Begränsningsruta"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2807
+msgid "Measurements: Area"
+msgstr "Mätningar: Yta"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2808
+msgid "Measurements: Volume"
+msgstr "Mätningar: Volym"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2809
+msgid "Export Features"
+msgstr "Exportfunktioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2810
+msgid "Toolbar Export 3D"
+msgstr "Verktygsfält Exportera 3D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2811
+msgid "Toolbar Export 2D"
+msgstr "Verktygsfältet Exportera 2D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2812
+msgid "Debugging"
+msgstr "Felsökning"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2813
+msgid "Enable tracing of HIDAPI events (requires restart of PythonSCAD)"
+msgstr "Aktivera spårning av HIDAPI-händelser (kräver omstart av PythonSCAD)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2814
+msgid "Network"
+msgstr "Nätverk"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2815
+msgid "Custom CA certificates (PEM)"
+msgstr "Egna CA-certifikat (PEM)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2817
+msgid "Skip TLS certificate verification (insecure)"
+msgstr "Hoppa över TLS-certifikatverifiering (osäkert)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2818
+msgid "Globally trust Python designs"
+msgstr "Lita globalt på Python-designer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2819
+msgid "Really (very dangerous)"
+msgstr "Verkligen (mycket farligt)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2820
+msgid "Dialog visibility"
+msgstr "Dialogrutors synlighet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2821
+msgid "Always show Welcome screen"
+msgstr "Visa välkomstskärm"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2822
+msgid "Always show PDF export dialog"
+msgstr "Visa alltid dialogrutan för PDF-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2823
+msgid "Always show 3MF export dialog"
+msgstr "Visa alltid dialogrutan för 3MF-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2824
+msgid "Always show SVG export dialog"
+msgstr "Visa alltid dialogrutan för PDF-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2825
+msgid "Always show GCODE export dialog"
+msgstr "Visa alltid dialogrutan för GCODE-export"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2826
+msgid "Always show Print Service dialog"
+msgstr "Visa alltid dialogrutan för utskriftstjänst"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2827
+msgid "AI Preferences"
+msgstr "AI-inställningar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2828
+msgid ""
+"AI assistant integration is active. Configure your connection profiles and "
+"parameters below."
+msgstr ""
+"AI-assistentintegreringen är aktiv. Konfigurera dina anslutningsprofiler och "
+"parametrar nedan."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2829
+msgid "Profiles"
+msgstr "Profiler"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2830
+msgid "Active Profile"
+msgstr "Aktiv profil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2831
+msgid "New Profile"
+msgstr "Ny profil"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2832
+msgid "Delete"
+msgstr "Ta bort"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2833
+msgid "API Configuration"
+msgstr "API-konfiguration"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2834
+msgid "API Endpoint"
+msgstr "API-ändpunkt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2836
+msgid "System Prompt / Instructions"
+msgstr "Systemprompt/instruktioner"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2837
+msgid "Default User Prompt"
+msgstr "Standardprompt för användare"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2838
+msgid "API Parameters"
+msgstr "API-parametrar"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2839
+msgid "Add Parameter"
+msgstr "Lägg till parameter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2840
+msgid "Remove Parameter"
+msgstr "Ta bort parameter"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:180
+msgid "Run local Application"
+msgstr "Kör lokal applikation"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:182
+msgid "File format"
+msgstr "Filformat"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:183
+msgid "Enable remote services that need network access"
+msgstr "Aktivera fjärrtjänster som behöver nätverksåtkomst"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ProgressWidget.h:70
+msgid "%v / %m"
+msgstr "%v / %m"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:86
+msgid "Sharing Design on pythonscad.org"
+msgstr "Delar design på pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:87
+msgid "Design name"
+msgstr "Designnamn"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:88
+msgid "Author name(optional)"
+msgstr "Författarnamn (valfritt)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:89
+msgid "Publish on pythonscad.org"
+msgstr "Publicera på pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:271
+msgid "Aspect Ratio"
+msgstr "Bildförhållande"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:272
+msgid "Width"
+msgstr "Bredd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:273
+msgid "Height"
+msgstr "Höjd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:275
+msgid "Lock"
+msgstr "Lås"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:276
+msgid "Details"
+msgstr "Detaljer"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:277
+msgid "Distance"
+msgstr "Avstånd"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:278
+msgid "FOV"
+msgstr "Synfält"
+
+#: src/core/Settings.cc:49
+#, c-format
+msgid "Axis %d"
+msgstr "Axel %d"
+
+#: src/core/Settings.cc:53
+#, c-format
+msgid "Axis %d (inverted)"
+msgstr "Axel %d (inverterad)"
+
+#: src/core/Settings.cc:181
+msgid "After indentation"
+msgstr "Efter indragning"
+
+#: src/core/Settings.cc:212
+msgid "Open in new window"
+msgstr "Öppna i nytt fönster"
+
+#: src/core/Settings.cc:213
+msgid "Reuse active window"
+msgstr "Återanvänd aktivt fönster"
+
+#: src/core/Settings.cc:224
+msgid "Upload only"
+msgstr "Endast uppladdning"
+
+#: src/core/Settings.cc:225
+msgid "Upload & Slice"
+msgstr "Ladda upp och skär"
+
+#: src/core/Settings.cc:226
+msgid "Upload, Slice & Select for printing"
+msgstr "Ladda upp, skär och välj för utskrift"
+
+#: src/core/Settings.cc:227
+msgid "Upload, Slice & Start printing"
+msgstr "Ladda upp, skär och börja skriva ut"
+
+#: src/core/Settings.cc:446
+msgid "Use colors from model"
+msgstr "Använd färger från modellen"
+
+#: src/core/Settings.cc:448
+msgid "Use selected color only"
+msgstr "Använd endast vald färg"
+
+#: src/core/Settings.cc:455
+msgid "Millimeter"
+msgstr "Millimeter"
+
+#: src/core/Settings.cc:459
+msgid "Feet"
+msgstr "Fot"
+
+#: src/core/Settings.cc:467
+msgid "Color"
+msgstr "Färg"
+
+#: src/core/Settings.cc:468
+msgid "Base Material"
+msgstr "Basmaterial"
+
+#: src/core/Settings.cc:530
+msgid "Alphabetical"
+msgstr "Alfabetiskt"
+
+#: src/glview/Camera.cc:208
+#, c-format
+msgid ""
+"Viewport: translate = [ %.2f %.2f %.2f ], rotate = [ %.2f %.2f %.2f ], "
+"distance = %.2f, fov = %.2f"
+msgstr ""
+"Visningsyta: förflytta = [ %.2f %.2f %.2f ], rotera = [ %.2f %.2f %.2f ], "
+"avstånd = %.2f, synfält = %.2f"
+
+#: src/gui/ai/ChatWidget.cc:101 src/gui/ai/ChatWidget.cc:454
+msgid "Thinking..."
+msgstr "Tänker …"
+
+#: src/gui/ai/ChatWidget.cc:110
+msgid "Thinking"
+msgstr "Tänker"
+
+#: src/gui/ai/ChatWidget.cc:153
+msgid "Export Chat..."
+msgstr "Exportera chatt…"
+
+#: src/gui/ai/ChatWidget.cc:154
+msgid "Import Chat..."
+msgstr "Importera chatt…"
+
+#: src/gui/ai/ChatWidget.cc:156
+msgid "Copy as Markdown"
+msgstr "Kopiera som Markdown"
+
+#: src/gui/ai/ChatWidget.cc:200 src/gui/ai/ChatWidget.cc:613
+msgid ""
+"Hello! I am your OpenSCAD AI assistant. Ask me to write some code, e.g. "
+"\"draw a sphere\" or \"create a box with a hole\"."
+msgstr ""
+"Hej! Jag är din AI-assistent för OpenSCAD. Be mig skriva kod, till exempel "
+"\"rita en sfär\" eller \"skapa en låda med ett hål\"."
+
+#: src/gui/ai/ChatWidget.cc:215
+msgid "AI proposed code changes:"
+msgstr "AI-föreslagna kodändringar:"
+
+#: src/gui/ai/ChatWidget.cc:218
+msgid "Review & Apply"
+msgstr "Granska och &tillämpa"
+
+#: src/gui/ai/ChatWidget.cc:223
+msgid "Discard"
+msgstr "Förkasta"
+
+#: src/gui/ai/ChatWidget.cc:291 src/gui/ai/ChatWidget.cc:634
+msgid "Stop"
+msgstr "Stoppa"
+
+#: src/gui/ai/ChatWidget.cc:481 src/gui/ai/ChatWidget.cc:488
+msgid "Viewport Error"
+msgstr "Visningsfelfel"
+
+#: src/gui/ai/ChatWidget.cc:482
+msgid "Could not find active 3D Viewport to grab screen."
+msgstr "Kunde inte hitta aktiv 3D-vy för att fånga skärmen."
+
+#: src/gui/ai/ChatWidget.cc:488
+msgid "Failed to capture 3D viewport frame."
+msgstr "Kunde inte fånga 3D-vyrutan."
+
+#: src/gui/ai/ChatWidget.cc:509
+msgid "Image Files (*.png *.jpg *.jpeg *.webp)"
+msgstr "Bildfiler (*.png *.jpg *.jpeg *.webp)"
+
+#: src/gui/ai/ChatWidget.cc:517
+msgid "File Error"
+msgstr "Filfel"
+
+#: src/gui/ai/ChatWidget.cc:517
+msgid "Could not open the selected image file."
+msgstr "Kunde inte öppna den valda bildfilen."
+
+#: src/gui/ai/ChatWidget.cc:577
+msgid "[Img]"
+msgstr "[Img]"
+
+#: src/gui/ai/ChatWidget.cc:582
+msgid "Remove attachment"
+msgstr "Ta bort bilaga"
+
+#: src/gui/ai/ChatWidget.cc:902
+msgid "Export Chat History"
+msgstr "Exportera chatthistorik"
+
+#: src/gui/ai/ChatWidget.cc:902 src/gui/ai/ChatWidget.cc:949
+msgid "JSON Files (*.json)"
+msgstr "JSON-filer (*.json)"
+
+#: src/gui/ai/ChatWidget.cc:938
+msgid "Export Warning"
+msgstr "Exportvarning"
+
+#: src/gui/ai/ChatWidget.cc:938
+msgid "Could not write to the chosen file."
+msgstr "Kunde inte skriva till den valda filen."
+
+#: src/gui/ai/ChatWidget.cc:943
+msgid "Export Successful"
+msgstr "Export lyckades"
+
+#: src/gui/ai/ChatWidget.cc:943
+msgid "Chat history exported successfully."
+msgstr "Chatthistorik exporterades."
+
+#: src/gui/ai/ChatWidget.cc:949
+msgid "Import Chat History"
+msgstr "Importera chatthistorik"
+
+#: src/gui/ai/ChatWidget.cc:957 src/gui/ai/ChatWidget.cc:965
+#: src/gui/ai/ChatWidget.cc:970 src/gui/ai/ChatWidget.cc:1013
+msgid "Import Warning"
+msgstr "Importvarning"
+
+#: src/gui/ai/ChatWidget.cc:957
+msgid "Could not open the selected file."
+msgstr "Kunde inte öppna den valda filen."
+
+#: src/gui/ai/ChatWidget.cc:971
+msgid "Selected file does not contain a valid chat history array."
+msgstr "Den valda filen innehåller inte en giltig chatthistorik-array."
+
+#: src/gui/ai/ChatWidget.cc:1016
+msgid "Import Successful"
+msgstr "Import lyckades"
+
+#: src/gui/ai/ChatWidget.cc:1016
+msgid "Chat history imported successfully."
+msgstr "Chatthistorik importerades."
+
+#: src/gui/ai/ChatWidget.cc:1051
+msgid "Chat Copied"
+msgstr "Chatt kopierad"
+
+#: src/gui/ai/ChatWidget.cc:1052
+msgid "Chat conversation copied to clipboard as Markdown."
+msgstr "Chattsamtal kopierat till urklipp som Markdown."
+
+#: src/gui/Animate.cc:207
+msgid "press to pause animation"
+msgstr "tryck för att pausa animeringen"
+
+#: src/gui/Animate.cc:211
+msgid "press to start animation"
+msgstr "tryck för att starta animering"
+
+#: src/gui/Animate.cc:214
+msgid "incorrect values"
+msgstr "felaktiga värden"
+
+#: src/gui/ColorList.cc:207
+msgid "Filter (%1 colors found)"
+msgstr "Filter (%1 färger hittades)"
+
+#: src/gui/Console.cc:188
+msgid "Save console content"
+msgstr "Spara konsolens innehåll"
+
+#: src/gui/Editor.cc:206
+msgid "The active design is not a Python design."
+msgstr "Den aktiva designen är inte en Python-design."
+
+#: src/gui/Editor.cc:212
+msgid ""
+"Untitled buffers are already trusted. Save to a file if you need a "
+"persistent trust entry."
+msgstr "Dokument utan titel är redan betrodda. Spara till en fil om du behöver en beständig tillitspost."
+
+#: src/gui/Export3mfDialog.cc:80
+msgid ""
+"This PythonSCAD build uses lib3mf version 1. Setting the decimal precision "
+"for export needs version 2 or later."
+msgstr "Den här PythonSCAD-versionen använder lib3mf version 1. Att ange decimalprecision för export kräver version 2 eller senare."
+
+#: src/gui/ExternalToolInterface.cc:188
+msgid "Exported design exceeds the service upload limit of (%1 MB)."
+msgstr ""
+"Den exporterade designen överskrider tjänstens uppladdningsgräns på (%1 MB)."
+
+#: src/gui/FontList.cc:403
+msgid "Styled font name"
+msgstr "Formaterat teckensnittsnamn"
+
+#: src/gui/FontList.cc:404
+msgid "Font style"
+msgstr "Typsnittstil"
+
+#: src/gui/FontList.cc:407
+msgid "File name"
+msgstr "Filnamn"
+
+#: src/gui/FontList.cc:408
+msgid "File path"
+msgstr "Filsökväg"
+
+#: src/gui/FontList.cc:409
+msgid "Hash"
+msgstr "Hashvärde"
+
+#: src/gui/input/AxisConfigWidget.h:89
+msgid ""
+"This driver was not enabled during build time and is thus not available."
+msgstr ""
+"Den här drivrutinen aktiverades inte under byggtiden och är därför inte "
+"tillgänglig."
+
+#: src/gui/input/AxisConfigWidget.h:92
+msgid ""
+"The DBUS driver is not for actual devices but for remote control, Linux only."
+msgstr ""
+"DBUS-drivrutinen är inte avsedd för faktiska enheter utan för fjärrstyrning, "
+"endast Linux."
+
+#: src/gui/input/AxisConfigWidget.h:94
+msgid ""
+"The HIDAPI driver communicates directly with the 3D mice, Windows and macOS."
+msgstr "HIDAPI-drivrutinen kommunicerar direkt med 3D-möss, Windows och macOS."
+
+#: src/gui/input/AxisConfigWidget.h:96
+msgid ""
+"The SpaceNav driver enables 3D-input-devices using the spacenavd daemon, "
+"Linux only."
+msgstr ""
+"SpaceNav-drivrutinen möjliggör 3D-inmatningsenheter med hjälp av daemon "
+"spacenavd, endast Linux."
+
+#: src/gui/input/AxisConfigWidget.h:98
+msgid ""
+"The Joystick driver uses the Linux joystick device (fixed to /dev/input/"
+"js0), Linux only."
+msgstr ""
+"Joystick-drivrutinen använder Linux joystick-enhet (fast till /dev/input/"
+"js0), endast Linux."
+
+#: src/gui/input/AxisConfigWidget.h:100
+msgid "The QGAMEPAD driver is for multiplattform Gamepad Support."
+msgstr ""
+"QGAMEPAD-drivrutinen är avsedd för stöd för Gamepad med flera plattformar."
+
+#: src/gui/input/ButtonConfigWidget.cc:249
+msgid "Toggle Perspective"
+msgstr "Växla perspektiv"
+
+#: src/gui/MainWindow.cc:1259
+msgid "Compile error."
+msgstr "Kompileringsfel."
+
+#: src/gui/MainWindow.cc:1262
+msgid "Error while compiling '%1'."
+msgstr "Fel vid kompilering av '%1'."
+
+#: src/gui/MainWindow.cc:1267
+msgid "Compilation generated %1 warning."
+msgid_plural "Compilation generated %1 warnings."
+msgstr[0] "Kompileringen genererade %1 varning."
+msgstr[1] "Kompileringen genererade %1 varningar."
+
+#: src/gui/MainWindow.cc:1280
+msgid ""
+" For details see the <a href=\"#errorlog\">error log</a> and <a "
+"href=\"#console\">console window</a>."
+msgstr ""
+" För mer information, se <a href=\"#errorlog\">felloggen</a> och <a "
+"href=\"#console\">konsolfönstret</a>."
+
+#: src/gui/MainWindow.cc:1667 src/gui/TabManager.cc:482
+msgid "Session Save"
+msgstr "Spara session"
+
+#: src/gui/MainWindow.cc:1668
+msgid "Could not save the session."
+msgstr "Det gick inte att spara sessionen."
+
+#: src/gui/MainWindow.cc:1669
+msgid ""
+"%1\n"
+"\n"
+"%2"
+msgstr "%1\n\n%2"
+
+#: src/gui/MainWindow.cc:1670
+msgid "Try Again"
+msgstr "Försök igen"
+
+#: src/gui/MainWindow.cc:1672
+msgid "Quit Without Saving"
+msgstr "Avsluta utan att spara"
+
+#: src/gui/MainWindow.cc:1673
+msgid "Keep Open"
+msgstr "Håll öppet"
+
+#: src/gui/MainWindow.cc:1865
+msgid "Revoke All Trusted Designs"
+msgstr "Återkalla tillit för alla designer"
+
+#: src/gui/MainWindow.cc:1866
+msgid ""
+"This will revoke trust for all Python designs.\n"
+"\n"
+"Are you sure?"
+msgstr "Detta återkallar tilliten för alla Python-designer.\n\nÄr du säker?"
+
+#: src/gui/MainWindow.cc:1908 src/gui/MainWindow.cc:1915
+#: src/gui/MainWindow.cc:1924 src/gui/MainWindow.cc:1984
+#: src/gui/MainWindow.cc:1989
+msgid "Create Virtual Environment"
+msgstr "Skapa virtuell miljö"
+
+#: src/gui/MainWindow.cc:1922
+msgid "Creating Python virtual environment. Please wait..."
+msgstr "Skapar virtuell Python-miljö. Vänta..."
+
+#: src/gui/MainWindow.cc:2007
+msgid "Select Virtual Environment"
+msgstr "Välj virtuell miljö"
+
+#: src/gui/MainWindow.cc:2611 src/gui/MainWindow.cc:2636
+#: src/gui/TabManager.cc:441 src/gui/TabManager.cc:547
+msgid "Application"
+msgstr "Applikation"
+
+#: src/gui/MainWindow.cc:2612
+msgid ""
+"The file has changed on disk, but this tab has unsaved edits.\n"
+"Reloading will discard your changes.\n"
+"\n"
+"Do you really want to reload the file?"
+msgstr "Filen har ändrats på disken, men den här fliken har osparade ändringar.\nOm du läser in filen på nytt förloras dina ändringar.\n\nVill du verkligen läsa in filen på nytt?"
+
+#: src/gui/MainWindow.cc:2630
+msgid ""
+"You have unsaved customizer preset edits.\n"
+"Reloading will discard your preset changes.\n"
+"\n"
+"Do you really want to reload the presets?"
+msgstr ""
+"Du har osparade redigeringar av anpassarens förinställningar.\n"
+"Omladdning kastar dina förinställningsändringar.\n"
+"\n"
+"Vill du verkligen ladda om förinställningarna?"
+
+#: src/gui/MainWindow.cc:2633
+msgid ""
+"The customizer presets file has changed on disk, but this tab has unsaved "
+"preset edits.\n"
+"Reloading will discard your preset changes.\n"
+"\n"
+"Do you really want to reload the presets?"
+msgstr ""
+"Anpassarens förinställningsfil har ändrats på disken, men den här fliken har osparade förinställningsredigeringar.\n"
+"Omladdning kastar dina förinställningsändringar.\n"
+"\n"
+"Vill du verkligen ladda om förinställningarna?"
+
+#: src/gui/MainWindow.cc:3341
+msgid "Click to change language"
+msgstr "Klicka för att byta språk"
+
+#: src/gui/MainWindow.cc:3386
+msgid "Auto-detect from file extension"
+msgstr "Identifiera automatiskt från filändelsen"
+
+#: src/gui/MainWindow.cc:3715
+msgid "The design has not been rendered yet (F6)."
+msgstr "Designen har inte renderats ännu (F6)."
+
+#: src/gui/MainWindow.cc:3716
+msgid "Render the design and print, or cancel."
+msgstr "Rendera designen och skriv ut, eller avbryt."
+
+#: src/gui/MainWindow.cc:3717
+msgid "Render the design and export, or cancel."
+msgstr "Rendera designen och exportera, eller avbryt."
+
+#: src/gui/MainWindow.cc:3722 src/gui/MainWindow.cc:3755
+#: src/gui/MainWindow.cc:3816
+msgid "Render and Print"
+msgstr "Rendera och skriv ut"
+
+#: src/gui/MainWindow.cc:3722 src/gui/MainWindow.cc:3755
+#: src/gui/MainWindow.cc:3816
+msgid "Render and Export"
+msgstr "Rendera och exportera"
+
+#: src/gui/MainWindow.cc:3740 src/gui/UnsavedChangesDialog.cc:105
+#: src/gui/UnsavedChangesDialog.cc:121
+msgid "Untitled"
+msgstr "Namnlös"
+
+#: src/gui/MainWindow.cc:3748
+msgid "The current render belongs to a different tab (%1)."
+msgstr "Den aktuella renderingen tillhör en annan flik (%1)."
+
+#: src/gui/MainWindow.cc:3749
+msgid "Use that tab's render, render this tab first, or cancel."
+msgstr "Använd den flikens rendering, rendera den här fliken först, eller avbryt."
+
+#: src/gui/MainWindow.cc:3750
+msgid "Export that tab's render, render this tab first, or cancel."
+msgstr "Exportera den flikens rendering, rendera den här fliken först, eller avbryt."
+
+#: src/gui/MainWindow.cc:3753
+msgid "Use Other Tab's Render"
+msgstr "Använd den andra flikens rendering"
+
+#: src/gui/MainWindow.cc:3753
+msgid "Export Other Tab's Render"
+msgstr "Exportera den andra flikens rendering"
+
+#: src/gui/MainWindow.cc:3783
+msgid "Nothing to export! Try rendering first (press F6)"
+msgstr "Inget att exportera! Försök rendera först (tryck F6)"
+
+#: src/gui/MainWindow.cc:3805
+msgid "The design has changed since it was last rendered (F6)."
+msgstr "Designen har ändrats sedan den senast renderades (F6)."
+
+#: src/gui/MainWindow.cc:3807
+msgid ""
+"Print the last rendered geometry, render the current design first, or cancel."
+msgstr "Skriv ut den senast renderade geometrin, rendera den aktuella designen först, eller avbryt."
+
+#: src/gui/MainWindow.cc:3808
+msgid ""
+"Export the last rendered geometry, render the current design first, or "
+"cancel."
+msgstr "Exportera den senast renderade geometrin, rendera den aktuella designen först, eller avbryt."
+
+#: src/gui/MainWindow.cc:3814
+msgid "Use Previous"
+msgstr "Använd föregående"
+
+#: src/gui/MainWindow.cc:3814
+msgid "Export Previous"
+msgstr "Exportera föregående"
+
+#: src/gui/MainWindow.cc:3837
+msgid "Current top level object is not a %1D object."
+msgstr "Det aktuella toppnivåobjektet är inte ett %1D-objekt."
+
+#: src/gui/MainWindow.cc:3843
+msgid "Current top level object is empty."
+msgstr "Det aktuella toppnivåobjektet är tomt."
+
+#: src/gui/MainWindow.cc:3936
+msgid "ASCII STL"
+msgstr "ASCII STL"
+
+#: src/gui/MainWindow.cc:3938
+msgid "Binary STL"
+msgstr "Binär STL"
+
+#: src/gui/MainWindow.cc:3985
+msgid "By Extension (*.*)"
+msgstr "Efter filändelse (*.*)"
+
+#: src/gui/MainWindow.cc:4071
+msgid "E&xport to %1"
+msgstr "E&xportera till %1"
+
+#: src/gui/MainWindow.cc:4157
+msgid "Nothing to export. Please try compiling first."
+msgstr "Inget att exportera. Försök kompilera först."
+
+#: src/gui/MainWindow.cc:4327 src/gui/MainWindow.cc:4342
+msgid ""
+"The given filename does not have any known file extension. Please enter a "
+"known file extension or select a file format from the file format list."
+msgstr "Det angivna filnamnet saknar en känd filändelse. Ange en känd filändelse eller välj ett filformat i listan över filformat."
+
+#: src/gui/MainWindow.cc:4355 src/gui/TabManager.cc:405
+msgid ""
+"%1 already exists.\n"
+"Do you want to replace it?"
+msgstr ""
+"%1 finns redan.\n"
+"Vill du ersätta den?"
+
+#: src/gui/MainWindow.cc:4844 src/gui/MainWindow.cc:5769
+msgid "&AI Chat"
+msgstr "&AI-chatt"
+
+#: src/gui/MainWindow.cc:5761
+msgid "&Editor"
+msgstr "R&edigerare"
+
+#: src/gui/MainWindow.cc:5762
+msgid "&Console"
+msgstr "&Konsol"
+
+#: src/gui/MainWindow.cc:5763
+msgid "C&ustomizer"
+msgstr "A&npassare"
+
+#: src/gui/MainWindow.cc:5764
+msgid "Error &Log"
+msgstr "Fel&logg"
+
+#: src/gui/MainWindow.cc:5765
+msgid "&Animate"
+msgstr "&Animera"
+
+#: src/gui/MainWindow.cc:5766
+msgid "&Font List"
+msgstr "Teckensnittslista"
+
+#: src/gui/MainWindow.cc:5767
+msgid "C&olor List"
+msgstr "Färglista"
+
+#: src/gui/MainWindow.cc:5768
+msgid "&Viewport Control"
+msgstr "Vyfältskontroll"
+
+#: src/gui/Network.h:168
+msgid "Timeout error"
+msgstr "Timeout-fel"
+
+#: src/gui/OctoPrintApiKeyDialog.cc:58
+msgid "API key created, waiting for approval in OctoPrint..."
+msgstr "API-nyckeln skapades; väntar på godkännande i OctoPrint…"
+
+#: src/gui/OctoPrintApiKeyDialog.cc:89
+msgid "API key approved."
+msgstr "API-nyckeln godkändes."
+
+#: src/gui/OctoPrintApiKeyDialog.cc:99
+msgid "API key approval failed."
+msgstr "Godkännande av API-nyckeln misslyckades."
+
+#: src/gui/OpenSCADApp.cc:98
+msgid "Unknown error"
+msgstr "Okänt fel"
+
+#: src/gui/OpenSCADApp.cc:102
+msgid "Critical Error"
+msgstr "Kritiskt fel"
+
+#: src/gui/OpenSCADApp.cc:103
+msgid ""
+"A critical error was caught. The application may have become unstable:\n"
+"%1"
+msgstr ""
+"Ett kritiskt fel har uppstått. Programmet kan ha blivit instabilt:\n"
+"%1"
+
+#: src/gui/OpenSCADApp.cc:129
+msgid ""
+"Fontconfig needs to update its font cache.\n"
+"This can take up to a couple of minutes."
+msgstr ""
+"Fontconfig måste uppdatera sin typsnittscache.\n"
+"Detta kan ta upp till ett par minuter."
+
+#: src/gui/parameter/ParameterWidget.cc:179
+msgid "Collapse All"
+msgstr "Fäll ihop alla"
+
+#: src/gui/parameter/ParameterWidget.cc:182
+msgid "Expand All"
+msgstr "Fäll ut alla"
+
+#: src/gui/parameter/ParameterWidget.cc:270
+msgid "Saving presets"
+msgstr "Sparar förinställningar"
+
+#: src/gui/parameter/ParameterWidget.cc:271
+msgid "%1 was found, but was unreadable. Do you want to overwrite %1?"
+msgstr "%1 hittades, men var oläslig. Vill du skriva över %1?"
+
+#: src/gui/parameter/ParameterWidget.cc:618
+msgid "Create new set of parameter"
+msgstr "Skapa en ny uppsättning parametrar"
+
+#: src/gui/parameter/ParameterWidget.cc:618
+msgid "Enter name of the parameter set"
+msgstr "Ange namn på parameteruppsättningen"
+
+#: src/gui/parameter/ParameterWidget.cc:674
+msgid "New set "
+msgstr "Ny uppsättning "
+
+#: src/gui/Preferences.cc:300
+msgid "Parameter Key"
+msgstr "Parameternyckel"
+
+#: src/gui/Preferences.cc:300
+msgid "Parameter Value"
+msgstr "Parametervärde"
+
+#: src/gui/Preferences.cc:316 src/gui/Preferences.cc:321
+msgid "Ollama Local"
+msgstr "Lokal Ollama"
+
+#: src/gui/Preferences.cc:459
+msgid " seconds"
+msgstr " sekunder"
+
+#: src/gui/Preferences.cc:484 src/gui/Preferences.cc:489
+#: src/gui/Preferences.cc:1491 src/gui/Preferences.cc:1530
+msgid "<Default>"
+msgstr "<Standard>"
+
+#: src/gui/Preferences.cc:654
+msgid "NONE"
+msgstr "INGEN"
+
+#: src/gui/Preferences.cc:1220
+msgid "Select CA certificate"
+msgstr "Välj CA-certifikat"
+
+#: src/gui/Preferences.cc:1221
+msgid "Certificate files (*.pem *.crt *.cer);;All files (*)"
+msgstr "Certifikatfiler (*.pem *.crt *.cer);;Alla filer (*)"
+
+#: src/gui/Preferences.cc:1474
+msgid "Success: Server Version = %2, API Version = %1"
+msgstr "Lyckades: Serverversion = %2, API-version = %1"
+
+#: src/gui/Preferences.cc:1476 src/gui/Preferences.cc:1501
+#: src/gui/Preferences.cc:1540
+msgid "Error"
+msgstr "Fel"
+
+#: src/gui/Preferences.cc:1617
+msgid "New AI Profile"
+msgstr "Ny AI-profil"
+
+#: src/gui/Preferences.cc:1617
+msgid "Profile name:"
+msgstr "Profilnamn:"
+
+#: src/gui/Preferences.cc:1622
+msgid "Duplicate Profile"
+msgstr "Duplicera profil"
+
+#: src/gui/Preferences.cc:1622
+msgid "A profile with that name already exists."
+msgstr "En profil med det namnet finns redan."
+
+#: src/gui/Preferences.cc:1684
+msgid "Delete AI Profile"
+msgstr "Ta bort AI-profil"
+
+#: src/gui/Preferences.cc:1685
+msgid "Delete profile \"%1\"?"
+msgstr "Ta bort profilen ”%1”?"
+
+#: src/gui/QGLView.cc:194
+msgid ""
+"Warning: Missing OpenGL capabilities for OpenCSG - OpenCSG has been "
+"disabled.\n"
+"\n"
+msgstr ""
+"Varning: Saknar OpenGL-funktioner för OpenCSG - OpenCSG har inaktiverats.\n"
+"\n"
+
+#: src/gui/QGLView.cc:196
+msgid ""
+"It is highly recommended to use PythonSCAD on a system with OpenGL 2.0 or "
+"later.\n"
+"Your renderer information is as follows:\n"
+msgstr ""
+"Vi rekommenderar starkt att du använder OpenSCAD på ett system med OpenGL "
+"2.0 eller senare.\n"
+"Din renderingsinformation är som följer:\n"
+
+#: src/gui/QGLView.cc:200
+msgid ""
+"GLEW version %1\n"
+"%2 (%3)\n"
+"OpenGL version %4\n"
+msgstr ""
+"GLEW-version %1\n"
+"%2 (%3)\n"
+"OpenGL-version %4\n"
+
+#: src/gui/QGLView.cc:206
+msgid ""
+"GLAD version %1\n"
+"%2 (%3)\n"
+"OpenGL version %4\n"
+msgstr ""
+"GLAD-version %1\n"
+"%2 (%3)\n"
+"OpenGL version %4\n"
+
+#: src/gui/ScintillaEditor.cc:202
+msgid "This Python design is not trusted. Execution is disabled."
+msgstr "Den här Python-designen är inte betrodd. Körning är inaktiverad."
+
+#: src/gui/ScintillaEditor.cc:206
+msgid "Trust Design"
+msgstr "Lita på designen"
+
+#: src/gui/TabManager.cc:372
+msgid "Python script (*.py)"
+msgstr "Python-skript (*.py)"
+
+#: src/gui/TabManager.cc:375 src/gui/TabManager.cc:380
+msgid "OpenSCAD script (*.scad)"
+msgstr "OpenSCAD-skript (*.scad)"
+
+#: src/gui/TabManager.cc:383
+msgid "All files (*)"
+msgstr "Alla filer (*)"
+
+#: src/gui/TabManager.cc:442
+msgid "Cannot open design file \"%1\": path is a directory."
+msgstr "Kan inte öppna designfilen \"%1\": sökvägen är en katalog."
+
+#: src/gui/TabManager.cc:483
+msgid ""
+"Could not write session file:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Session changes may be lost."
+msgstr "Det gick inte att skriva sessionsfilen:\n%1\n\n%2\n\nÄndringar i sessionen kan gå förlorade."
+
+#: src/gui/TabManager.cc:492
+msgid "Unable to create the session directory."
+msgstr "Det gick inte att skapa sessionskatalogen."
+
+#: src/gui/TabManager.cc:548
+msgid ""
+"The file \"%1\" does not exist.\n"
+"\n"
+"Do you want to create it?"
+msgstr "Filen \"%1\" finns inte.\n\nVill du skapa den?"
+
+#: src/gui/TabManager.cc:1079
+msgid "Copy file name"
+msgstr "Kopiera filnamn"
+
+#: src/gui/TabManager.cc:1085
+msgid "Copy full path"
+msgstr "Kopiera fullständig sökväg"
+
+#: src/gui/TabManager.cc:1091
+msgid "Open Folder"
+msgstr "Öppna mapp"
+
+#: src/gui/TabManager.cc:1096
+msgid "Close Tab"
+msgstr "Stäng fliken"
+
+#: src/gui/TabManager.cc:1101
+msgid "Close All But This Tab"
+msgstr "Stäng alla utom den här fliken"
+
+#: src/gui/TabManager.cc:1378
+msgid "Do you want to save the changes you made to %1?"
+msgstr "Vill du spara ändringarna du gjort i %1?"
+
+#: src/gui/TabManager.cc:1379
+msgid "Your changes will be lost if you don't save them."
+msgstr "Dina ändringar går förlorade om du inte sparar dem."
+
+#: src/gui/TabManager.cc:1384
+msgid "Don't save"
+msgstr "Spara inte"
+
+#: src/gui/TabManager.cc:1875 src/gui/TabManager.cc:1904
+#: src/gui/TabManager.cc:1911 src/gui/TabManager.cc:1939
+#: src/gui/TabManager.cc:2181
+msgid "Session Restore"
+msgstr "Återställ session"
+
+#: src/gui/TabManager.cc:1876
+msgid ""
+"The session file was created by a newer version of PythonSCAD (session "
+"version %1, but this build only supports up to version %2)."
+msgstr "Sessionsfilen skapades av en nyare version av PythonSCAD (sessionsversion %1, men den här versionen stöder endast upp till version %2)."
+
+#: src/gui/TabManager.cc:1881
+msgid ""
+"Exit to keep the session file for use with a newer PythonSCAD, or discard it "
+"to start fresh here.\n"
+"\n"
+"Session file:\n"
+"%1"
+msgstr "Avsluta för att behålla sessionsfilen för en nyare PythonSCAD-version, eller förkasta den för att börja om här.\n\nSessionsfil:\n%1"
+
+#: src/gui/TabManager.cc:1884
+msgid "Exit"
+msgstr "Avsluta"
+
+#: src/gui/TabManager.cc:1885
+msgid "Discard session"
+msgstr "Förkasta sessionen"
+
+#: src/gui/TabManager.cc:1905
+msgid ""
+"Could not open the session file for reading:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Starting with a fresh session."
+msgstr "Det gick inte att öppna sessionsfilen för läsning:\n%1\n\n%2\n\nStartar med en ny session."
+
+#: src/gui/TabManager.cc:1912
+msgid ""
+"The session file is corrupt or unreadable:\n"
+"%1\n"
+"\n"
+"The file has not been deleted — you may inspect it manually.\n"
+"Starting with a fresh session."
+msgstr "Sessionsfilen är skadad eller oläsbar:\n%1\n\nFilen har inte raderats — du kan granska den manuellt.\nStartar med en ny session."
+
+#: src/gui/TabManager.cc:1940
+msgid ""
+"The session file uses an old format (version %1) that cannot be migrated to "
+"the current format (version %2). Starting with a fresh session."
+msgstr "Sessionsfilen använder ett gammalt format (version %1) som inte kan migreras till det aktuella formatet (version %2). Startar med en ny session."
+
+#: src/gui/TabManager.cc:2182
+msgid "%1 file(s) could not be found on disk."
+msgstr "%1 fil(er) kunde inte hittas på disken."
+
+#: src/gui/TabManager.cc:2184
+msgid ""
+"The session contents were restored, but the file paths are stale.\n"
+"Use Save As to pick a new location."
+msgstr "Sessionens innehåll återställdes, men filsökvägarna är inaktuella.\nAnvänd Spara som för att välja en ny plats."
+
+#: src/gui/TabManager.cc:2187
+msgid "Dismiss"
+msgstr "Stäng"
+
+#: src/gui/TabManager.cc:2300 src/gui/TabManager.cc:2453
+msgid "Failed to open file for writing"
+msgstr "Misslyckades med att öppna filen för skrivning"
+
+#: src/gui/TabManager.cc:2340 src/gui/TabManager.cc:2467
+msgid "Error saving design"
+msgstr "Fel vid sparning av ritning"
+
+#: src/gui/TabManager.cc:2352
+msgid "Save File"
+msgstr "Spara fil"
+
+#: src/gui/TabManager.cc:2430
+msgid "Save A Copy"
+msgstr "Spara en kopia"
+
+#: src/gui/UIUtils.cc:388
+msgid "Report issue"
+msgstr "Rapportera problem"
+
+#: src/gui/UIUtils.cc:389
+msgid ""
+"Your browser has been opened to create a bug report.\n"
+"\n"
+"Environment information was added to the form automatically.\n"
+"Library and graphics information was copied to your clipboard — paste it "
+"into the \"Library & Graphics card information\" field."
+msgstr "Din webbläsare har öppnats för att skapa en felrapport.\n\nMiljöinformation lades automatiskt till i formuläret.\nBiblioteks- och grafikinformation kopierades till urklipp — klistra in den i fältet \"Library & Graphics card information\"."
+
+#: src/gui/UnsavedChangesDialog.cc:26
+msgid "Unsaved Changes"
+msgstr "Osparade ändringar"
+
+#: src/gui/UnsavedChangesDialog.cc:42
+msgid "If you continue, these changes will be lost."
+msgstr "Om du fortsätter går dessa ändringar förlorade."
+
+#: src/gui/UnsavedChangesDialog.cc:46
+msgid "Press %1 to discard changes without saving."
+msgstr "Tryck %1 för att förkasta ändringarna utan att spara."
+
+#: src/gui/UnsavedChangesDialog.cc:64
+msgid "Discard Changes"
+msgstr "Förkasta ändringar"
+
+#: src/gui/UnsavedChangesDialog.cc:110
+msgid "Save this file"
+msgstr "Spara den här filen"
+
+#: src/gui/UnsavedChangesDialog.cc:131
+msgid "There is 1 file with unsaved changes:"
+msgstr "Det finns 1 fil med osparade ändringar:"
+
+#: src/gui/UnsavedChangesDialog.cc:133
+msgid "There are %1 files with unsaved changes:"
+msgstr "Det finns %1 filer med osparade ändringar:"
+
+#: src/gui/ViewportControl.cc:204 src/gui/ViewportControl.cc:207
+#: src/gui/ViewportControl.cc:220
+msgid "extreme values might may lead to strange behavior"
+msgstr "extrema värden kan leda till konstigt beteende"
+
+#: src/gui/ViewportControl.cc:217
+msgid "negative distances are not supported"
+msgstr "negativa avstånd stöds inte"
+
+#: src/io/export.cc:304
+#, c-format
+msgid "Can't open file \"%1$s\" for export"
+msgstr "Kan inte öppna filen ”%1$s” för export"
+
+#: src/io/export.cc:320
+#, c-format
+msgid "\"%1$s\" write error. (Disk full?)"
+msgstr "Skrivfel för ”%1$s”. (Är disken full?)"
+
+#: src/openscad_gui.cc:193 src/openscad_gui.cc:833 src/openscad_gui.cc:863
+msgid "PythonSCAD"
+msgstr "PythonSCAD"
+
+#: src/openscad_gui.cc:194
+msgid "Recovered session data was found."
+msgstr "Återställda sessionsdata hittades."
+
+#: src/openscad_gui.cc:195
+msgid "Restore"
+msgstr "Återställ"
+
+#: src/openscad_gui.cc:197
+msgid "Discard recovery only"
+msgstr "Förkasta endast återställningsdata"
+
+#: src/openscad_gui.cc:198
+msgid "Start fresh"
+msgstr "Börja om"
+
+#: src/openscad_gui.cc:199
+msgid "Show File"
+msgstr "Visa fil"
+
+#: src/openscad_gui.cc:729
+msgid ""
+"PythonSCAD is already running. The existing window was brought to the front; "
+"this process exits."
+msgstr "PythonSCAD körs redan. Det befintliga fönstret togs fram; den här processen avslutas."
+
+#: src/openscad_gui.cc:733
+msgid ""
+"PythonSCAD is already running. An open request for the requested design "
+"file(s) was sent to that instance; this process exits."
+msgstr "PythonSCAD körs redan. En begäran om att öppna de angivna designfilerna skickades till den instansen; den här processen avslutas."
+
+#: src/openscad_gui.cc:834
+msgid ""
+"Could not create the application configuration directory required for "
+"session data and single-instance locking:\n"
+"\n"
+"%1"
+msgstr "Det gick inte att skapa programmets konfigurationskatalog som krävs för sessionsdata och låsning till en enda instans:\n\n%1"
+
+#: src/openscad_gui.cc:865
+msgid ""
+"PythonSCAD is already running but is not responding. The old PythonSCAD "
+"process must be closed to open a new window."
+msgstr "PythonSCAD körs redan men svarar inte. Den gamla PythonSCAD-processen måste stängas för att öppna ett nytt fönster."
+
+#: src/openscad_gui.cc:868
+msgid ""
+"Try again if the running instance may have recovered, or close it to start a "
+"new one."
+msgstr "Försök igen om den körande instansen kan ha återhämtat sig, eller stäng den för att starta en ny."
+
+#: src/openscad_gui.cc:870
+msgid "Close PythonSCAD"
+msgstr "Stäng PythonSCAD"
+
+#: examples
+msgid "Advanced"
+msgstr "Avancerat"
+
+#: examples
+msgid "Basics"
+msgstr "Grundläggande"
+
+#: examples
+msgid "Old"
+msgstr "Gammal"
+
+#: examples
+msgid "GCode"
+msgstr "GCode"
+
+#: examples
+msgid "Functions"
+msgstr "Funktioner"
+
+#: examples
+msgid "Parametric"
+msgstr "Parametrisk"
+
+#. (itstool) path: component/summary
+#: pythonscad.appdata.xml.in2:6
+msgid "Design 3D models with Python — script-based CAD with live preview"
+msgstr "Skapa 3D-modeller med Python — skriptbaserad CAD med direktförhandsvisning"
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:20
+msgid ""
+"PythonSCAD is a script-based 3D modeling application with a full GUI. Write "
+"parametric, engineering-oriented models in Python, preview them live, and "
+"export to STL, 3MF, and other formats for 3D printing and manufacturing."
+msgstr "PythonSCAD är ett skriptbaserat 3D-modelleringsprogram med ett fullständigt grafiskt gränssnitt. Skriv parametriska, teknikinriktade modeller i Python, förhandsvisa dem direkt och exportera till STL, 3MF och andra format för 3D-utskrift och tillverkning."
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:21
+msgid ""
+"Unlike artistic modeling tools such as Blender, PythonSCAD focuses on "
+"precise, repeatable CAD workflows driven by code. Solids are first-class "
+"values: compose models with Python, use pip packages, and iterate quickly "
+"with instant visual feedback in the 3D preview."
+msgstr "Till skillnad från konstnärliga modelleringsverktyg som Blender fokuserar PythonSCAD på precisa, repeterbara CAD-arbetsflöden som styrs av kod. Solider är förstklassiga värden: bygg modeller med Python, använd pip-paket och iterera snabbt med omedelbar visuell återkoppling i 3D-förhandsvisningen."
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:22
+msgid ""
+"PythonSCAD is also a rewarding way to learn programming — a few lines of "
+"Python can produce a model you can hold in your hand after 3D printing. "
+"OpenSCAD scripts remain supported alongside native Python."
+msgstr "PythonSCAD är också ett givande sätt att lära sig programmering — några rader Python kan skapa en modell som du kan hålla i handen efter 3D-utskrift. OpenSCAD-skript stöds fortfarande tillsammans med inbyggt Python."
+
+#~ msgid "micron"
+#~ msgstr "mikrometer"
+
+#~ msgid "millimeter"
+#~ msgstr "millimeter"
+
+#~ msgid "centimeter"
+#~ msgstr "centimeter"
+
+#~ msgid "meter"
+#~ msgstr "meter"
+
+#~ msgid "inch"
+#~ msgstr "tum"
+
+#~ msgid "foot"
+#~ msgstr "fot"
+
+#~ msgid "model"
+#~ msgstr "modell"
+
+#~ msgid "none"
+#~ msgstr "ingen"
+
+#~ msgid "selected-only"
+#~ msgstr "endast vald"
+
+#~ msgid "a6"
+#~ msgstr "a6"
+
+#~ msgid "a5"
+#~ msgstr "a5"
+
+#~ msgid "a4"
+#~ msgstr "a4"
+
+#~ msgid "a3"
+#~ msgstr "a3"
+
+#~ msgid "letter"
+#~ msgstr "letter"
+
+#~ msgid "legal"
+#~ msgstr "legal"
+
+#~ msgid "tabloid"
+#~ msgstr "tabloid"
+
+#~ msgid "landscape"
+#~ msgstr "liggande"
+
+#~ msgid "auto"
+#~ msgstr "automatiskt"
+
+#~ msgid "PythonSCAD Font List"
+#~ msgstr "PythonSCAD typsnittslista"
+
+#~ msgid "Copy to Clipboard"
+#~ msgstr "Kopiera till urklipp"
+
+#~ msgid "Filter:"
+#~ msgstr "Filtrera:"
+
+#~ msgid "Features"
+#~ msgstr "Funktioner"
+
+#~ msgid "Show Welcome Screen"
+#~ msgstr "Visa välkomstskärm"
+
+#~ msgid "Shortcut"
+#~ msgstr "Kortkommando"
+
+#~ msgid "Reset"
+#~ msgstr "Återställ"
+
+#~ msgid "Search action..."
+#~ msgstr "Sök åtgärd …"
+
+#~ msgid "ViewportControlWidget"
+#~ msgstr "ViewportControlWidget"
+
+#~ msgid ""
+#~ "Python files can potentially contain harmful stuff.\n"
+#~ "Do you trust this file ?\n"
+#~ msgstr ""
+#~ "Python-filer kan innehålla skadlig kod.\n"
+#~ "Litar du på den här filen?\n"
+
+#~ msgid ""
+#~ "The document has been modified.\n"
+#~ "Do you really want to reload the file?"
+#~ msgstr ""
+#~ "Dokumentet har ändrats.\n"
+#~ "Vill du verkligen läsa om filen?"
+
+#~ msgid "Export %1 File"
+#~ msgstr "Exportera %1-fil"
+
+#~ msgid "Export CSG File"
+#~ msgstr "Exportera CSG-fil"
+
+#~ msgid "CSG Files (*.csg)"
+#~ msgstr "CSG-filer (*.csg)"
+
+#~ msgid "Export Image"
+#~ msgstr "Exportera bild"
+
+#~ msgid "PNG Files (*.png)"
+#~ msgstr "PNG-filer (*.png)"
+
+#~ msgid "Untitled.scad"
+#~ msgstr "Namnlös.scad"
+
+#~ msgid "The document has been modified."
+#~ msgstr "Dokumentet har ändrats."
+
+#~ msgid "Do you want to save all your changes?"
+#~ msgstr "Vill du spara alla dina ändringar?"
+
+#~ msgid "Script-based 3D modeling app with Python support"
+#~ msgstr "Programmerarens solida 3D CAD-modellerare"
+
+#~ msgid ""
+#~ "PythonSCAD is a software for creating solid 3D CAD models. Unlike most "
+#~ "free software for creating 3D models (such as Blender) it does not focus "
+#~ "on the artistic aspects of 3D modelling but instead on the CAD aspects. "
+#~ "Thus it might be the application you are looking for when you are "
+#~ "planning to create 3D models of machine parts but pretty sure is not what "
+#~ "you are looking for when you are more interested in creating computer-"
+#~ "animated movies."
+#~ msgstr ""
+#~ "PythonSCAD är en programvara för att skapa solida 3D CAD-modeller. Till "
+#~ "skillnad från de flesta gratisprogram för att skapa 3D-modeller (t.ex. "
+#~ "Blender) fokuserar det inte på de konstnärliga aspekterna av 3D-"
+#~ "modellering utan istället på CAD-aspekterna. Det kan alltså vara den "
+#~ "applikation du letar efter när du planerar att skapa 3D-modeller av "
+#~ "maskindelar men är ganska säkert inte vad du letar efter när du är mer "
+#~ "intresserad av att skapa datoranimerade filmer."
+
+#~ msgid ""
+#~ "PythonSCAD is not an interactive modeller. Instead it is something like a "
+#~ "3D-compiler that reads in a script file that describes the object and "
+#~ "renders the 3D model from this script file. This gives you (the designer) "
+#~ "full control over the modelling process and enables you to easily change "
+#~ "any step in the modelling process or make designs that are defined by "
+#~ "configurable parameters."
+#~ msgstr ""
+#~ "PythonSCAD är inte en interaktiv modellerare. Istället är det något som "
+#~ "liknar en 3D-kompilator som läser in en skriptfil som beskriver objektet "
+#~ "och renderar 3D-modellen från denna skriptfil. Detta ger dig "
+#~ "(konstruktören) full kontroll över modelleringsprocessen och gör att du "
+#~ "enkelt kan ändra vilket steg som helst i modelleringsprocessen eller göra "
+#~ "konstruktioner som definieras av konfigurerbara parametrar."
+
+#~ msgid ""
+#~ "PythonSCAD provides two main modelling techniques: First there is "
+#~ "constructive solid geometry (aka CSG) and second there is extrusion of 2D "
+#~ "outlines. As data exchange format for this 2D outlines Autocad DXF files "
+#~ "are used. In addition to 2D paths for extrusion it is also possible to "
+#~ "read design parameters from DXF files. Besides DXF files PythonSCAD can "
+#~ "read and create 3D models in the STL and OFF file formats."
+#~ msgstr ""
+#~ "OpenSCAD tillhandahåller två huvudsakliga modelleringstekniker: Den "
+#~ "första är konstruktiv solid geometri (även kallad CSG) och den andra är "
+#~ "extrudering av 2D-konturer. Som datautbytesformat för dessa 2D-konturer "
+#~ "används Autocad DXF-filer. Förutom 2D-banor för extrudering är det också "
+#~ "möjligt att läsa designparametrar från DXF-filer. Förutom DXF-filer kan "
+#~ "OpenSCAD läsa och skapa 3D-modeller i filformaten STL och OFF."
+
+#~ msgid "OpenSCAD Font List"
+#~ msgstr "OpenSCAD typsnittslista"
+
+#~ msgid ""
+#~ "<html><head/><body><p>This list shows the fonts currently registered with "
+#~ "OpenSCAD.</p><p>Example:</p><pre style=\" margin-top:12px; margin-"
+#~ "bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+#~ "indent:0px;\"><span style=\" font-family:'Courier New,courier';\">  "
+#~ "text(&quot;OpenSCAD&quot;, font = &quot;DejaVu Sans&quot;);</span></"
+#~ "pre><pre style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; "
+#~ "margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" "
+#~ "font-family:'Courier New,courier';\">  text(&quot;OpenSCAD&quot;, font = "
+#~ "&quot;Liberation Sans:style=Italic&quot;);</span></pre></body></html>"
+#~ msgstr ""
+#~ "<html><head/><body><p>Denna lista visar de teckensnitt som för närvarande "
+#~ "är registrerade i OpenSCAD.</p><p>Exempel:</p><pre style=\" margin-"
+#~ "top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+#~ "indent:0; text-indent:0px;\"><span style=\" font-family:'Courier "
+#~ "New,courier';\">  text(&quot;OpenSCAD&quot;, font = &quot;DejaVu "
+#~ "Sans&quot;);</span></pre><pre style=\" margin-top:0px; margin-"
+#~ "bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+#~ "indent:0px;\"><span style=\" font-family:'Courier New,courier';\">  "
+#~ "text(&quot;OpenSCAD&quot;, font = &quot;Liberation "
+#~ "Sans:style=Italic&quot;);</span></pre></body></html>"
+
+#~ msgid "STL"
+#~ msgstr "STL"
+
+#~ msgid "OBJ"
+#~ msgstr "OBJ"
+
+#~ msgid "OFF"
+#~ msgstr "OFF"
+
+#~ msgid "WRL"
+#~ msgstr "WRL"
+
+#~ msgid "3MF"
+#~ msgstr "3MF"
+
+#~ msgid "Toolbar Export Format 2D"
+#~ msgstr "Verktygsfältet Exportformat 2D"
+
+#~ msgid "DXF"
+#~ msgstr "DXF"
+
+#~ msgid "SVG"
+#~ msgstr "SVG"
+
+#~ msgid "PDF"
+#~ msgstr "PDF"
+
+#, c-format
+#~ msgid "axis-%d"
+#~ msgstr "axel-%d"
+
+#, c-format
+#~ msgid "axis-inverted-%d"
+#~ msgstr "inverterad-axel-%d"
+
+#~ msgid "Error-Log"
+#~ msgstr "Fellogg"
+
+#~ msgid "PushButton"
+#~ msgstr "Tryckknapp"
+
+#~ msgid "Page Layout"
+#~ msgstr "Sidlayout"
+
+#~ msgid "Hide Editor"
+#~ msgstr "Dölj redigerare"
+
+#~ msgid "d"
+#~ msgstr "d"
+
+#~ msgid "Surfaces"
+#~ msgstr "Ytor"
+
+#~ msgid "F10"
+#~ msgstr "F10"
+
+#~ msgid "Hide Console"
+#~ msgstr "Dölj konsol"
+
+#~ msgid "Hide Customizer"
+#~ msgstr "Dölj anpassare"
+
+#~ msgid "Hide Error Log"
+#~ msgstr "Dölj fellogg"
+
+#~ msgid "Hide Animation Toolbar/Window"
+#~ msgstr "Dölj verktygsfält/fönster för animation"
+
+#~ msgid "Hide Viewport-Control"
+#~ msgstr "Dölj vyfältskontroll"
+
+#~ msgid "Swap Mouse Buttons"
+#~ msgstr "Byt ut musknappar"
+
+#~ msgid "OpenCSG"
+#~ msgstr "OpenCSG"
+
+#~ msgid "CGAL"
+#~ msgstr "CGAL"
+
+#~ msgid "Toolbar Export Format 3D"
+#~ msgstr "Verktygsfältet Exportformat 3D"
+
+#~ msgid "Default to ASCII STL export"
+#~ msgstr "Standard till ASCII STL-export"
+
+#~ msgid "absolute"
+#~ msgstr "absolute"
+
+#~ msgid "translate"
+#~ msgstr "översätt"
+
+#~ msgid "rotate"
+#~ msgstr "rotera"
+
+#~ msgid "fov"
+#~ msgstr "synfält"
+
+#~ msgid "play animation"
+#~ msgstr "spela upp animation"
+
+#~ msgid "pause animation"
+#~ msgstr "pausa animering"
+
+#~ msgid "Upload Error"
+#~ msgstr "Uppladdningsfel"
+
+#~ msgid "Print Service not available"
+#~ msgstr "Utskriftstjänsten är inte tillgänglig"

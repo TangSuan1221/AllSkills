@@ -1,0 +1,33 @@
+include VERSION.txt
+include COPYING
+include pyproject.toml
+recursive-include libraries/python/openscad *.py
+recursive-include libraries/python/openscad py.typed
+recursive-include libraries/python/pythonscad *.py
+recursive-include libraries/python/pythonscad py.typed
+recursive-include libraries/python/stubs/_openscad-stubs *.pyi py.typed
+include ./src/*.h
+include ./src/platform/*.h
+include ./src/python/*.h
+include ./src/io/*.h
+# All lib3mf API variants must ship in the sdist; detect_lib3mf() picks one at
+# pip install time based on the host's lib3mf version (see setup.py).
+include ./src/io/export_3mf_dummy.cc
+include ./src/io/export_3mf_v1.cc
+include ./src/io/export_3mf_v2.cc
+include ./src/io/import_3mf_dummy.cc
+include ./src/io/import_3mf_v1.cc
+include ./src/io/import_3mf_v2.cc
+include ./src/libsvg/*.h
+include ./src/core/*.h
+include ./src/core/*.hxx
+include ./src/core/*.y
+include ./src/core/*.l
+include ./src/core/customizer/*.h
+include ./src/utils/*.h
+include ./src/glview/*.h
+include ./src/genlang/*.h
+recursive-include ./src/ext/ *.h *.hpp
+recursive-include ./src/geometry/ *.h
+recursive-include ./src/gui/ *.h
+recursive-include ./submodules/ *.h *.hpp *.cpp

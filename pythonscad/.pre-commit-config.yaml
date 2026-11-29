@@ -1,0 +1,154 @@
+# OpenSCAD (www.openscad.org)
+# PythonSCAD (www.pythonscad.org)
+# Copyright (C) 2009-2025 The OpenSCAD Developers.
+# Copyright (C) 2024-2025 The PythonSCAD Developers.
+#
+# This program is free software; you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation; either version 2 of the License, or
+# (at your option) any later version.
+#
+# As a special exception, you have permission to link this program
+# with the CGAL library and distribute executables, as long as you
+# follow the requirements of the GNU GPL in regard to all of the
+# software in the executable aside from CGAL.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program; if not, write to the Free Software
+# Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+
+default_language_version:
+  node: "24.9.0"
+
+repos:
+    - repo: https://github.com/pre-commit/pre-commit-hooks
+      rev: v6.0.0
+      hooks:
+          # Regression goldens under tests/regression/ are byte-faithful
+          # captures of generator output (POV, STL, OBJ, ...) and may
+          # legitimately contain trailing whitespace or no final
+          # newline; e.g. the POV exporter emits "polygon { 5, " with a
+          # trailing space, and binary STL has no terminating newline.
+          # The whitespace and EOF fixers must not touch those files,
+          # otherwise they desynchronize from the freshly-generated
+          # output the tests compare against.
+          # tests/data/ holds input fixtures that are intentionally
+          # malformed or whitespace-sensitive (e.g. json/leading-data.json,
+          # json/trailing-whitespace.json). Their exact bytes are part of
+          # the test, so no formatter may touch them.
+          - id: trailing-whitespace
+            exclude: ^tests/(regression|data)/
+          - id: end-of-file-fixer
+            exclude: ^tests/(regression|data)/
+          - id: check-yaml
+          - id: detect-private-key
+    - repo: https://github.com/pre-commit/mirrors-clang-format
+      rev: "v23.1.5"
+      hooks:
+          # clang-format's default file types include JavaScript, so without
+          # an exclude it reformats the vendored, pre-minified three.js bundles
+          # under wasm-test/vendor/. Beautifying minified JS that relies on
+          # ASI corrupts it (this is how an earlier vendored three.min.js got
+          # broken). These are third-party build artifacts we ship verbatim.
+          - id: clang-format
+            args: ["--style=file"]
+            exclude: ^(wasm-test/vendor|tests/data)/
+    - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
+      rev: v9.27.0
+      hooks:
+          - id: commitlint
+            stages: [commit-msg]
+            additional_dependencies: ["@commitlint/config-conventional@21.2.4"]
+    - repo: https://github.com/astral-sh/ruff-pre-commit
+      rev: v0.17.5
+      hooks:
+          # Validate Python stub files programmatically instead of
+          # eyeballing them. Scoped to the stubs tree so that the rest of
+          # the repository (tests, scripts, examples) is not touched by
+          # this hook yet; that is a separate decision.
+          - id: ruff
+            name: ruff (python stubs)
+            files: ^libraries/python/stubs/.*\.pyi$
+            args: ["--select", "F401,F811,F821"]
+    - repo: https://github.com/RodrigoGonzalez/check-mkdocs
+      rev: v1.2.0
+      hooks:
+          - id: check-mkdocs
+            name: check-mkdocs
+            args: ["--config", "web/mkdocs.yml"]
+            files: ^web/
+    - repo: https://github.com/rhysd/actionlint
+      rev: v1.7.12
+      hooks:
+          # Lints GitHub Actions workflow files: schema validation,
+          # expression syntax, pinned-action checks, etc. When
+          # shellcheck is on PATH (GitHub-hosted runners ship it in
+          # the base image), actionlint also checks workflow run:
+          # blocks for SC2086, SC2012, SC2162, etc.
+          - id: actionlint
+    - repo: https://github.com/shellcheck-py/shellcheck-py
+      rev: v0.11.0.1
+      hooks:
+          # Lints shell scripts (anything with a shell shebang or `*.sh`)
+          # for correctness, portability, and security pitfalls. Bundles
+          # the shellcheck binary as a Python wheel so contributors don't
+          # need a system install.
+          #
+          # `--severity=warning` keeps real issues (SC2086 unquoted
+          # expansion, SC2155 mask-return-value, etc.) and skips the
+          # long-tail style nags we'd otherwise have to triage one by
+          # one. Submodules are upstream code we don't own; tests/data
+          # has intentionally-weird shell test fixtures (cascade*.sh
+          # etc.) that exist to exercise edge cases.
+          - id: shellcheck
+            args: ["--severity=warning"]
+            exclude: ^(submodules|tests/data)/
+    - repo: local
+      hooks:
+          - id: linux-package-smoke
+            name: Linux package smoke harness regression tests
+            entry: python tests/test_linux_smoke_ownership.py
+            language: python
+            files: ^(scripts/release-smoke/(test-linux-packages|common-smoke)\.sh|tests/test_linux_smoke_ownership\.py)$
+            pass_filenames: false
+          - id: supported-distributions
+            name: supported distribution matrix regression tests
+            entry: python tests/test_supported_distributions.py
+            language: python
+            files: ^(scripts/deps/profiles/.*\.json|debian/control|scripts/build-debian-package\.sh|scripts/update-yum-repo\.sh|supported-distributions\.json|tests/test_supported_distributions\.py|\.github/workflows/build-(debian|rpm)-packages\.yml)$
+            pass_filenames: false
+          # The AppStream <releases> block in pythonscad.appdata.xml.in is
+          # generated from CHANGELOG.md by scripts/update-appdata-releases.py.
+          # Fail if the committed file drifts from what the generator would
+          # produce (e.g. a hand-edit, or a CHANGELOG change without a
+          # regenerate). The script is stdlib-only; `language: python` lets
+          # pre-commit provision an interpreter consistently across platforms
+          # (notably Windows, where `python3` is often not on PATH).
+          - id: appdata-releases
+            name: appdata releases up to date
+            entry: python scripts/update-appdata-releases.py --check
+            language: python
+            files: ^(CHANGELOG\.md|pythonscad\.appdata\.xml\.in)$
+            pass_filenames: false
+    - repo: https://github.com/zizmorcore/zizmor-pre-commit
+      rev: v1.32.0
+      hooks:
+          # Security audits for GitHub Actions workflows and composite
+          # actions. Catches template/expression injection from
+          # attacker-controlled contexts (PR titles, issue bodies, ...),
+          # over-broad permissions, dangerous triggers, etc.
+          #
+          # Gated at --min-severity=high so the hook only fails on
+          # hard errors. The PR-scoped CI runner (pre-commit.yml)
+          # runs this same hook with the same threshold, so
+          # warning/info-level findings (template injection from
+          # `matrix.*`, hash-pinning of third-party actions,
+          # `superfluous-actions`, etc.) don't block merges either.
+          # Long-tail cleanup is tracked in #613.
+          - id: zizmor
+            args: ["--no-progress", "--min-severity=high"]

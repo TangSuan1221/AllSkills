@@ -1,0 +1,21 @@
+{
+  "name": "pythonscad-pip",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-regex",
+    "boost-program-options",
+    "boost-system",
+    "boost-assign",
+    "boost-lockfree",
+    "eigen3",
+    "cgal",
+    "cairo",
+    "harfbuzz",
+    "fontconfig",
+    "double-conversion",
+    "lib3mf",
+    "libxml2",
+    "glib",
+    "pkgconf"
+  ]
+}
