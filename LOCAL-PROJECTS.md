@@ -1,0 +1,60 @@
+# 本地项目目录
+
+共 54 个项目，按本地文件夹名称排序。点击仓库名称可打开对应的开源项目或示例目录。
+
+| 本地项目名称 | 开源仓库或示例地址 |
+| --- | --- |
+| 3dcodebench | [gaoypeng/3dcodebench](https://github.com/gaoypeng/3dcodebench) |
+| al-ro-grass | [al-ro/al-ro.github.io](https://github.com/al-ro/al-ro.github.io/tree/master/projects/grass) |
+| ammo.js | [kripken/ammo.js](https://github.com/kripken/ammo.js) |
+| basis_universal | [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal) |
+| blender-batch-lightmap-baker | [techinz/blender-batch-lightmap-baker](https://github.com/techinz/blender-batch-lightmap-baker) |
+| bpy-geometry-script | [carson-katri/geometry-script](https://github.com/carson-katri/geometry-script) |
+| bpy-procedural-pbr | [bsaleh1/Blender4.3-PBR](https://github.com/bsaleh1/Blender4.3-PBR) |
+| build123d | [gumyr/build123d](https://github.com/gumyr/build123d) |
+| bvh.js | [agargaro/bvh.js](https://github.com/agargaro/bvh.js) |
+| cadquery | [CadQuery/cadquery](https://github.com/CadQuery/cadquery) |
+| CharacterController | [swift502/Sketchbook](https://github.com/swift502/Sketchbook) |
+| ecctrl | [pmndrs/ecctrl](https://github.com/pmndrs/ecctrl) |
+| ez-tree | [dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree) |
+| fmt_nd_pak | [alphazolam/fmt_nd_pak](https://github.com/alphazolam/fmt_nd_pak) |
+| glTF-Transform | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) |
+| Godot-Locomotion | [cc8887/Godot-Locomotion](https://github.com/cc8887/Godot-Locomotion) |
+| infinigen | [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen) |
+| instanced-mesh | [agargaro/instanced-mesh](https://github.com/agargaro/instanced-mesh) |
+| IvyGenerator | [eliemichel/IvyGenerator](https://github.com/eliemichel/IvyGenerator) |
+| meshoptimizer | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) |
+| Motion-Matching | [orangeduck/Motion-Matching](https://github.com/orangeduck/Motion-Matching) |
+| MotionMatching-Web | [JLPM22/MotionMatching](https://github.com/JLPM22/MotionMatching) |
+| nd_pak.bt | [alphazolam/nd_pak.bt](https://github.com/alphazolam/nd_pak.bt) |
+| ocean | [jbouny/ocean](https://github.com/jbouny/ocean) |
+| omnitone | [GoogleChrome/omnitone](https://github.com/GoogleChrome/omnitone) |
+| pythonscad | [pythonscad/pythonscad](https://github.com/pythonscad/pythonscad) |
+| rapier.js | [dimforge/rapier.js](https://github.com/dimforge/rapier.js) |
+| REA | [morluto/rea](https://github.com/morluto/rea) |
+| realism-effects | [0beqz/realism-effects](https://github.com/0beqz/realism-effects) |
+| recast-navigation-js | [isaac-mason/recast-navigation-js](https://github.com/isaac-mason/recast-navigation-js) |
+| resonance-audio-web-sdk | [resonance-audio/resonance-audio-web-sdk](https://github.com/resonance-audio/resonance-audio-web-sdk) |
+| screen-space-reflections | [0beqz/screen-space-reflections](https://github.com/0beqz/screen-space-reflections) |
+| stats-gl | [RenaudRohlinger/stats-gl](https://github.com/RenaudRohlinger/stats-gl) |
+| terra | [Spacejack/terra](https://github.com/Spacejack/terra) |
+| theatre | [theatre-js/theatre](https://github.com/theatre-js/theatre) |
+| three-bvh-csg | [gkjohnson/three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg) |
+| THREE-CustomShaderMaterial | [FarazzShaikh/THREE-CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) |
+| three-good-godrays | [Ameobea/three-good-godrays](https://github.com/Ameobea/three-good-godrays) |
+| three-gpu-pathtracer | [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) |
+| three-grass-demo | [Nitash-Biswas/grass-shader-glsl](https://github.com/Nitash-Biswas/grass-shader-glsl) |
+| three-grass-wind | [James-Smyth/three-grass-demo](https://github.com/James-Smyth/three-grass-demo) |
+| three-mesh-bvh | [gkjohnson/three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) |
+| three-pathfinding | [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding) |
+| three-pinata | [dgreenheck/three-pinata](https://github.com/dgreenheck/three-pinata) |
+| three-stdlib | [pmndrs/three-stdlib](https://github.com/pmndrs/three-stdlib) |
+| three.js | [mrdoob/three.js](https://github.com/mrdoob/three.js) |
+| threejs-official-examples | [mrdoob/three.js](https://github.com/mrdoob/three.js/tree/dev/examples) |
+| threejs-post-process-example | [Experience-Monks/threejs-post-process-example](https://github.com/Experience-Monks/threejs-post-process-example) |
+| threejs-probes-test | [gillesboisson/threejs-probes-test](https://github.com/gillesboisson/threejs-probes-test) |
+| TLOU_PSARC_Tool | [amrshaheen61/TLOU_PSARC_Tool](https://github.com/amrshaheen61/TLOU_PSARC_Tool) |
+| tlou-script-disassembler | [aerosoul94 / tlou-script-disassembler（Gist）](https://gist.github.com/aerosoul94/3a2da3cdbef11f4031f19b2a6feaeb5c) |
+| tsl-textures | [boytchev/tsl-textures](https://github.com/boytchev/tsl-textures) |
+| U4.PSARC.Tool | [Ekey/U4.PSARC.Tool](https://github.com/Ekey/U4.PSARC.Tool) |
+| yuka | [Mugen87/yuka](https://github.com/Mugen87/yuka) |
