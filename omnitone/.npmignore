@@ -1,0 +1,16 @@
+# Omnitone NPM module must include only the production build and resource files.
+
+.github/
+doc/
+examples/
+pvt/
+src/
+test/
+
+.eslintignore
+.eslintrc.js
+.gitignore
+.npmrc
+CONTRIBUTING.md
+rollup.config.mjs
+web-test-runner.config.mjs

@@ -1,0 +1,4630 @@
+#
+#
+# <soniczerops@gmail.com>, 2013, 2014, 2015.
+# Alexandre Prokoudine <alexandre.prokoudine@gmail.com>, 2015-2018.
+# Alexander Kurachenko <alexander@basealt.ru>, 2019.
+# Konstantin Podsvirov <konstantin@podsvirov.pro>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenSCAD 2015.03\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-15 00:54+0100\n"
+"PO-Revision-Date: 2022-09-30 00:36+0300\n"
+"Last-Translator: Konstantin Podsvirov <konstantin@podsvirov.pro>\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Lokalize 22.08.1\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:102
+#: src/gui/AboutDialog.h:22
+msgid "About PythonSCAD"
+msgstr "О программе PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:104
+msgid ""
+"<html><head/><body>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Script-based 3D modeling app with Python support</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+msgstr ""
+"<html><head/><body>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 12pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Твердотельное моделирование для программистов</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AboutDialog.h:111
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:110
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:186
+msgid "OK"
+msgstr "ОК"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:275
+msgid "Animate"
+msgstr "Анимация"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:276
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:278
+msgid "Toggle animation pause/unpause"
+msgstr "Приостановить/возобновить анимацию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:280
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:282
+msgid "Move to beginning (first frame)"
+msgstr "Переместиться в начало (первый кадр)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:284
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:286
+msgid "Step one frame back"
+msgstr "На один кадр назад"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:288
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:290
+msgid "Step one frame forward"
+msgstr "На один кадр вперёд"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:292
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:294
+msgid "Move to end (last frame)"
+msgstr "Переместиться в конец (последний кадр)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:296
+msgid "Time:"
+msgstr "Время:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:297
+msgid "FPS:"
+msgstr "FPS:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:298
+msgid "Steps:"
+msgstr "Шагов:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Animate.h:299
+msgid "Dump Pictures"
+msgstr "Сохранять кадры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:852
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:362
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:214
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2613
+msgid "Preferences"
+msgstr "Параметры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:853
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:854
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:858
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:862
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:864
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:866
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:868
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:870
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:881
+msgid "Trim"
+msgstr "Обрезать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:855
+msgid "Reset Trim"
+msgstr "Сбросить обрезку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:856
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:859
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:860
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:861
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:863
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:865
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:867
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:869
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:880
+msgid "DeadZone"
+msgstr "Мёртвая зона"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:857
+msgid "Auto Trim Axes"
+msgstr "Автоматически обрезать оси"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:871
+msgid "Axis 2"
+msgstr "Ось 2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:872
+msgid "Axis 0"
+msgstr "Ось 0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:873
+msgid "Axis 3"
+msgstr "Ось 3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:874
+msgid "Axis 6"
+msgstr "Ось 6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:875
+msgid "Axis 8"
+msgstr "Ось 8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:876
+msgid "Axis 7"
+msgstr "Ось 7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:877
+msgid "Axis 5"
+msgstr "Ось 5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:878
+msgid "Axis 1"
+msgstr "Ось 1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:879
+msgid "Axis 4"
+msgstr "Ось 4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:882
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:279
+msgid "Rotation"
+msgstr "Вращение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:883
+msgid "Zoom"
+msgstr "Увеличение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:884
+msgid "X"
+msgstr "X"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:885
+msgid "Gain"
+msgstr "Усиление"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:886
+msgid "Y"
+msgstr "Y"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:887
+msgid "Z"
+msgstr "Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:888
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:280
+msgid "Translation"
+msgstr "Сдвиг"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:889
+msgid "ViewPort rel.<br/>Translation"
+msgstr "Отн. сдвиг<br/>вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:890
+msgid "ViewPort rel.<br />Rotation"
+msgstr "Отн. вращение<br />вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:891
+msgid "Axis Setup:"
+msgstr "Настройка осей:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:892
+msgid "<b>Driver selection:</b> <i>(changes require restarting PythonSCAD)</i>"
+msgstr "<b>Выбор драйвера:</b> <i>(требует перезапуска PythonSCAD)</i>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:893
+msgid "SpaceNav"
+msgstr "SpaceNav"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:894
+msgid "HIDAPI"
+msgstr "HIDAPI"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:895
+msgid "QGamepad"
+msgstr "QGamepad"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:896
+msgid "Joystick"
+msgstr "Джойстик"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:897
+msgid "DBus"
+msgstr "DBus"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:898
+msgid "Axes Mapping:"
+msgstr "Соответствие осей:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:899
+msgid "Status:"
+msgstr "Состояние:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:900
+msgid "TextLabel"
+msgstr "Текст"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_AxisConfigWidget.h:901
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2617
+msgid "Update"
+msgstr "Обновления"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:363
+msgid "Button 19"
+msgstr "Кнопка 19"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:364
+msgid "Button 5"
+msgstr "Кнопка 5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:365
+msgid "Button 14"
+msgstr "Кнопка 14"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:366
+msgid "Button 7"
+msgstr "Кнопка 7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:367
+msgid "Button 16"
+msgstr "Кнопка 16"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:368
+msgid "Button 20"
+msgstr "Кнопка 20"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:369
+msgid "Button 1"
+msgstr "Кнопка 1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:370
+msgid "Button 21"
+msgstr "Кнопка 21"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:371
+msgid "Button 18"
+msgstr "Кнопка 18"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:372
+msgid "Button 0"
+msgstr "Кнопка 0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:373
+msgid "Button 4"
+msgstr "Кнопка 4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:374
+msgid "Button 10"
+msgstr "Кнопка 10"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:375
+msgid "Button 6"
+msgstr "Кнопка 6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:376
+msgid "Button 8"
+msgstr "Кнопка 8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:377
+msgid "Button 15"
+msgstr "Кнопка 15"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:378
+msgid "Button 11"
+msgstr "Кнопка 11"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:379
+msgid "Button 3"
+msgstr "Кнопка 3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:380
+msgid "Button 23"
+msgstr "Кнопка 23"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:381
+msgid "Button 9"
+msgstr "Кнопка 9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:382
+msgid "Button 2"
+msgstr "Кнопка 2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:383
+msgid "Button 13"
+msgstr "Кнопка 13"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:384
+msgid "Button 12"
+msgstr "Кнопка 12"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:385
+msgid "Button 17"
+msgstr "Кнопка 17"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ButtonConfigWidget.h:386
+msgid "Button 22"
+msgstr "Кнопка 22"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:194
+msgid "AI Chat"
+msgstr "ИИ-чат"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:195
+#: src/gui/ai/ChatWidget.cc:138
+msgid "AI Assistant"
+msgstr "ИИ-ассистент"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:197
+msgid "Chat options"
+msgstr "Параметры чата"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:199
+msgid "☰"
+msgstr "☰"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:201
+#: src/gui/ai/ChatWidget.cc:140
+msgid "Clear chat history"
+msgstr "Очистить историю чата"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:203
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:42
+#: src/gui/ai/ChatWidget.cc:139
+msgid "Clear"
+msgstr "Очистить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:204
+#: src/gui/ai/ChatWidget.cc:141 src/gui/ai/ChatWidget.cc:630
+msgid "Send"
+msgstr "Отправить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:206
+msgid "Grab active 3D viewport frame and camera metadata"
+msgstr "Захватить кадр активного окна 3D-просмотра и метаданные камеры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:208
+msgid "Analyze Screen"
+msgstr "Анализировать экран"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:210
+msgid "Attach local image file"
+msgstr "Прикрепить локальный файл изображения"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:212
+#: src/gui/ai/ChatWidget.cc:508
+msgid "Attach Image"
+msgstr "Прикрепить изображение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:214
+msgid ""
+"Agentic mode: allow the AI to call tools in multiple automatic turns per "
+"request"
+msgstr ""
+"Агентный режим: разрешить ИИ вызывать инструменты за несколько "
+"автоматических шагов на запрос"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ChatWidget.h:216
+msgid "Agentic"
+msgstr "Агентный"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:399
+msgid "Color List"
+msgstr "Список цветов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:400
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:402
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:404
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:406
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:292
+msgid "Reset Sample Text"
+msgstr "Сбросить пример текста"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:408
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:410
+msgid "Copy Color Name"
+msgstr "Копировать название цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:412
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:414
+msgid "Copy Color RGB"
+msgstr "Копировать RGB цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:416
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:305
+msgid "Filter"
+msgstr "Фильтр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:417
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:446
+msgid "Color name"
+msgstr "Название цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:418
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:309
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2675
+#: src/core/Settings.cc:161 src/core/Settings.cc:519
+msgid "Fixed"
+msgstr "Фиксированный"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:419
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:310
+#: src/core/Settings.cc:520
+msgid "Wildcard"
+msgstr "Подстановочный знак"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:420
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:311
+#: src/core/Settings.cc:521
+msgid "RegExp"
+msgstr "RegExp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:422
+msgid "Sort order"
+msgstr "Порядок сортировки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:423
+msgid "Ascending"
+msgstr "По возрастанию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:424
+msgid "Descending"
+msgstr "По убыванию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:425
+msgid "Alphabetically"
+msgstr "По алфавиту"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:426
+#: src/core/Settings.cc:531
+msgid "By color"
+msgstr "По цвету"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:427
+#: src/core/Settings.cc:532
+msgid "By color warmth"
+msgstr "По теплоте цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:428
+#: src/core/Settings.cc:533
+msgid "By lightness"
+msgstr "По яркости"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:430
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:316
+msgid "Selection"
+msgstr "Выбор"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:433
+msgid "Reset background color"
+msgstr "Сбросить цвет фона"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:435
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:439
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:451
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:455
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:476
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:477
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:513
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:620
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:621
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:627
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:628
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:631
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:209
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:210
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:216
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:217
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:220
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:177
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2751
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2758
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2816
+msgid "..."
+msgstr "..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:437
+msgid "Select background color"
+msgstr "Выбрать цвет фона"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:440
+msgid "Color RGB"
+msgstr "RGB цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:441
+msgid "As Foreground"
+msgstr "Как цвет переднего плана"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:442
+msgid "As Background"
+msgstr "Как цвет фона"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:443
+msgid "R:"
+msgstr "R:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:444
+msgid "G:"
+msgstr "G:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:445
+msgid "B:"
+msgstr "B:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:449
+msgid "Reset foreground color"
+msgstr "Сбросить цвет переднего плана"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ColorList.h:453
+msgid "Select foreground color"
+msgstr "Выбрать цвет переднего плана"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:44
+msgid "Clear console"
+msgstr "Очистить консоль"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:46
+#: src/gui/TabManager.cc:2186
+msgid "Save As..."
+msgstr "Сохранить как..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Console.h:48
+msgid "Save console content to file"
+msgstr "Сохранить содержимое консоли в файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:92
+msgid "Error Log"
+msgstr "Журнал ошибок"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:93
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:267
+msgid "RowSelected"
+msgstr "RowSelected"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:95
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:269
+msgid "Return"
+msgstr "Return"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:98
+msgid "double click to jump to file and line"
+msgstr "двойной щелчок для перехода к файлу и строке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:100
+msgid "&Show"
+msgstr "&Показать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:101
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:306
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1396
+msgid "All"
+msgstr "Все"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:102
+msgid "ERROR"
+msgstr "ОШИБКА"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:103
+msgid "WARNING"
+msgstr "ПРЕДУПРЕЖДЕНИЕ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:104
+msgid "UI-WARNING"
+msgstr "UI-ПРЕДУПРЕЖДЕНИЕ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:105
+msgid "FONT-WARNING"
+msgstr "ПРЕДУПРЕЖДЕНИЕ ШРИФТА"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:106
+msgid "EXPORT-WARNING"
+msgstr "ПРЕДУПРЕЖДЕНИЕ ЭКСПОРТА"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:107
+msgid "EXPORT-ERROR"
+msgstr "ОШИБКА ЭКСПОРТА"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ErrorLog.h:108
+msgid "DEPRECATED"
+msgstr "УСТАРЕЛО"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:457
+msgid "Export 3MF Options"
+msgstr "Параметры экспорта 3MF"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:459
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:552
+msgid ""
+"<html><head/><body><p>Set the PDF page (paper) size.  </p></body></html>"
+msgstr ""
+"<html><head/><body><p>Задайте размер страницы PDF (формат бумаги).</p></"
+"body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:461
+msgid "Unit"
+msgstr "Единица"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:462
+#: src/core/Settings.cc:454
+msgid "Micron"
+msgstr "Микрон"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:463
+msgid "Millimeter (default)"
+msgstr "Миллиметр (по умолчанию)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:464
+#: src/core/Settings.cc:456
+msgid "Centimeter"
+msgstr "Сантиметр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:465
+#: src/core/Settings.cc:457
+msgid "Meter"
+msgstr "Метр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:466
+#: src/core/Settings.cc:458
+msgid "Inch"
+msgstr "Дюйм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:467
+msgid "Foot"
+msgstr "Фут"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:471
+msgid "Colors"
+msgstr "Цвета"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:472
+msgid "Use colors from model and color scheme"
+msgstr "Использовать цвета из модели и цветовой схемы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:473
+#: src/core/Settings.cc:447
+msgid "No colors"
+msgstr "Без цветов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:474
+msgid "Use selected color for all objects"
+msgstr "Использовать выбранный цвет для всех объектов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:478
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:563
+msgid "Meta data"
+msgstr "Метаданные"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:479
+msgid ""
+"The fields Title, Application and CreationDate are always filled in the "
+"exported file when meta data is enabled."
+msgstr ""
+"При включённых метаданных поля «Название», «Приложение» и «Дата создания» "
+"всегда заполняются в экспортируемом файле."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:481
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:572
+msgid "A copyright associated with this document"
+msgstr "Авторское право, связанное с этим документом"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:483
+msgid "Copyright"
+msgstr "Авторское право"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:484
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:569
+msgid "Title, leave empty to use the file name"
+msgstr "Название; оставьте пустым, чтобы использовать имя файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:485
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:100
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:101
+msgid "Description"
+msgstr "Описание"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:486
+msgid "Designer"
+msgstr "Дизайнер"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:487
+msgid "License terms"
+msgstr "Условия лицензии"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:489
+msgid "An industry rating associated with this document"
+msgstr "Отраслевая классификация, связанная с этим документом"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:494
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:576
+msgid "A name for a designer of this document"
+msgstr "Имя дизайнера этого документа"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:498
+msgid "Rating"
+msgstr "Классификация"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:500
+msgid "License information associated with this document"
+msgstr "Сведения о лицензии, связанные с этим документом"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:504
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:566
+msgid "A description of the document"
+msgstr "Описание документа"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:507
+msgid "Format"
+msgstr "Формат"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:508
+msgid "Decimal precision"
+msgstr "Точность десятичных знаков"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:509
+msgid "Export colors as"
+msgstr "Экспортировать цвета как"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:511
+msgid "Reset value to the default decimal precision value."
+msgstr "Сбросить значение до точности десятичных знаков по умолчанию."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:514
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:632
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:184
+msgid "Always show dialog"
+msgstr "Всегда показывать диалог"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:515
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:189
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:633
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:221
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:109
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:185
+#: src/gui/MainWindow.cc:3723 src/gui/MainWindow.cc:3756
+#: src/gui/MainWindow.cc:3817 src/gui/UnsavedChangesDialog.cc:60
+#: src/openscad_gui.cc:196 src/openscad_gui.cc:871
+msgid "Cancel"
+msgstr "Отмена"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Export3mfDialog.h:516
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:190
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:634
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:222
+#: src/gui/MainWindow.cc:3714 src/gui/MainWindow.cc:3747
+#: src/gui/MainWindow.cc:3783 src/gui/MainWindow.cc:3804
+#: src/gui/MainWindow.cc:3836 src/gui/MainWindow.cc:3843
+#: src/gui/MainWindow.cc:4157 src/gui/MainWindow.cc:4298
+#: src/gui/MainWindow.cc:4302 src/gui/MainWindow.cc:4326
+#: src/gui/MainWindow.cc:4341 src/gui/MainWindow.cc:4356
+msgid "Export"
+msgstr "&Экспортировать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:179
+msgid "Export GCODE Options"
+msgstr "Параметры экспорта GCODE"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:180
+msgid "Laser Power and Speed"
+msgstr "Мощность и скорость лазера"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:181
+msgid "Laser Speed:"
+msgstr "Скорость лазера:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:182
+msgid "Laser Power:"
+msgstr "Мощность лазера:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:183
+msgid "Laser Mode:"
+msgstr "Режим лазера:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:184
+msgid "Constant Power"
+msgstr "Постоянная мощность"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:185
+msgid "Dynamic Power"
+msgstr "Динамическая мощность"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:187
+msgid "Init Code:"
+msgstr "Код инициализации:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportGcodeDialog.h:188
+msgid "Exit Code:"
+msgstr "Код завершения:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:550
+msgid "Export PDF Options"
+msgstr "Параметры экспорта PDF"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:554
+msgid "Page Size"
+msgstr "Размер страницы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:555
+#: src/core/Settings.cc:399
+msgid "A6 (105 x 148 mm)"
+msgstr "A6 (105 × 148 мм)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:556
+#: src/core/Settings.cc:400
+msgid "A5 (148 x 210 mm)"
+msgstr "A5 (148 × 210 мм)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:557
+#: src/core/Settings.cc:401
+msgid "A4 (210x297 mm)"
+msgstr "A4 (210 × 297 мм)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:558
+#: src/core/Settings.cc:402
+msgid "A3 (297x420 mm)"
+msgstr "A3 (297 × 420 мм)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:559
+#: src/core/Settings.cc:403
+msgid "Letter (8.5x11 in)"
+msgstr "Letter (8,5 × 11 дюйм.)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:560
+#: src/core/Settings.cc:404
+msgid "Legal (8.5x14 in)"
+msgstr "Legal (8,5 × 14 дюйм.)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:561
+#: src/core/Settings.cc:405
+msgid "Tabloid (11x17 in)"
+msgstr "Tabloid (11 × 17 дюйм.)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:564
+msgid ""
+"The fields Title, Creator and CreateDate are always filled in the exported "
+"file when meta data is enabled."
+msgstr ""
+"При включённых метаданных поля «Название», «Создатель» и «Дата создания» "
+"всегда заполняются в экспортируемом файле."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:570
+msgid "Subject"
+msgstr "Тема"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:574
+msgid "Keywords"
+msgstr "Ключевые слова"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:579
+msgid "Author"
+msgstr "Автор"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:582
+msgid ""
+"<html><head/><body><p>Set the direction of the largest page dimension.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Задайте направление наибольшего измерения страницы.</"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:584
+msgid "Page Orientation"
+msgstr "Ориентация страницы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:585
+#: src/core/Settings.cc:409
+msgid "Portrait (Vertical)"
+msgstr "Книжная (вертикальная)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:587
+#: src/core/Settings.cc:410
+msgid "Landscape (Horizontal)"
+msgstr "Альбомная (горизонтальная)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:589
+msgid ""
+"<html><head/><body><p>Determine best orientation based on maximum geometry "
+"dimension.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Определить лучшую ориентацию по наибольшему измерению "
+"геометрии.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:591
+#: src/core/Settings.cc:411
+msgid "Auto"
+msgstr "Авто"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:592
+msgid "Annotations"
+msgstr "Аннотации"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:594
+msgid ""
+"<html><head/><body><p>Include design filename on page.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Добавить имя файла проекта на страницу.</p></body></"
+"html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:596
+msgid "Show Design Filename"
+msgstr "Показывать имя файла проекта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:598
+msgid ""
+"<html><head/><body><p>Include rulers on page to confirm 1:1 printing scale.</"
+"p></body></html>"
+msgstr ""
+"<html><head/><body><p>Добавить линейки на страницу для подтверждения "
+"масштаба печати 1:1.</p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:600
+msgid "Show Scale"
+msgstr "Показывать масштаб"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:602
+msgid ""
+"<html><head/><body><p>Include a grid of the selected size on the page.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Добавить сетку выбранного размера на страницу.</p></"
+"body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:604
+msgid "Show Grid"
+msgstr "Показывать сетку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:605
+msgid "2mm"
+msgstr "2 мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:606
+msgid "2.5mm"
+msgstr "2,5 мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:607
+msgid "4mm"
+msgstr "4 мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:608
+msgid "5mm"
+msgstr "5 мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:609
+msgid "10mm"
+msgstr "10 мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:611
+msgid ""
+"<html><head/><body><p>Include text describing usage of scale.</p></body></"
+"html>"
+msgstr ""
+"<html><head/><body><p>Добавить текст с пояснением использования масштаба.</"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:613
+msgid "Show Scale Usage"
+msgstr "Показывать пояснение масштаба"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:614
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:203
+msgid "Fill and Stroke"
+msgstr "Заливка и контур"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:616
+msgid ""
+"<html><head/><body><p>Enable filling of exported geometry with a color.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Включить заливку экспортируемой геометрии цветом.</p></"
+"body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:618
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:207
+msgid "Fill Geometry"
+msgstr "Заливка геометрии"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:623
+msgid ""
+"<html><head/><body><p>Enable outline stroke for exported geometry.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Включить контур для экспортируемой геометрии.</p></"
+"body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:625
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:214
+msgid "Stroke Outline"
+msgstr "Контур обводки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:629
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:218
+msgid "Stroke Width:"
+msgstr "Толщина контура:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportPdfDialog.h:630
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:219
+msgid " mm"
+msgstr " мм"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:202
+msgid "Export SVG Options"
+msgstr "Параметры экспорта SVG"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:205
+msgid "Enable filling of exported geometry with a color."
+msgstr "Включить заливку экспортируемой геометрии цветом."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ExportSvgDialog.h:212
+msgid "Enable outline stroke for exported geometry."
+msgstr "Включить контур для экспортируемой геометрии."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:291
+msgid "Font List"
+msgstr "Список шрифтов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:293
+msgid "Open Font Folder"
+msgstr "Открыть папку шрифтов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:294
+msgid "Copy Font Folder"
+msgstr "Копировать папку шрифтов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:295
+msgid "Copy Full Path to Font"
+msgstr "Копировать полный путь к шрифту"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:296
+msgid "Copy Font Style"
+msgstr "Копировать стиль шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:297
+msgid "Copy Font Name"
+msgstr "Копировать имя шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:298
+msgid "Show Font Name"
+msgstr "Показывать имя шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:299
+msgid "Show Styled Font Name"
+msgstr "Показывать форматированное имя шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:300
+msgid "Show Font Style"
+msgstr "Показывать стиль шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:301
+msgid "Show Sample Text"
+msgstr "Показывать пример текста"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:302
+msgid "ShowFileName"
+msgstr "Показывать имя файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:303
+msgid "Show File Path"
+msgstr "Показывать путь к файлу"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:304
+msgid "Reset Columns"
+msgstr "Сбросить столбцы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:307
+msgid "Any"
+msgstr "Любой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:313
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:317
+#: src/gui/FontList.cc:402
+msgid "Font name"
+msgstr "Имя шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:314
+#: src/gui/FontList.cc:406
+msgid "Sample text"
+msgstr "Пример текста"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:315
+msgid "Chars"
+msgstr "Символы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:318
+msgid "Font path"
+msgstr "Путь к шрифту"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_FontList.h:319
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2674
+msgid "Style"
+msgstr "Стиль"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:293
+msgid "Welcome to PythonSCAD"
+msgstr "Добро пожаловать в PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:294
+msgid "New"
+msgstr "Создать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:295
+msgid "Open"
+msgstr "Открыть"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:296
+msgid "Help"
+msgstr "Помощь"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:297
+msgid "Recents"
+msgstr "Недавние файлы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:298
+msgid "Open Recent"
+msgstr "Открыть недавний файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:299
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:301
+msgid "Examples"
+msgstr "Примеры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:302
+msgid "Open Example"
+msgstr "Открыть пример"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:304
+msgid ""
+"<html><head/><body>\n"
+"\t\t<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 14pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Script-based 3D modeling app with Python support</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+msgstr ""
+"<html><head/><body>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: bold; padding-bottom: 0; margin-bottom: 0; font-size: 22pt;\"><span "
+"style=\"color: __PYTHON_BRAND_COLOR__;\">Python</span>SCAD</p>\n"
+"<p style=\"font-family: 'Open Sans', 'Droid Sans', 'sans-serif'; font-"
+"weight: normal; font-size: 12pt; padding-top: 0; margin-top: 0; margin-left: "
+"2em;\">Твердотельное моделирование для программистов</p>\n"
+"</body></html>\n"
+"\n"
+"\n"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:311
+msgid "Don't show again"
+msgstr "Больше не показывать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LaunchingScreen.h:312
+msgid "Version"
+msgstr "Версия"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:75
+msgid "Lib & Build Info"
+msgstr "Информация о сборке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:76
+msgid "PythonSCAD Detailed Library and Build Information"
+msgstr "Подробная информация о библиотеках и сборке PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LibraryInfoDialog.h:77
+msgid "&OK"
+msgstr "&ОК"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LoadShareDesignDialog.h:62
+msgid "Loading a shared Design from pythonscad.org"
+msgstr "Загрузка общего проекта с pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_LoadShareDesignDialog.h:63
+msgid "Select Design"
+msgstr "Выбрать проект"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1065
+#: src/gui/MainWindow.cc:5432
+msgid "Welcome..."
+msgstr "Добро пожаловать…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1066
+msgid "&New File"
+msgstr "&Новый файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1068
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1070
+msgid "New &Window"
+msgstr "Новое окно"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1071
+msgid "&Open File..."
+msgstr "&Открыть файл…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1073
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1075
+msgid "Open in New Windo&w"
+msgstr "Открыть в новом окне"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1076
+msgid "&Save"
+msgstr "Со&хранить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1078
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1080
+msgid "Save &As..."
+msgstr "Сохранить &как..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1082
+msgid "Ctrl+Shift+S"
+msgstr "Ctrl+Shift+S"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1084
+msgid "Save a C&opy..."
+msgstr "Сохранить копию…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1085
+msgid "S&ave All"
+msgstr "Сохранить всё"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1086
+msgid "&Reload"
+msgstr "&Обновить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1088
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1090
+#: src/gui/MainWindow.cc:5433
+msgid "Close &Window"
+msgstr "Закрыть &окно"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1092
+msgid "Alt+F4"
+msgstr "Alt+F4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1094
+msgid "&Quit"
+msgstr "&Выход"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1096
+msgid "Ctrl+Q"
+msgstr "Ctrl+Q"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1098
+msgid "&Undo"
+msgstr "&Отменить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1100
+msgid "Ctrl+Z"
+msgstr "Ctrl+Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1102
+msgid "&Redo"
+msgstr "&Повторить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1104
+msgid "Ctrl+Shift+Z"
+msgstr "Ctrl+Shift+Z"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1107
+msgid "Ctrl+Y"
+msgstr "Ctrl+Y"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1109
+msgid "Cu&t"
+msgstr "Вы&резать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1111
+msgid "Ctrl+X"
+msgstr "Ctrl+X"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1113
+msgid "&Copy"
+msgstr "&Копировать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1115
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1117
+msgid "&Paste"
+msgstr "&Вставить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1119
+msgid "Ctrl+V"
+msgstr "Ctrl+V"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1121
+msgid "&Indent"
+msgstr "&Добавить отступ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1123
+msgid "Ctrl+I"
+msgstr "Ctrl+I"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1125
+msgid "C&omment"
+msgstr "Зако&мментировать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1127
+msgid "Ctrl+D"
+msgstr "Ctrl+D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1129
+msgid "Unco&mment"
+msgstr "Р&аскомментировать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1131
+msgid "Ctrl+Shift+D"
+msgstr "Ctrl+Shift+D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1133
+msgid "Mo&ve Line Up"
+msgstr "Переместить строку &вверх"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1135
+msgid "Ctrl+Alt+Up"
+msgstr "Ctrl+Alt+Up"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1137
+msgid "Mo&ve Line Down"
+msgstr "Переместить строку &вниз"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1139
+msgid "Ctrl+Alt+Down"
+msgstr "Ctrl+Alt+Down"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1141
+msgid "Show &Next Tab"
+msgstr "Показать следующую вкладку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1143
+msgid "Ctrl+Tab"
+msgstr "Ctrl+Tab"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1145
+msgid "Show P&revious Tab"
+msgstr "Показать предыдущую вкладку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1147
+msgid "Ctrl+Shift+Tab"
+msgstr "Ctrl+Shift+Tab"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1149
+msgid "Copy Viewport Ima&ge"
+msgstr "Копировать содер&жимое вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1151
+msgid "Ctrl+Shift+C"
+msgstr "Ctrl+Shift+C"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1153
+msgid "Copy Viewport Transl&ation"
+msgstr "Копировать сме&щение вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1155
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1157
+msgid "Cop&y Viewport Rotation"
+msgstr "Копировать вращ&ение вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1158
+msgid "Copy Vie&wport Distance"
+msgstr "Коп&ировать расстояние вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1159
+msgid "Copy Vie&wport FOV"
+msgstr "Копировать &поле обзора вьюпорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1160
+msgid "Increase Font &Size"
+msgstr "Увели&чить размер шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1162
+msgid "Ctrl++"
+msgstr "Ctrl++"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1164
+msgid "Decrease Font Si&ze"
+msgstr "У&меньшить размер шрифта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1166
+msgid "Ctrl+-"
+msgstr "Ctrl+-"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1168
+msgid "&Reload and Preview"
+msgstr "&Обновить и выполнить предпросмотр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1170
+msgid "F4"
+msgstr "F4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1172
+msgid "&Preview"
+msgstr "&Предпросмотр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1174
+msgid "F5"
+msgstr "F5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1176
+msgid "R&ender"
+msgstr "&Рендеринг"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1178
+msgid "F6"
+msgstr "F6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1180
+msgid "&3D Print"
+msgstr "&3D Печать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1182
+msgid "F8"
+msgstr "F8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1184
+msgid "Measure &Distance"
+msgstr "Измерить &расстояние"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1186
+msgid "D"
+msgstr "D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1188
+msgid "Measure &Angle"
+msgstr "Измерить &угол"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1190
+msgid "A"
+msgstr "A"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1192
+msgid "Find Handle"
+msgstr "Найти маркер"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1193
+msgid "&Share Design"
+msgstr "&Поделиться проектом"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1194
+msgid "&Load shared Design"
+msgstr "&Загрузить общий проект"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1195
+msgid "&Check Validity"
+msgstr "Проверить &корректность"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1196
+msgid "Display A&ST"
+msgstr "Показать A&ST"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1197
+msgid "Display Python conversion"
+msgstr "Показать преобразование в Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1198
+msgid "Display CSG &Tree"
+msgstr "Показать &дерево CSG…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1199
+msgid "Display CSG Pr&oducts"
+msgstr "Показать &результаты CSG…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1200
+#: src/gui/MainWindow.cc:4073
+msgid "&Export..."
+msgstr "&Экспорт..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1202
+msgid "F7"
+msgstr "F7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1204
+msgid "Export &as..."
+msgstr "Экспортировать &как..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1206
+msgid "Ctrl+F7"
+msgstr "Ctrl+F7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1208
+msgid "Export as &STL (binary)..."
+msgstr "Экспортировать в &STL (двоичный)…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1209
+msgid "Export as &STL (ascii)..."
+msgstr "Экспортировать в &STL (ASCII)…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1210
+msgid "Export as &OBJ..."
+msgstr "Экспортировать в &OBJ..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1211
+msgid "Export as &POV..."
+msgstr "Экспортировать в &POV…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1212
+msgid "Export as &OFF..."
+msgstr "Экспортировать в &OFF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1213
+msgid "Export as &WRL..."
+msgstr "Экспортировать в &WRL..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1214
+msgid "Export as &Foldable PS..."
+msgstr "Экспортировать в &складной PS…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1215
+msgid "Export as &Step..."
+msgstr "Экспортировать в &STEP…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1216
+msgid "Export as &GCode..."
+msgstr "Экспортировать в &GCode…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1217
+msgid "P&review"
+msgstr "Предпросмотр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1219
+msgid "F9"
+msgstr "F9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1221
+msgid "T&hrown Together"
+msgstr "Всё вместе"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1223
+msgid "F12"
+msgstr "F12"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1225
+msgid "&Show Edges"
+msgstr "Показывать рёбра"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1227
+msgid "Ctrl+1"
+msgstr "Ctrl+1"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1229
+msgid "Show A&xes"
+msgstr "Показывать оси"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1231
+msgid "Ctrl+2"
+msgstr "Ctrl+2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1233
+msgid "Show &Crosshairs"
+msgstr "Показывать перекрестия"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1235
+msgid "Ctrl+3"
+msgstr "Ctrl+3"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1237
+msgid "Show Scale &Markers"
+msgstr "Показывать метки масштаба"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1238
+msgid "&Top"
+msgstr "&Сверху"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1240
+msgid "Ctrl+4"
+msgstr "Ctrl+4"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1242
+msgid "&Bottom"
+msgstr "С&низу"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1244
+msgid "Ctrl+5"
+msgstr "Ctrl+5"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1246
+msgid "&Left"
+msgstr "С&лева"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1248
+msgid "Ctrl+6"
+msgstr "Ctrl+6"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1250
+msgid "&Right"
+msgstr "С&права"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1252
+msgid "Ctrl+7"
+msgstr "Ctrl+7"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1254
+msgid "&Front"
+msgstr "Сп&ереди"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1256
+msgid "Ctrl+8"
+msgstr "Ctrl+8"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1258
+msgid "Bac&k"
+msgstr "Сза&ди"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1260
+msgid "Ctrl+9"
+msgstr "Ctrl+9"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1262
+msgid "&Diagonal"
+msgstr "&Аксонометрический"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1264
+msgid "Ctrl+0"
+msgstr "Ctrl+0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1266
+msgid "Ce&nter"
+msgstr "По &центру"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1268
+msgid "Ctrl+Shift+0"
+msgstr "Ctrl+Shift+0"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1270
+msgid "&Perspective"
+msgstr "Перспект&ива"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1271
+msgid "&Orthogonal"
+msgstr "Орто&гональная проекция"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1272
+msgid "&About"
+msgstr "&О программе"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1273
+msgid "&Documentation"
+msgstr "&Документация"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1274
+msgid "&Offline Documentation"
+msgstr "&Автономная документация"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1275
+msgid "&Offline Cheat Sheet"
+msgstr "Автономная &шпаргалка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1276
+msgid "Clear Recent"
+msgstr "Очистить список"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1277
+msgid "Export as &DXF..."
+msgstr "Экспортировать в &DXF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1278
+msgid "&Trust Current Design"
+msgstr "&Доверять текущему проекту"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1280
+msgid "Toggle trust for the active saved Python design"
+msgstr "Переключить доверие для активного сохранённого Python-проекта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1282
+msgid "&Revoke Trust for All Python Designs..."
+msgstr "&Отозвать доверие для всех Python-проектов…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1284
+msgid "Revoke trust for all Python designs and clear the trust store"
+msgstr "Отозвать доверие для всех Python-проектов и очистить хранилище доверия"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1286
+msgid "&Close"
+msgstr "&Закрыть"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1288
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1290
+msgid "&Preferences"
+msgstr "&Параметры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1291
+msgid "&Find..."
+msgstr "&Найти..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1293
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1295
+msgid "Fin&d and Replace..."
+msgstr "Найти и &заменить..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1297
+msgid "Ctrl+Alt+F"
+msgstr "Ctrl+Alt+F"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1299
+msgid "Find Ne&xt"
+msgstr "Искать следую&щее"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1301
+msgid "Ctrl+G"
+msgstr "Ctrl+G"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1303
+msgid "Find Pre&vious"
+msgstr "Искать пре&дыдущее"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1305
+msgid "Ctrl+Shift+G"
+msgstr "Ctrl+Shift+G"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1307
+msgid "Use Se&lection for Find"
+msgstr "Искать &выделенный текст"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1309
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1311
+msgid "J&ump to Next Error"
+msgstr "Перейти к следующей ошибке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1313
+msgid "Ctrl+Alt+E"
+msgstr "Ctrl+Alt+E"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1315
+msgid "&Flush Caches"
+msgstr "О&чистить кэш"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1316
+msgid "&PythonSCAD Homepage"
+msgstr "&Сайт PythonSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1317
+msgid "&Automatic Reload and Preview"
+msgstr "&Автоматическое обновление и предпросмотр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1318
+msgid "Export as &Image..."
+msgstr "Экспортировать в &растр..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1319
+msgid "Export as &CSG..."
+msgstr "Экспортировать в &CSG..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1320
+msgid "&Library Info"
+msgstr "Информация о &библиотеках"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1321
+msgid "Report issue..."
+msgstr "Сообщить о проблеме…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1322
+msgid "Show &Library Folder"
+msgstr "Показать папку &библиотеки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1323
+msgid "Show Backup Files"
+msgstr "Показать резервные копии"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1324
+msgid "Reset &View"
+msgstr "Сбросить вид"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1325
+msgid "Export as S&VG..."
+msgstr "Экспортировать в SVG..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1326
+msgid "Export as &3MF..."
+msgstr "Экспортировать в &3MF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1327
+msgid "Zoom &In"
+msgstr "Увеличить масштаб"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1329
+msgid "Ctrl+]"
+msgstr "Ctrl+]"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1331
+msgid "&Zoom Out"
+msgstr "Уменьшить масштаб"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1333
+msgid "Ctrl+["
+msgstr "Ctrl+["
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1335
+msgid "View &All"
+msgstr "Показать все"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1337
+msgid "Ctrl+Shift+V"
+msgstr "Ctrl+Shift+V"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1339
+msgid "Conv&ert Tabs to Spaces"
+msgstr "Прео&бразовать табуляцию в пробелы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1340
+msgid "&Toggle Bookmark"
+msgstr "Установить/убрать закладку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1342
+msgid "Ctrl+F2"
+msgstr "Ctrl+F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1344
+msgid "Jump to Next &Bookmark"
+msgstr "Перейти к следующей закладке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1346
+msgid "F2"
+msgstr "F2F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1348
+msgid "Jump to &Previous Bookmark"
+msgstr "Перейти к предыдущей закладке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1350
+msgid "Shift+F2"
+msgstr "Shift+F2"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1352
+msgid "&Full Screen"
+msgstr "&Полноэкранный режим"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1354
+msgid "F11"
+msgstr "F11"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1356
+msgid "&Hide Editor Toolbar"
+msgstr "Скрыть панель инструментов редактора"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1357
+msgid "U&nindent"
+msgstr "У&брать отступы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1359
+msgid "Ctrl+Shift+I"
+msgstr "Ctrl+Shift+I"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1361
+msgid "&Cheat Sheet"
+msgstr "&Шпаргалка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1362
+msgid "&Python Cheat Sheet"
+msgstr "&Шпаргалка по Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1363
+msgid "Export as PDF..."
+msgstr "Экспортировать в PDF..."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1364
+msgid "Hide &3D View Toolbar"
+msgstr "Скрыть панель инструментов просмотра 3D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1365
+msgid "&Next Window\tCtrl+K"
+msgstr "&Следующее окно\tCtrl+K"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1366
+msgid "&Previous Window\tCtrl+H"
+msgstr "&Предыдущее окно\tCtrl+H"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1367
+msgid "Insert Template"
+msgstr "Вставить шаблон"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1369
+msgid "Alt+Ins"
+msgstr "Alt+Ins"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1371
+msgid "Fold/Unfold All"
+msgstr "Свернуть/развернуть всё"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1372
+msgid "&Jump To"
+msgstr "Перейти к"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1374
+msgid "Ctrl+J"
+msgstr "Ctrl+J"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1376
+msgid "Create Virtual &Environment..."
+msgstr "Создать виртуальное &окружение…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1377
+msgid "&Select Virtual Environment..."
+msgstr "&Выбрать виртуальное окружение…"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1378
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:107
+msgid "Message"
+msgstr "Сообщение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1381
+msgid "&File"
+msgstr "&Файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1382
+msgid "Recen&t Files"
+msgstr "&Недавние файлы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1383
+msgid "&Examples"
+msgstr "&Примеры"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1384
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2628
+#: src/gui/Editor.cc:206 src/gui/Editor.cc:211 examples
+msgid "Python"
+msgstr "Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1385
+msgid "&Edit"
+msgstr "&Правка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1386
+msgid "&Design"
+msgstr "&Модель"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1387
+msgid "&View"
+msgstr "&Вид"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1388
+msgid "&Help"
+msgstr "&Справка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1389
+msgid "&Window"
+msgstr "&Окно"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1390
+msgid "Find"
+msgstr "Найти"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1391
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1395
+msgid "Replace"
+msgstr "Заменить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1393
+msgid "Search string"
+msgstr "Искать строчку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1394
+msgid "Replacement string"
+msgstr "Строка замены"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1397
+msgid "Previous"
+msgstr "Искать предыдущее"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1398
+msgid "Next"
+msgstr "След."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1399
+msgid "Done"
+msgstr "Готово"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MainWindow.h:1400
+msgid "Customizer Widget"
+msgstr "Виджет настрощика"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:215
+msgid "Ctrl + Shift + Middle-click"
+msgstr "Ctrl + Shift + средняя кнопка мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:216
+msgid "Left-click"
+msgstr "Щелчок левой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:217
+msgid "Ctrl + Left-click"
+msgstr "Ctrl + щелчок левой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:218
+msgid "Shift + Left-click"
+msgstr "Shift + щелчок левой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:219
+msgid "Ctrl + Shift + Right-click"
+msgstr "Ctrl + Shift + щелчок правой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:220
+msgid "Preset"
+msgstr "Предустановка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:221
+msgid "Right-click"
+msgstr "Щелчок правой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:222
+msgid "Ctrl + Middle-click"
+msgstr "Ctrl + средняя кнопка мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:223
+msgid "Shift + Middle-click"
+msgstr "Shift + средняя кнопка мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:224
+msgid "Ctrl + Right-click"
+msgstr "Ctrl + щелчок правой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:225
+msgid "Ctrl + Shift + Left-click"
+msgstr "Ctrl + Shift + щелчок левой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:226
+msgid "Shift + Right-click"
+msgstr "Shift + щелчок правой кнопкой"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_MouseConfigWidget.h:227
+msgid "Middle-click"
+msgstr "Средняя кнопка мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:106
+msgid "OctoPrint API Key Request"
+msgstr "Запрос ключа API OctoPrint"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OctoPrintApiKeyDialog.h:108
+#: src/openscad_gui.cc:869
+msgid "Retry"
+msgstr "Повторить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:76
+msgid "OpenGL Warning"
+msgstr "Предупреждение OpenGL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:77
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+"css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Lucida Grande'; font-size:13pt; "
+"font-weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+"css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Lucida Grande'; font-size:13pt; "
+"font-weight:400; font-style:normal;\">\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p></body></html>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:82
+msgid "Show this message again"
+msgstr "Показывать снова"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_OpenCSGWarningDialog.h:83
+msgid "Close"
+msgstr "Закрыть"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterCheckBox.h:60
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterComboBox.h:56
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:98
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterSlider.h:86
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterSpinBox.h:69
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterText.h:55
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterVector.h:108
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:154
+msgid "Form"
+msgstr "Форма"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterDescriptionWidget.h:99
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2752
+msgid "Parameter"
+msgstr "Параметр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:155
+msgid "Automatic Preview"
+msgstr "Автопредпросмотр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:156
+msgid "Show Details"
+msgstr "Показать описание"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:157
+msgid "Inline Details"
+msgstr "Описание в одну строку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:158
+msgid "Hide Details"
+msgstr "Скрыть описание"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:159
+msgid "Description Only"
+msgstr "Только описание"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:161
+#: src/gui/parameter/ParameterWidget.cc:232
+#: src/gui/parameter/ParameterWidget.cc:336
+#: src/gui/parameter/ParameterWidget.cc:504
+msgid "<design default>"
+msgstr "<параметры по умолчанию>"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:164
+msgid "preset selection"
+msgstr "выбор набора параметров"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:167
+msgid "Add new preset"
+msgstr "Создать новый набор параметров"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:169
+msgid "+"
+msgstr "+"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:171
+msgid "Remove current preset"
+msgstr "Удалить текущий набор параметров"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:173
+msgid "-"
+msgstr "-"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ParameterWidget.h:175
+msgid "More actions"
+msgstr "Дополнительные действия"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2614
+msgid "3D View"
+msgstr "Просмотр 3D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2615
+msgctxt "preferences"
+msgid "Advanced"
+msgstr "Дополнительно"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2616
+msgid "Editor"
+msgstr "Редактор"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2618
+msgid "Experimental"
+msgstr "Экспериментальные"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2620
+msgid "Enable/Disable experimental features"
+msgstr "Включить/Выключить экспериментальные возможности"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2622
+msgid "Axes"
+msgstr "Оси"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2624
+msgid "Input driver configuration and Axis mapping"
+msgstr "Конфигурация драйвера устройства ввода и соответствия осей"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2626
+msgid "Buttons"
+msgstr "Кнопки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2627
+msgid "Mouse"
+msgstr "Мышь"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2630
+msgid "Python Settings"
+msgstr "Настройки Python"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2632
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:178
+#: src/gui/MainWindow.cc:3714 src/gui/MainWindow.cc:3747
+#: src/gui/MainWindow.cc:3804
+msgid "3D Print"
+msgstr "3D Печать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2634
+msgid "3D Printing Services"
+msgstr "Сервисы 3D Печати"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2636
+msgid "Dialogs"
+msgstr "Диалоги"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2637
+msgid "AI"
+msgstr "ИИ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2639
+msgid "AI and LLM configurations"
+msgstr "Конфигурации ИИ и LLM"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2641
+msgid "Directory of the output file"
+msgstr "Каталог выходного файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2642
+msgid "Extension of the output file without leading dot"
+msgstr "Расширение выходного файла без начальной точки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2643
+msgid "Full path to the main source file"
+msgstr "Полный путь к основному исходному файлу"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2644
+msgid "Directory of the main source file"
+msgstr "Каталог основного исходного файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2645
+msgid "Full path to the output file"
+msgstr "Полный путь к выходному файлу"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2646
+msgid "Color scheme:"
+msgstr "Цветовая схема:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2647
+msgid "Show Warnings and Errors in 3D View"
+msgstr "Показывать ошибки и предупреждения в 3D виде"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2648
+msgid "mouse centric zoom"
+msgstr "масштабировать относительно мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2649
+msgid "Number Scroll"
+msgstr "Прокрутка цифр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2650
+#: src/core/Settings.cc:198
+msgid "Alt"
+msgstr "Alt"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2651
+#: src/core/Settings.cc:199
+msgid "Left Mouse Button"
+msgstr "Левая кнопка мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2652
+#: src/core/Settings.cc:200
+msgid "Either"
+msgstr "Оба"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2654
+msgid "Step Size"
+msgstr "Размер шага"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2655
+msgid "Number Scroll Via Mouse Wheel"
+msgstr "Прокрутка чисел с помощью колеса мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2656
+msgid "Modifier For Wheel Scroll "
+msgstr "Модификатор для прокрутки колеса мыши"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2657
+msgid "Autocomplete"
+msgstr "Автодополнение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2658
+msgid " Include defined modules"
+msgstr " Включать определённые модули"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2659
+msgid "Character Threshold"
+msgstr "Порог символов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2660
+msgid " Include defined functions"
+msgstr " Включать определённые функции"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2661
+msgid "Enable Autocompletion"
+msgstr "Включить автодополнение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2662
+msgid " Include defined variables"
+msgstr " Включать определённые переменные"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2663
+msgid "Mode"
+msgstr "Режим"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2664
+#: src/core/Settings.cc:540
+msgid "Parsed File Mode"
+msgstr "Режим разобранного файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2665
+#: src/core/Settings.cc:541
+msgid "Regex Input Text Mode"
+msgstr "Режим ввода текста RegExp"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2667
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2692
+msgid "Line wrap"
+msgstr "Перенос строк"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2668
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2681
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2687
+#: src/core/Settings.cc:45 src/core/Settings.cc:155 src/core/Settings.cc:166
+#: src/core/Settings.cc:172 src/gui/input/ButtonConfigWidget.cc:248
+msgid "None"
+msgstr "Нет"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2669
+#: src/core/Settings.cc:156
+msgid "Wrap at character boundaries"
+msgstr "Перенос с границы символа"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2670
+#: src/core/Settings.cc:157
+msgid "Wrap at word boundaries"
+msgstr "Перенос с границы слова"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2672
+msgid "Line wrap indentation"
+msgstr "Отступы в переносах"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2673
+msgid "Line wrap visualization"
+msgstr "Вид переносов строк"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2676
+#: src/core/Settings.cc:161
+msgid "Same"
+msgstr "Такой же"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2677
+#: src/core/Settings.cc:161
+msgid "Indented"
+msgstr "С отступами"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2679
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2711
+#: src/core/Settings.cc:189
+msgid "Indent"
+msgstr "Добавить отступ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2680
+msgid "Start"
+msgstr "Начало"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2682
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2688
+#: src/core/Settings.cc:167 src/core/Settings.cc:173
+msgid "Text"
+msgstr "Текст"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2683
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2689
+#: src/core/Settings.cc:168 src/core/Settings.cc:174
+msgid "Border"
+msgstr "Граница"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2684
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2690
+#: src/core/Settings.cc:169 src/core/Settings.cc:175
+msgid "Margin"
+msgstr "Поле"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2686
+msgid "End"
+msgstr "Конец"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2693
+msgid "Display"
+msgstr "Вид"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2694
+msgid "Highlight current line"
+msgstr "Выделять текущую строку"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2695
+msgid "Display Line Numbers"
+msgstr "Показывать номера строк"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2696
+msgid "Enable brace matching"
+msgstr "Подсвечивать парные скобки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2697
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2776
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2792
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2794
+msgid "Font"
+msgstr "Шрифт"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2698
+msgid "Color syntax highlighting"
+msgstr "Подсветка синтаксиса"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2699
+msgid "Ctrl/Cmd-Mouse-wheel zooms text"
+msgstr "Ctrl/Cmd-Колёсико-мыши увеличивает текст"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2700
+msgid "Use gvim as editor (requires restart)"
+msgstr "Использовать gvim в качестве редактора (требуется перезапуск)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2701
+msgid "Indentation"
+msgstr "Отступы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2702
+msgid "Auto Indent"
+msgstr "Автоматические отступы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2703
+msgid "Backspace unindents"
+msgstr "Backspace убирает отступы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2704
+msgid "Indent using"
+msgstr "Делать отступы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2705
+#: src/core/Settings.cc:187
+msgid "Spaces"
+msgstr "Пробелами"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2706
+#: src/core/Settings.cc:187
+msgid "Tabs"
+msgstr "Табуляцией"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2708
+msgid "Indentation width"
+msgstr "Ширина отступа"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2709
+msgid "Tab width"
+msgstr "Ширина табуляции"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2710
+msgid "Tab key function"
+msgstr "Функция клавиши Tab"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2712
+#: src/core/Settings.cc:190
+msgid "Insert Tab"
+msgstr "Вставить табуляцию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2714
+msgid "Show whitespace"
+msgstr "Показывать пробелы"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2715
+#: src/core/Settings.cc:178
+msgid "Never"
+msgstr "Никогда"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2716
+#: src/core/Settings.cc:179
+msgid "Always"
+msgstr "Всегда"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2717
+msgid "Only after indentation"
+msgstr "Только после отступа"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2719
+msgid "Size"
+msgstr "Размер"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2720
+msgid "Automatically check for updates"
+msgstr "Автоматически проверять обновления"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2721
+msgid "Include development snapshots"
+msgstr "Включая рабочие сборки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2722
+msgid "Check Now"
+msgstr "Проверить сейчас"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2723
+msgid "Last checked: "
+msgstr "Последняя проверка: "
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2724
+msgid "Experimental Features"
+msgstr "Экспериментальные функции"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2725
+msgid ""
+"These features are experimental.  They may change or be removed entirely "
+"without notice. You may enable them and use them and comment on them, but "
+"you must assume that they may not be in their final form and may never "
+"appear in an OpenSCAD release in any form."
+msgstr ""
+"Эти функции экспериментальные. Они могут измениться или быть полностью "
+"удалены без уведомления. Вы можете включать, использовать и комментировать "
+"их, но должны исходить из того, что они могут быть ещё не в окончательном "
+"виде и могут никогда не появиться в каком-либо выпуске OpenSCAD."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2726
+msgid "General"
+msgstr "Общие"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2727
+msgid "Default Print Service"
+msgstr "Сервис печати по умолчанию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2728
+msgid "Enable remote print services"
+msgstr "Включить удалённые сервисы печати"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2729
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:181
+#: src/gui/Preferences.cc:655
+msgid "OctoPrint"
+msgstr "OctoPrint"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2730
+msgid "URL"
+msgstr "URL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2731
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2835
+msgid "API Key"
+msgstr "Ключ API"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2732
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2733
+msgid "Load"
+msgstr "Загрузить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2735
+msgid "Check"
+msgstr "Проверить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2736
+msgid "Slicing Profile"
+msgstr "Профиль слайсера"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2737
+msgid "Slicing Engine"
+msgstr "Движок слайсера"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2738
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2744
+msgid "File Format"
+msgstr "Формат"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2739
+msgid "Action"
+msgstr "Действие"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2740
+msgid "Request"
+msgstr "Запрос"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2741
+msgid "Show"
+msgstr "Показать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2742
+msgid "Note: The API key is stored unencrypted in the application settings."
+msgstr "Примечание: ключ API сохранён без шифрования в настройках приложения."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2743
+#: src/gui/Preferences.cc:656
+msgid "Local Application"
+msgstr "Локальное приложение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2745
+msgid "File"
+msgstr "Файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2750
+msgid "Executable"
+msgstr "Исполняемый файл"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2754
+msgid ""
+"Directory for storing the exported file, leave empty to use the default "
+"system location."
+msgstr ""
+"Каталог для сохранения экспортируемого файла; оставьте пустым для "
+"использования системного расположения по умолчанию."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2757
+msgid "Temp Dir"
+msgstr "Временный каталог"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2759
+msgid "3D Preview (OpenCSG)"
+msgstr "3D-предпросмотр (OpenCSG)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2760
+msgid "Show capability warning"
+msgstr "Показывать предупреждение о возможностях"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2761
+msgid "Turn off rendering at "
+msgstr "Отключать отрисовку на "
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2762
+msgid "elements"
+msgstr "элементах"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2763
+msgid "Force Goldfeather"
+msgstr "Принудительно использовать Goldfeather"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2764
+msgid "3D Rendering"
+msgstr "3D-рендеринг"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2765
+msgid "Backend"
+msgstr "Бэкенд"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2766
+msgid "CGAL Cache size"
+msgstr "Размер кэша CGAL"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2767
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2769
+msgid "MB"
+msgstr "MБ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2768
+msgid "PolySet Cache size"
+msgstr "Размер кэша PolySet"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2770
+msgid "User Interface"
+msgstr "Интерфейс"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2771
+msgid "GUI theme"
+msgstr "Тема интерфейса"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2772
+msgid "Light"
+msgstr "Светлая"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2773
+msgid "Dark"
+msgstr "Тёмная"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2774
+msgid "Auto (follow system)"
+msgstr "Авто (как в системе)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2777
+msgid "Enable docking helper widgets in different places"
+msgstr "Включить закрепление вспомогательных виджетов в разных местах"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2778
+msgid "Enable undocking of helper widgets to separate windows"
+msgstr "Разрешить открепление вспомогательных виджетов в отдельные окна"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2779
+msgid "Enable user interface localization (requires restart of PythonSCAD)"
+msgstr "Включить локализацию интерфейса (необходимо перезапустить PythonSCAD)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2780
+msgid "Bring window to front after automatic reload"
+msgstr "Вывести окно на передний план после автоматической перезагрузки"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2781
+msgid "Play sound notification on render complete"
+msgstr "Проигрывать звук при завершении рендеринга"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2782
+msgid "Play sound when render completion time is at least"
+msgstr "Проигрывать звук при времени завершения рендеринга не менее"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2783
+msgid "sec"
+msgstr "сек"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2784
+#: src/gui/Preferences.cc:453
+msgid "When launching another instance with files:"
+msgstr "При запуске другого экземпляра с файлами:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2785
+#: src/gui/Preferences.cc:455
+msgid "Enable session management (save/restore tabs on quit, requires restart)"
+msgstr ""
+"Включить управление сеансами (сохранение/восстановление вкладок при выходе, "
+"требуется перезапуск)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2786
+#: src/gui/Preferences.cc:457
+msgid "Autosave session in background for crash recovery"
+msgstr "Автосохранение сеанса в фоне для восстановления после сбоя"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2787
+#: src/gui/Preferences.cc:458
+msgid "Autosave interval:"
+msgstr "Интервал автосохранения:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2788
+msgid "Console"
+msgstr "Консоль"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2789
+msgid "Clear console before Preview/Render"
+msgstr "Очищать консоль перед предпросмотром/рендерингом"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2790
+msgid "Maximum lines for Console to keep:"
+msgstr "Максимальное количество строк консоли:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2791
+msgid "(0 for unlimited)"
+msgstr "(0 без ограничений)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2793
+msgid "Customizer"
+msgstr "Настройщик"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2795
+msgid "OpenSCAD Language Features"
+msgstr "Возможности языка OpenSCAD"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2796
+msgid "Warnings"
+msgstr "Предупреждения"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2797
+msgid "Stop on the first warning"
+msgstr "Остановиться на первом предупреждении"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2798
+msgid "Check the parameter range for builtin modules"
+msgstr "Проверять диапазон параметров для встроенных модулей"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2799
+msgid "Warn when there is a parameter mismatch in user module calls"
+msgstr "Предупреждать при несовпадении параметров в вызовах модуля"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2800
+msgid "Trace"
+msgstr "Трассировка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2801
+msgid "Trace depth:"
+msgstr "Глубина трассировки:"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2802
+msgid "(max. number or trace messages)"
+msgstr "(макс. число сообщений трассировки)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2803
+msgid "Show parameters of usermodule calls in trace"
+msgstr "Показывать параметры вызовов usermodule в трассировке"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2804
+msgid "Render Summary"
+msgstr "Сводка по рендерингу"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2805
+msgid "Camera"
+msgstr "Камена"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2806
+msgid "Bounding Box"
+msgstr "Ограничивающий параллелепипед"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2807
+msgid "Measurements: Area"
+msgstr "Измерения: область"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2808
+msgid "Measurements: Volume"
+msgstr "Измерения: объём"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2809
+msgid "Export Features"
+msgstr "Особенности экспорта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2810
+msgid "Toolbar Export 3D"
+msgstr "Панель экспорта 3D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2811
+msgid "Toolbar Export 2D"
+msgstr "Панель экспорта 2D"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2812
+msgid "Debugging"
+msgstr "Отладка"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2813
+msgid "Enable tracing of HIDAPI events (requires restart of PythonSCAD)"
+msgstr ""
+"Включить отслеживание событий HIDAPI (необходимо перезапустить PythonSCAD)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2814
+msgid "Network"
+msgstr "Сеть"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2815
+msgid "Custom CA certificates (PEM)"
+msgstr "Пользовательские сертификаты УЦ (PEM)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2817
+msgid "Skip TLS certificate verification (insecure)"
+msgstr "Пропустить проверку TLS-сертификата (небезопасно)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2818
+msgid "Globally trust Python designs"
+msgstr "Глобально доверять Python-проектам"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2819
+msgid "Really (very dangerous)"
+msgstr "Действительно (очень опасно)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2820
+msgid "Dialog visibility"
+msgstr "Видимость диалогов"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2821
+msgid "Always show Welcome screen"
+msgstr "Показывать экран приветствия"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2822
+msgid "Always show PDF export dialog"
+msgstr "Всегда показывать диалог экспорта PDF"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2823
+msgid "Always show 3MF export dialog"
+msgstr "Всегда показывать диалог экспорта 3MF"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2824
+msgid "Always show SVG export dialog"
+msgstr "Всегда показывать диалог экспорта SVG"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2825
+msgid "Always show GCODE export dialog"
+msgstr "Всегда показывать диалог экспорта GCODE"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2826
+msgid "Always show Print Service dialog"
+msgstr "Всегда показывать диалог сервиса печати"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2827
+msgid "AI Preferences"
+msgstr "Настройки ИИ"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2828
+msgid ""
+"AI assistant integration is active. Configure your connection profiles and "
+"parameters below."
+msgstr ""
+"Интеграция ИИ-ассистента активна. Настройте профили подключения и параметры "
+"ниже."
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2829
+msgid "Profiles"
+msgstr "Профили"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2830
+msgid "Active Profile"
+msgstr "Активный профиль"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2831
+msgid "New Profile"
+msgstr "Новый профиль"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2832
+msgid "Delete"
+msgstr "Удалить"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2833
+msgid "API Configuration"
+msgstr "Конфигурация API"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2834
+msgid "API Endpoint"
+msgstr "Конечная точка API"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2836
+msgid "System Prompt / Instructions"
+msgstr "Системный промпт / инструкции"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2837
+msgid "Default User Prompt"
+msgstr "Промпт пользователя по умолчанию"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2838
+msgid "API Parameters"
+msgstr "Параметры API"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2839
+msgid "Add Parameter"
+msgstr "Добавить параметр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_Preferences.h:2840
+msgid "Remove Parameter"
+msgstr "Удалить параметр"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:180
+msgid "Run local Application"
+msgstr "Запустить локальное приложение"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:182
+msgid "File format"
+msgstr "Формат файла"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_PrintInitDialog.h:183
+msgid "Enable remote services that need network access"
+msgstr "Включить удалённые сервисы, требующие доступа к сети"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ProgressWidget.h:70
+msgid "%v / %m"
+msgstr "%v / %m"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:86
+msgid "Sharing Design on pythonscad.org"
+msgstr "Публикация проекта на pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:87
+msgid "Design name"
+msgstr "Имя проекта"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:88
+msgid "Author name(optional)"
+msgstr "Имя автора (необязательно)"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ShareDesignDialog.h:89
+msgid "Publish on pythonscad.org"
+msgstr "Опубликовать на pythonscad.org"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:271
+msgid "Aspect Ratio"
+msgstr "Соотношение сторон"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:272
+msgid "Width"
+msgstr "Ширина"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:273
+msgid "Height"
+msgstr "Высота"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:275
+msgid "Lock"
+msgstr "Фиксировать"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:276
+msgid "Details"
+msgstr "Подробности"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:277
+msgid "Distance"
+msgstr "Расстояние"
+
+#: build/OpenSCADLibInternal_autogen/include/ui_ViewportControl.h:278
+msgid "FOV"
+msgstr "FOV"
+
+#: src/core/Settings.cc:49
+#, c-format
+msgid "Axis %d"
+msgstr "Ось %d"
+
+#: src/core/Settings.cc:53
+#, c-format
+msgid "Axis %d (inverted)"
+msgstr "Ось %d (инвертирована)"
+
+#: src/core/Settings.cc:181
+msgid "After indentation"
+msgstr "После отступа"
+
+#: src/core/Settings.cc:212
+msgid "Open in new window"
+msgstr "Открыть в новом окне"
+
+#: src/core/Settings.cc:213
+msgid "Reuse active window"
+msgstr "Использовать активное окно"
+
+#: src/core/Settings.cc:224
+msgid "Upload only"
+msgstr "Только загрузить"
+
+#: src/core/Settings.cc:225
+msgid "Upload & Slice"
+msgstr "Загрузить и нарезать"
+
+#: src/core/Settings.cc:226
+msgid "Upload, Slice & Select for printing"
+msgstr "Загрузить, нарезать и подготовить печать"
+
+#: src/core/Settings.cc:227
+msgid "Upload, Slice & Start printing"
+msgstr "Загрузить, нарезать и начать печать"
+
+#: src/core/Settings.cc:446
+msgid "Use colors from model"
+msgstr "Использовать цвета из модели"
+
+#: src/core/Settings.cc:448
+msgid "Use selected color only"
+msgstr "Использовать только выбранный цвет"
+
+#: src/core/Settings.cc:455
+msgid "Millimeter"
+msgstr "Миллиметр"
+
+#: src/core/Settings.cc:459
+msgid "Feet"
+msgstr "Футы"
+
+#: src/core/Settings.cc:467
+msgid "Color"
+msgstr "Цвет"
+
+#: src/core/Settings.cc:468
+msgid "Base Material"
+msgstr "Базовый материал"
+
+#: src/core/Settings.cc:530
+msgid "Alphabetical"
+msgstr "По алфавиту"
+
+#: src/glview/Camera.cc:208
+#, c-format
+msgid ""
+"Viewport: translate = [ %.2f %.2f %.2f ], rotate = [ %.2f %.2f %.2f ], "
+"distance = %.2f, fov = %.2f"
+msgstr ""
+"Область просмотра: translate = [ %.2f %.2f %.2f ], rotate = [ %.2f %.2f "
+"%.2f ], distance = %.2f, fov = %.2f"
+
+#: src/gui/ai/ChatWidget.cc:101 src/gui/ai/ChatWidget.cc:454
+msgid "Thinking..."
+msgstr "Думаю…"
+
+#: src/gui/ai/ChatWidget.cc:110
+msgid "Thinking"
+msgstr "Думаю"
+
+#: src/gui/ai/ChatWidget.cc:153
+msgid "Export Chat..."
+msgstr "Экспортировать чат…"
+
+#: src/gui/ai/ChatWidget.cc:154
+msgid "Import Chat..."
+msgstr "Импортировать чат…"
+
+#: src/gui/ai/ChatWidget.cc:156
+msgid "Copy as Markdown"
+msgstr "Копировать как Markdown"
+
+#: src/gui/ai/ChatWidget.cc:200 src/gui/ai/ChatWidget.cc:613
+msgid ""
+"Hello! I am your OpenSCAD AI assistant. Ask me to write some code, e.g. "
+"\"draw a sphere\" or \"create a box with a hole\"."
+msgstr ""
+"Здравствуйте! Я ваш ИИ-ассистент OpenSCAD. Попросите меня написать код, "
+"например «нарисуй сферу» или «создай куб с отверстием»."
+
+#: src/gui/ai/ChatWidget.cc:215
+msgid "AI proposed code changes:"
+msgstr "ИИ предлагает изменения кода:"
+
+#: src/gui/ai/ChatWidget.cc:218
+msgid "Review & Apply"
+msgstr "Просмотреть и применить"
+
+#: src/gui/ai/ChatWidget.cc:223
+msgid "Discard"
+msgstr "Отменить"
+
+#: src/gui/ai/ChatWidget.cc:291 src/gui/ai/ChatWidget.cc:634
+msgid "Stop"
+msgstr "Стоп"
+
+#: src/gui/ai/ChatWidget.cc:481 src/gui/ai/ChatWidget.cc:488
+msgid "Viewport Error"
+msgstr "Ошибка окна просмотра"
+
+#: src/gui/ai/ChatWidget.cc:482
+msgid "Could not find active 3D Viewport to grab screen."
+msgstr "Не удалось найти активное окно 3D-просмотра для захвата экрана."
+
+#: src/gui/ai/ChatWidget.cc:488
+msgid "Failed to capture 3D viewport frame."
+msgstr "Не удалось захватить кадр окна 3D-просмотра."
+
+#: src/gui/ai/ChatWidget.cc:509
+msgid "Image Files (*.png *.jpg *.jpeg *.webp)"
+msgstr "Файлы изображений (*.png *.jpg *.jpeg *.webp)"
+
+#: src/gui/ai/ChatWidget.cc:517
+msgid "File Error"
+msgstr "Ошибка файла"
+
+#: src/gui/ai/ChatWidget.cc:517
+msgid "Could not open the selected image file."
+msgstr "Не удалось открыть выбранный файл изображения."
+
+#: src/gui/ai/ChatWidget.cc:577
+msgid "[Img]"
+msgstr "[Img]"
+
+#: src/gui/ai/ChatWidget.cc:582
+msgid "Remove attachment"
+msgstr "Удалить вложение"
+
+#: src/gui/ai/ChatWidget.cc:902
+msgid "Export Chat History"
+msgstr "Экспортировать историю чата"
+
+#: src/gui/ai/ChatWidget.cc:902 src/gui/ai/ChatWidget.cc:949
+msgid "JSON Files (*.json)"
+msgstr "Файлы JSON (*.json)"
+
+#: src/gui/ai/ChatWidget.cc:938
+msgid "Export Warning"
+msgstr "Предупреждение при экспорте"
+
+#: src/gui/ai/ChatWidget.cc:938
+msgid "Could not write to the chosen file."
+msgstr "Не удалось записать в выбранный файл."
+
+#: src/gui/ai/ChatWidget.cc:943
+msgid "Export Successful"
+msgstr "Экспорт выполнен успешно"
+
+#: src/gui/ai/ChatWidget.cc:943
+msgid "Chat history exported successfully."
+msgstr "История чата успешно экспортирована."
+
+#: src/gui/ai/ChatWidget.cc:949
+msgid "Import Chat History"
+msgstr "Импортировать историю чата"
+
+#: src/gui/ai/ChatWidget.cc:957 src/gui/ai/ChatWidget.cc:965
+#: src/gui/ai/ChatWidget.cc:970 src/gui/ai/ChatWidget.cc:1013
+msgid "Import Warning"
+msgstr "Предупреждение при импорте"
+
+#: src/gui/ai/ChatWidget.cc:957
+msgid "Could not open the selected file."
+msgstr "Не удалось открыть выбранный файл."
+
+#: src/gui/ai/ChatWidget.cc:971
+msgid "Selected file does not contain a valid chat history array."
+msgstr "Выбранный файл не содержит допустимого массива истории чата."
+
+#: src/gui/ai/ChatWidget.cc:1016
+msgid "Import Successful"
+msgstr "Импорт выполнен успешно"
+
+#: src/gui/ai/ChatWidget.cc:1016
+msgid "Chat history imported successfully."
+msgstr "История чата успешно импортирована."
+
+#: src/gui/ai/ChatWidget.cc:1051
+msgid "Chat Copied"
+msgstr "Чат скопирован"
+
+#: src/gui/ai/ChatWidget.cc:1052
+msgid "Chat conversation copied to clipboard as Markdown."
+msgstr "Разговор чата скопирован в буфер обмена в формате Markdown."
+
+#: src/gui/Animate.cc:207
+msgid "press to pause animation"
+msgstr "Нажмите для приостановки анимации"
+
+#: src/gui/Animate.cc:211
+msgid "press to start animation"
+msgstr "Нажмите для запуска анимации"
+
+#: src/gui/Animate.cc:214
+msgid "incorrect values"
+msgstr "Неправильные значения"
+
+#: src/gui/ColorList.cc:207
+msgid "Filter (%1 colors found)"
+msgstr "Фильтр (найдено цветов: %1)"
+
+#: src/gui/Console.cc:188
+msgid "Save console content"
+msgstr "Сохранить содержимое консоли"
+
+#: src/gui/Editor.cc:206
+msgid "The active design is not a Python design."
+msgstr "Активный проект не является Python-проектом."
+
+#: src/gui/Editor.cc:212
+msgid ""
+"Untitled buffers are already trusted. Save to a file if you need a "
+"persistent trust entry."
+msgstr ""
+"Безымянные буферы уже доверенные. Сохраните в файл, если нужна постоянная "
+"запись доверия."
+
+#: src/gui/Export3mfDialog.cc:80
+msgid ""
+"This PythonSCAD build uses lib3mf version 1. Setting the decimal precision "
+"for export needs version 2 or later."
+msgstr ""
+"Эта сборка PythonSCAD использует lib3mf версии 1. Задание точности "
+"десятичных знаков для экспорта требует версии 2 или выше."
+
+#: src/gui/ExternalToolInterface.cc:188
+msgid "Exported design exceeds the service upload limit of (%1 MB)."
+msgstr "Экспортированный проект превышает лимит загрузки сервиса (%1 МБ)."
+
+#: src/gui/FontList.cc:403
+msgid "Styled font name"
+msgstr "Форматированное имя шрифта"
+
+#: src/gui/FontList.cc:404
+msgid "Font style"
+msgstr "Стиль шрифта"
+
+#: src/gui/FontList.cc:407
+msgid "File name"
+msgstr "Имя файла"
+
+#: src/gui/FontList.cc:408
+msgid "File path"
+msgstr "Путь к файлу"
+
+#: src/gui/FontList.cc:409
+msgid "Hash"
+msgstr "#"
+
+#: src/gui/input/AxisConfigWidget.h:89
+msgid ""
+"This driver was not enabled during build time and is thus not available."
+msgstr "Драйвер не был включён при компиляции и поэтому недоступен."
+
+#: src/gui/input/AxisConfigWidget.h:92
+msgid ""
+"The DBUS driver is not for actual devices but for remote control, Linux only."
+msgstr ""
+"Драйвер DBUS предназначен не для реальных устройств, а для удалённого "
+"контроля (только Linux)."
+
+#: src/gui/input/AxisConfigWidget.h:94
+msgid ""
+"The HIDAPI driver communicates directly with the 3D mice, Windows and macOS."
+msgstr "Драйвер HIDAPI работает непосредственно с 3D мышью (Windows и macOS)."
+
+#: src/gui/input/AxisConfigWidget.h:96
+msgid ""
+"The SpaceNav driver enables 3D-input-devices using the spacenavd daemon, "
+"Linux only."
+msgstr ""
+"Драйвер SpaceNav включает 3D устройства, использующие службу spacenavd "
+"(только Linux)."
+
+#: src/gui/input/AxisConfigWidget.h:98
+msgid ""
+"The Joystick driver uses the Linux joystick device (fixed to /dev/input/"
+"js0), Linux only."
+msgstr "Драйвер джойстика использует устройство /dev/input/js0 (только Linux)."
+
+#: src/gui/input/AxisConfigWidget.h:100
+msgid "The QGAMEPAD driver is for multiplattform Gamepad Support."
+msgstr "Драйвер QGAMEPAD для мультиплатформенной поддержки геймпадов."
+
+#: src/gui/input/ButtonConfigWidget.cc:249
+msgid "Toggle Perspective"
+msgstr "Переключить перспективу"
+
+#: src/gui/MainWindow.cc:1259
+msgid "Compile error."
+msgstr "Ошибка компиляции."
+
+#: src/gui/MainWindow.cc:1262
+msgid "Error while compiling '%1'."
+msgstr "«%1»: ошибка компиляции"
+
+#: src/gui/MainWindow.cc:1267
+msgid "Compilation generated %1 warning."
+msgid_plural "Compilation generated %1 warnings."
+msgstr[0] "При компиляции создано %1 предупреждение."
+msgstr[1] "При компиляции создано %1 предупреждения."
+msgstr[2] "При компиляции выведено %1 предупреждений."
+
+#: src/gui/MainWindow.cc:1280
+msgid ""
+" For details see the <a href=\"#errorlog\">error log</a> and <a "
+"href=\"#console\">console window</a>."
+msgstr ""
+"Подробнее см. в <a href=\"#errorlog\">журнале ошибок</a> и <a "
+"href=\"#console\">окне консоли</a>."
+
+#: src/gui/MainWindow.cc:1667 src/gui/TabManager.cc:482
+msgid "Session Save"
+msgstr "Сохранение сеанса"
+
+#: src/gui/MainWindow.cc:1668
+msgid "Could not save the session."
+msgstr "Не удалось сохранить сеанс."
+
+#: src/gui/MainWindow.cc:1669
+msgid ""
+"%1\n"
+"\n"
+"%2"
+msgstr ""
+"%1\n"
+"\n"
+"%2"
+
+#: src/gui/MainWindow.cc:1670
+msgid "Try Again"
+msgstr "Повторить"
+
+#: src/gui/MainWindow.cc:1672
+msgid "Quit Without Saving"
+msgstr "Выйти без сохранения"
+
+#: src/gui/MainWindow.cc:1673
+msgid "Keep Open"
+msgstr "Оставить открытым"
+
+#: src/gui/MainWindow.cc:1865
+msgid "Revoke All Trusted Designs"
+msgstr "Отозвать доверие для всех проектов"
+
+#: src/gui/MainWindow.cc:1866
+msgid ""
+"This will revoke trust for all Python designs.\n"
+"\n"
+"Are you sure?"
+msgstr ""
+"Это отзовёт доверие для всех Python-проектов.\n"
+"\n"
+"Вы уверены?"
+
+#: src/gui/MainWindow.cc:1908 src/gui/MainWindow.cc:1915
+#: src/gui/MainWindow.cc:1924 src/gui/MainWindow.cc:1984
+#: src/gui/MainWindow.cc:1989
+msgid "Create Virtual Environment"
+msgstr "Создать виртуальное окружение"
+
+#: src/gui/MainWindow.cc:1922
+msgid "Creating Python virtual environment. Please wait..."
+msgstr "Создание виртуального окружения Python. Подождите…"
+
+#: src/gui/MainWindow.cc:2007
+msgid "Select Virtual Environment"
+msgstr "Выбрать виртуальное окружение"
+
+#: src/gui/MainWindow.cc:2611 src/gui/MainWindow.cc:2636
+#: src/gui/TabManager.cc:441 src/gui/TabManager.cc:547
+msgid "Application"
+msgstr "Приложение"
+
+#: src/gui/MainWindow.cc:2612
+msgid ""
+"The file has changed on disk, but this tab has unsaved edits.\n"
+"Reloading will discard your changes.\n"
+"\n"
+"Do you really want to reload the file?"
+msgstr ""
+"Файл на диске изменился, но на этой вкладке есть несохранённые правки.\n"
+"При перезагрузке изменения будут потеряны.\n"
+"\n"
+"Действительно перезагрузить файл?"
+
+#: src/gui/MainWindow.cc:2630
+msgid ""
+"You have unsaved customizer preset edits.\n"
+"Reloading will discard your preset changes.\n"
+"\n"
+"Do you really want to reload the presets?"
+msgstr ""
+"У вас есть несохранённые правки предустановок настройщика.\n"
+"При перезагрузке изменения предустановок будут потеряны.\n"
+"\n"
+"Действительно перезагрузить предустановки?"
+
+#: src/gui/MainWindow.cc:2633
+msgid ""
+"The customizer presets file has changed on disk, but this tab has unsaved "
+"preset edits.\n"
+"Reloading will discard your preset changes.\n"
+"\n"
+"Do you really want to reload the presets?"
+msgstr ""
+"Файл предустановок настройщика на диске изменился, но на этой вкладке есть несохранённые правки предустановок.\n"
+"При перезагрузке изменения предустановок будут потеряны.\n"
+"\n"
+"Действительно перезагрузить предустановки?"
+
+#: src/gui/MainWindow.cc:3341
+msgid "Click to change language"
+msgstr "Щелчок для смены языка"
+
+#: src/gui/MainWindow.cc:3386
+msgid "Auto-detect from file extension"
+msgstr "Автоопределение по расширению файла"
+
+#: src/gui/MainWindow.cc:3715
+msgid "The design has not been rendered yet (F6)."
+msgstr "Дизайн ещё не был отрендерен (F6)."
+
+#: src/gui/MainWindow.cc:3716
+msgid "Render the design and print, or cancel."
+msgstr "Отрендерить дизайн и напечатать или отменить."
+
+#: src/gui/MainWindow.cc:3717
+msgid "Render the design and export, or cancel."
+msgstr "Отрендерить дизайн и экспортировать или отменить."
+
+#: src/gui/MainWindow.cc:3722 src/gui/MainWindow.cc:3755
+#: src/gui/MainWindow.cc:3816
+msgid "Render and Print"
+msgstr "Рендер и печать"
+
+#: src/gui/MainWindow.cc:3722 src/gui/MainWindow.cc:3755
+#: src/gui/MainWindow.cc:3816
+msgid "Render and Export"
+msgstr "Рендер и экспорт"
+
+#: src/gui/MainWindow.cc:3740 src/gui/UnsavedChangesDialog.cc:105
+#: src/gui/UnsavedChangesDialog.cc:121
+msgid "Untitled"
+msgstr "Безымянный"
+
+#: src/gui/MainWindow.cc:3748
+msgid "The current render belongs to a different tab (%1)."
+msgstr "Текущий рендер принадлежит другой вкладке (%1)."
+
+#: src/gui/MainWindow.cc:3749
+msgid "Use that tab's render, render this tab first, or cancel."
+msgstr ""
+"Использовать рендер той вкладки, сначала отрендерить эту, или отменить."
+
+#: src/gui/MainWindow.cc:3750
+msgid "Export that tab's render, render this tab first, or cancel."
+msgstr ""
+"Экспортировать рендер той вкладки, сначала отрендерить эту, или отменить."
+
+#: src/gui/MainWindow.cc:3753
+msgid "Use Other Tab's Render"
+msgstr "Использовать рендер другой вкладки"
+
+#: src/gui/MainWindow.cc:3753
+msgid "Export Other Tab's Render"
+msgstr "Экспортировать рендер другой вкладки"
+
+#: src/gui/MainWindow.cc:3783
+msgid "Nothing to export! Try rendering first (press F6)"
+msgstr "Нечего экспортировать! Сначала выполните рендер (F6)"
+
+#: src/gui/MainWindow.cc:3805
+msgid "The design has changed since it was last rendered (F6)."
+msgstr "Модель изменилась после последнего рендера (F6)."
+
+#: src/gui/MainWindow.cc:3807
+msgid ""
+"Print the last rendered geometry, render the current design first, or cancel."
+msgstr ""
+"Напечатайте последнюю отрендеренную геометрию, сначала выполните рендер "
+"текущей модели или отмените."
+
+#: src/gui/MainWindow.cc:3808
+msgid ""
+"Export the last rendered geometry, render the current design first, or "
+"cancel."
+msgstr ""
+"Экспортируйте последнюю отрендеренную геометрию, сначала выполните рендер "
+"текущей модели или отмените."
+
+#: src/gui/MainWindow.cc:3814
+msgid "Use Previous"
+msgstr "Использовать предыдущее"
+
+#: src/gui/MainWindow.cc:3814
+msgid "Export Previous"
+msgstr "Экспортировать предыдущее"
+
+#: src/gui/MainWindow.cc:3837
+msgid "Current top level object is not a %1D object."
+msgstr "Текущий объект верхнего уровня не является %1D-объектом."
+
+#: src/gui/MainWindow.cc:3843
+msgid "Current top level object is empty."
+msgstr "Текущий объект верхнего уровня пуст."
+
+#: src/gui/MainWindow.cc:3936
+msgid "ASCII STL"
+msgstr "ASCII STL"
+
+#: src/gui/MainWindow.cc:3938
+msgid "Binary STL"
+msgstr "Двоичный STL"
+
+#: src/gui/MainWindow.cc:3985
+msgid "By Extension (*.*)"
+msgstr "По расширению (*.*)"
+
+#: src/gui/MainWindow.cc:4071
+msgid "E&xport to %1"
+msgstr "&Экспорт в %1"
+
+#: src/gui/MainWindow.cc:4157
+msgid "Nothing to export. Please try compiling first."
+msgstr "Нечего экспортировать. Сначала скомпилируйте."
+
+#: src/gui/MainWindow.cc:4327 src/gui/MainWindow.cc:4342
+msgid ""
+"The given filename does not have any known file extension. Please enter a "
+"known file extension or select a file format from the file format list."
+msgstr ""
+"Указанное имя файла не имеет известного расширения. Введите известное "
+"расширение или выберите формат из списка."
+
+#: src/gui/MainWindow.cc:4355 src/gui/TabManager.cc:405
+msgid ""
+"%1 already exists.\n"
+"Do you want to replace it?"
+msgstr ""
+"%1 уже существует.\n"
+"Перезаписать?"
+
+#: src/gui/MainWindow.cc:4844 src/gui/MainWindow.cc:5769
+msgid "&AI Chat"
+msgstr "ИИ-&чат"
+
+#: src/gui/MainWindow.cc:5761
+msgid "&Editor"
+msgstr "&Редактор"
+
+#: src/gui/MainWindow.cc:5762
+msgid "&Console"
+msgstr "&Консоль"
+
+#: src/gui/MainWindow.cc:5763
+msgid "C&ustomizer"
+msgstr "Настройщик"
+
+#: src/gui/MainWindow.cc:5764
+msgid "Error &Log"
+msgstr "&Журнал ошибок"
+
+#: src/gui/MainWindow.cc:5765
+msgid "&Animate"
+msgstr "&Анимация"
+
+#: src/gui/MainWindow.cc:5766
+msgid "&Font List"
+msgstr "Список &шрифтов"
+
+#: src/gui/MainWindow.cc:5767
+msgid "C&olor List"
+msgstr "Список &цветов"
+
+#: src/gui/MainWindow.cc:5768
+msgid "&Viewport Control"
+msgstr "&Управление вьюпортом"
+
+#: src/gui/Network.h:168
+msgid "Timeout error"
+msgstr "Превышено время ожидания"
+
+#: src/gui/OctoPrintApiKeyDialog.cc:58
+msgid "API key created, waiting for approval in OctoPrint..."
+msgstr "Ключ API создан, ожидание подтверждения в OctoPrint…"
+
+#: src/gui/OctoPrintApiKeyDialog.cc:89
+msgid "API key approved."
+msgstr "Ключ API подтверждён."
+
+#: src/gui/OctoPrintApiKeyDialog.cc:99
+msgid "API key approval failed."
+msgstr "Не удалось подтвердить ключ API."
+
+#: src/gui/OpenSCADApp.cc:98
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+#: src/gui/OpenSCADApp.cc:102
+msgid "Critical Error"
+msgstr "Критическая ошибка"
+
+#: src/gui/OpenSCADApp.cc:103
+msgid ""
+"A critical error was caught. The application may have become unstable:\n"
+"%1"
+msgstr ""
+"Критическая ошибка. Приложение может работать нестабильно:\n"
+"%1"
+
+#: src/gui/OpenSCADApp.cc:129
+msgid ""
+"Fontconfig needs to update its font cache.\n"
+"This can take up to a couple of minutes."
+msgstr ""
+"Библиотеке Fontconfig требуется обновить кеш шрифтов.\n"
+"Это может занять несколько минут."
+
+#: src/gui/parameter/ParameterWidget.cc:179
+msgid "Collapse All"
+msgstr "Свернуть всё"
+
+#: src/gui/parameter/ParameterWidget.cc:182
+msgid "Expand All"
+msgstr "Развернуть всё"
+
+#: src/gui/parameter/ParameterWidget.cc:270
+msgid "Saving presets"
+msgstr "Сохранение предустановок"
+
+#: src/gui/parameter/ParameterWidget.cc:271
+msgid "%1 was found, but was unreadable. Do you want to overwrite %1?"
+msgstr "Файл %1 обнаружен, но не может быть прочтён. Перезаписать %1?"
+
+#: src/gui/parameter/ParameterWidget.cc:618
+msgid "Create new set of parameter"
+msgstr "Создать новый набор параметров"
+
+#: src/gui/parameter/ParameterWidget.cc:618
+msgid "Enter name of the parameter set"
+msgstr "Введите название нового набора параметров"
+
+#: src/gui/parameter/ParameterWidget.cc:674
+msgid "New set "
+msgstr "Новый набор "
+
+#: src/gui/Preferences.cc:300
+msgid "Parameter Key"
+msgstr "Ключ параметра"
+
+#: src/gui/Preferences.cc:300
+msgid "Parameter Value"
+msgstr "Значение параметра"
+
+#: src/gui/Preferences.cc:316 src/gui/Preferences.cc:321
+msgid "Ollama Local"
+msgstr "Ollama локально"
+
+#: src/gui/Preferences.cc:459
+msgid " seconds"
+msgstr " секунд"
+
+#: src/gui/Preferences.cc:484 src/gui/Preferences.cc:489
+#: src/gui/Preferences.cc:1491 src/gui/Preferences.cc:1530
+msgid "<Default>"
+msgstr "<Default>"
+
+#: src/gui/Preferences.cc:654
+msgid "NONE"
+msgstr "НЕТ"
+
+#: src/gui/Preferences.cc:1220
+msgid "Select CA certificate"
+msgstr "Выбрать сертификат УЦ"
+
+#: src/gui/Preferences.cc:1221
+msgid "Certificate files (*.pem *.crt *.cer);;All files (*)"
+msgstr "Файлы сертификатов (*.pem *.crt *.cer);;Все файлы (*)"
+
+#: src/gui/Preferences.cc:1474
+msgid "Success: Server Version = %2, API Version = %1"
+msgstr "Выполнено. Версия сервера = %2, версия API = %1"
+
+#: src/gui/Preferences.cc:1476 src/gui/Preferences.cc:1501
+#: src/gui/Preferences.cc:1540
+msgid "Error"
+msgstr "Ошибка"
+
+#: src/gui/Preferences.cc:1617
+msgid "New AI Profile"
+msgstr "Новый профиль ИИ"
+
+#: src/gui/Preferences.cc:1617
+msgid "Profile name:"
+msgstr "Имя профиля:"
+
+#: src/gui/Preferences.cc:1622
+msgid "Duplicate Profile"
+msgstr "Дублировать профиль"
+
+#: src/gui/Preferences.cc:1622
+msgid "A profile with that name already exists."
+msgstr "Профиль с таким именем уже существует."
+
+#: src/gui/Preferences.cc:1684
+msgid "Delete AI Profile"
+msgstr "Удалить профиль ИИ"
+
+#: src/gui/Preferences.cc:1685
+msgid "Delete profile \"%1\"?"
+msgstr "Удалить профиль «%1»?"
+
+#: src/gui/QGLView.cc:194
+msgid ""
+"Warning: Missing OpenGL capabilities for OpenCSG - OpenCSG has been "
+"disabled.\n"
+"\n"
+msgstr ""
+"Предупреждение: не найдены расширения OpenGL для OpenCSG. OpenCSG был "
+"отключен.\n"
+"\n"
+
+#: src/gui/QGLView.cc:196
+msgid ""
+"It is highly recommended to use PythonSCAD on a system with OpenGL 2.0 or "
+"later.\n"
+"Your renderer information is as follows:\n"
+msgstr ""
+"Крайне рекомендуется использовать OpenSCAD на системе с поддержкой OpenGL "
+"2.0 или новее.\n"
+"Информация о модуле рендеринга:\n"
+
+#: src/gui/QGLView.cc:200
+msgid ""
+"GLEW version %1\n"
+"%2 (%3)\n"
+"OpenGL version %4\n"
+msgstr ""
+"Версия GLEW %1\n"
+"%2 (%3)\n"
+"Версия OpenGL %4\n"
+
+#: src/gui/QGLView.cc:206
+msgid ""
+"GLAD version %1\n"
+"%2 (%3)\n"
+"OpenGL version %4\n"
+msgstr ""
+"Версия GLAD %1\n"
+"%2 (%3)\n"
+"Версия OpenGL %4\n"
+
+#: src/gui/ScintillaEditor.cc:202
+msgid "This Python design is not trusted. Execution is disabled."
+msgstr "Этому Python-проекту не доверяют. Выполнение отключено."
+
+#: src/gui/ScintillaEditor.cc:206
+msgid "Trust Design"
+msgstr "Доверять проекту"
+
+#: src/gui/TabManager.cc:372
+msgid "Python script (*.py)"
+msgstr "Скрипт Python (*.py)"
+
+#: src/gui/TabManager.cc:375 src/gui/TabManager.cc:380
+msgid "OpenSCAD script (*.scad)"
+msgstr "Скрипт OpenSCAD (*.scad)"
+
+#: src/gui/TabManager.cc:383
+msgid "All files (*)"
+msgstr "Все файлы (*)"
+
+#: src/gui/TabManager.cc:442
+msgid "Cannot open design file \"%1\": path is a directory."
+msgstr "Не удалось открыть файл проекта «%1»: путь указывает на каталог."
+
+#: src/gui/TabManager.cc:483
+msgid ""
+"Could not write session file:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Session changes may be lost."
+msgstr ""
+"Не удалось записать файл сеанса:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Изменения сеанса могут быть потеряны."
+
+#: src/gui/TabManager.cc:492
+msgid "Unable to create the session directory."
+msgstr "Не удалось создать каталог сеанса."
+
+#: src/gui/TabManager.cc:548
+msgid ""
+"The file \"%1\" does not exist.\n"
+"\n"
+"Do you want to create it?"
+msgstr ""
+"Файл «%1» не существует.\n"
+"\n"
+"Создать его?"
+
+#: src/gui/TabManager.cc:1079
+msgid "Copy file name"
+msgstr "Скопировать имя файла"
+
+#: src/gui/TabManager.cc:1085
+msgid "Copy full path"
+msgstr "Скопировать полный путь"
+
+#: src/gui/TabManager.cc:1091
+msgid "Open Folder"
+msgstr "Открыть папку"
+
+#: src/gui/TabManager.cc:1096
+msgid "Close Tab"
+msgstr "Закрыть вкладку"
+
+#: src/gui/TabManager.cc:1101
+msgid "Close All But This Tab"
+msgstr "Закрыть все вкладки, кроме этой"
+
+#: src/gui/TabManager.cc:1378
+msgid "Do you want to save the changes you made to %1?"
+msgstr "Сохранить изменения в %1?"
+
+#: src/gui/TabManager.cc:1379
+msgid "Your changes will be lost if you don't save them."
+msgstr "Изменения будут потеряны, если не сохранить их."
+
+#: src/gui/TabManager.cc:1384
+msgid "Don't save"
+msgstr "Не сохранять"
+
+#: src/gui/TabManager.cc:1875 src/gui/TabManager.cc:1904
+#: src/gui/TabManager.cc:1911 src/gui/TabManager.cc:1939
+#: src/gui/TabManager.cc:2181
+msgid "Session Restore"
+msgstr "Восстановление сеанса"
+
+#: src/gui/TabManager.cc:1876
+msgid ""
+"The session file was created by a newer version of PythonSCAD (session "
+"version %1, but this build only supports up to version %2)."
+msgstr ""
+"Файл сеанса создан более новой версией PythonSCAD (версия сеанса %1, эта "
+"сборка поддерживает только до версии %2)."
+
+#: src/gui/TabManager.cc:1881
+msgid ""
+"Exit to keep the session file for use with a newer PythonSCAD, or discard it "
+"to start fresh here.\n"
+"\n"
+"Session file:\n"
+"%1"
+msgstr ""
+"Выйти, чтобы сохранить файл сеанса для более новой версии PythonSCAD, или "
+"отменить его и начать заново здесь.\n"
+"\n"
+"Файл сеанса:\n"
+"%1"
+
+#: src/gui/TabManager.cc:1884
+msgid "Exit"
+msgstr "Выйти"
+
+#: src/gui/TabManager.cc:1885
+msgid "Discard session"
+msgstr "Отменить сеанс"
+
+#: src/gui/TabManager.cc:1905
+msgid ""
+"Could not open the session file for reading:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Starting with a fresh session."
+msgstr ""
+"Не удалось открыть файл сеанса для чтения:\n"
+"%1\n"
+"\n"
+"%2\n"
+"\n"
+"Начинаем с нового сеанса."
+
+#: src/gui/TabManager.cc:1912
+msgid ""
+"The session file is corrupt or unreadable:\n"
+"%1\n"
+"\n"
+"The file has not been deleted — you may inspect it manually.\n"
+"Starting with a fresh session."
+msgstr ""
+"Файл сеанса повреждён или нечитаем:\n"
+"%1\n"
+"\n"
+"Файл не удалён — вы можете проверить его вручную.\n"
+"Начинаем с нового сеанса."
+
+#: src/gui/TabManager.cc:1940
+msgid ""
+"The session file uses an old format (version %1) that cannot be migrated to "
+"the current format (version %2). Starting with a fresh session."
+msgstr ""
+"Файл сеанса использует старый формат (версия %1), который нельзя "
+"преобразовать в текущий формат (версия %2). Начинаем с нового сеанса."
+
+#: src/gui/TabManager.cc:2182
+msgid "%1 file(s) could not be found on disk."
+msgstr "Не удалось найти на диске %1 файл(ов)."
+
+#: src/gui/TabManager.cc:2184
+msgid ""
+"The session contents were restored, but the file paths are stale.\n"
+"Use Save As to pick a new location."
+msgstr ""
+"Содержимое сеанса восстановлено, но пути к файлам устарели.\n"
+"Используйте «Сохранить как», чтобы выбрать новое расположение."
+
+#: src/gui/TabManager.cc:2187
+msgid "Dismiss"
+msgstr "Закрыть"
+
+#: src/gui/TabManager.cc:2300 src/gui/TabManager.cc:2453
+msgid "Failed to open file for writing"
+msgstr "Не удалось открыть файл для записи"
+
+#: src/gui/TabManager.cc:2340 src/gui/TabManager.cc:2467
+msgid "Error saving design"
+msgstr "Ошибка при сохранении проекта"
+
+#: src/gui/TabManager.cc:2352
+msgid "Save File"
+msgstr "Сохранить файл"
+
+#: src/gui/TabManager.cc:2430
+msgid "Save A Copy"
+msgstr "Сохранить копию"
+
+#: src/gui/UIUtils.cc:388
+msgid "Report issue"
+msgstr "Сообщить о проблеме"
+
+#: src/gui/UIUtils.cc:389
+msgid ""
+"Your browser has been opened to create a bug report.\n"
+"\n"
+"Environment information was added to the form automatically.\n"
+"Library and graphics information was copied to your clipboard — paste it "
+"into the \"Library & Graphics card information\" field."
+msgstr ""
+"Браузер был открыт для создания сообщения об ошибке.\n"
+"\n"
+"Информация об окружении была автоматически добавлена в форму.\n"
+"Информация о библиотеках и графике скопирована в буфер обмена — вставьте её "
+"в поле \"Library & Graphics card information\"."
+
+#: src/gui/UnsavedChangesDialog.cc:26
+msgid "Unsaved Changes"
+msgstr "Несохранённые изменения"
+
+#: src/gui/UnsavedChangesDialog.cc:42
+msgid "If you continue, these changes will be lost."
+msgstr "Если продолжить, эти изменения будут потеряны."
+
+#: src/gui/UnsavedChangesDialog.cc:46
+msgid "Press %1 to discard changes without saving."
+msgstr "Нажмите %1, чтобы отменить изменения без сохранения."
+
+#: src/gui/UnsavedChangesDialog.cc:64
+msgid "Discard Changes"
+msgstr "Отменить изменения"
+
+#: src/gui/UnsavedChangesDialog.cc:110
+msgid "Save this file"
+msgstr "Сохранить этот файл"
+
+#: src/gui/UnsavedChangesDialog.cc:131
+msgid "There is 1 file with unsaved changes:"
+msgstr "Есть 1 файл с несохранёнными изменениями:"
+
+#: src/gui/UnsavedChangesDialog.cc:133
+msgid "There are %1 files with unsaved changes:"
+msgstr "Есть %1 файл(ов) с несохранёнными изменениями:"
+
+#: src/gui/ViewportControl.cc:204 src/gui/ViewportControl.cc:207
+#: src/gui/ViewportControl.cc:220
+msgid "extreme values might may lead to strange behavior"
+msgstr "Экстремальные значения могут привести к странному поведению"
+
+#: src/gui/ViewportControl.cc:217
+msgid "negative distances are not supported"
+msgstr "Отрицательные расстояния не поддерживаются"
+
+#: src/io/export.cc:304
+#, c-format
+msgid "Can't open file \"%1$s\" for export"
+msgstr "Не удалось открыть файл \"%1$s\" для экспорта"
+
+#: src/io/export.cc:320
+#, c-format
+msgid "\"%1$s\" write error. (Disk full?)"
+msgstr "Ошибка записи: \"%1$s\". (Диск переполнен?)"
+
+#: src/openscad_gui.cc:193 src/openscad_gui.cc:833 src/openscad_gui.cc:863
+msgid "PythonSCAD"
+msgstr "PythonSCAD"
+
+#: src/openscad_gui.cc:194
+msgid "Recovered session data was found."
+msgstr "Найдены восстановленные данные сеанса."
+
+#: src/openscad_gui.cc:195
+msgid "Restore"
+msgstr "Восстановить"
+
+#: src/openscad_gui.cc:197
+msgid "Discard recovery only"
+msgstr "Отменить только восстановление"
+
+#: src/openscad_gui.cc:198
+msgid "Start fresh"
+msgstr "Начать заново"
+
+#: src/openscad_gui.cc:199
+msgid "Show File"
+msgstr "Показать файл"
+
+#: src/openscad_gui.cc:729
+msgid ""
+"PythonSCAD is already running. The existing window was brought to the front; "
+"this process exits."
+msgstr ""
+"PythonSCAD уже запущен. Существующее окно выведено на передний план; этот "
+"процесс завершается."
+
+#: src/openscad_gui.cc:733
+msgid ""
+"PythonSCAD is already running. An open request for the requested design "
+"file(s) was sent to that instance; this process exits."
+msgstr ""
+"PythonSCAD уже запущен. Запрос на открытие указанного файла(ов) проекта "
+"отправлен в ту копию; этот процесс завершается."
+
+#: src/openscad_gui.cc:834
+msgid ""
+"Could not create the application configuration directory required for "
+"session data and single-instance locking:\n"
+"\n"
+"%1"
+msgstr ""
+"Не удалось создать каталог конфигурации приложения, необходимый для данных "
+"сеанса и блокировки единственного экземпляра:\n"
+"\n"
+"%1"
+
+#: src/openscad_gui.cc:865
+msgid ""
+"PythonSCAD is already running but is not responding. The old PythonSCAD "
+"process must be closed to open a new window."
+msgstr ""
+"PythonSCAD уже запущен, но не отвечает. Старый процесс PythonSCAD нужно "
+"закрыть, чтобы открыть новое окно."
+
+#: src/openscad_gui.cc:868
+msgid ""
+"Try again if the running instance may have recovered, or close it to start a "
+"new one."
+msgstr ""
+"Повторите попытку, если запущенная копия могла восстановиться, или закройте "
+"её, чтобы запустить новую."
+
+#: src/openscad_gui.cc:870
+msgid "Close PythonSCAD"
+msgstr "Закрыть PythonSCAD"
+
+#: examples
+msgid "Advanced"
+msgstr "Дополнительные"
+
+#: examples
+msgid "Basics"
+msgstr "Примитивы"
+
+#: examples
+msgid "Old"
+msgstr "Устаревшие"
+
+#: examples
+msgid "GCode"
+msgstr "GCode"
+
+#: examples
+msgid "Functions"
+msgstr "Функции"
+
+#: examples
+msgid "Parametric"
+msgstr "Параметрические"
+
+#. (itstool) path: component/summary
+#: pythonscad.appdata.xml.in2:6
+msgid "Design 3D models with Python — script-based CAD with live preview"
+msgstr ""
+"Проектируйте 3D-модели на Python — скриптовое CAD с живым предпросмотром"
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:20
+msgid ""
+"PythonSCAD is a script-based 3D modeling application with a full GUI. Write "
+"parametric, engineering-oriented models in Python, preview them live, and "
+"export to STL, 3MF, and other formats for 3D printing and manufacturing."
+msgstr ""
+"PythonSCAD — это приложение для 3D-моделирования на основе скриптов с "
+"полноценным графическим интерфейсом. Создавайте параметрические инженерные "
+"модели на Python, просматривайте их в реальном времени и экспортируйте в "
+"STL, 3MF и другие форматы для 3D-печати и производства."
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:21
+msgid ""
+"Unlike artistic modeling tools such as Blender, PythonSCAD focuses on "
+"precise, repeatable CAD workflows driven by code. Solids are first-class "
+"values: compose models with Python, use pip packages, and iterate quickly "
+"with instant visual feedback in the 3D preview."
+msgstr ""
+"В отличие от художественных инструментов моделирования, таких как Blender, "
+"PythonSCAD ориентирован на точные, повторяемые CAD-процессы, управляемые "
+"кодом. Тела — полноценные значения: создавайте модели на Python, используйте "
+"пакеты pip и быстро итерируйте с мгновенной визуальной обратной связью в 3D-"
+"предпросмотре."
+
+#. (itstool) path: description/p
+#: pythonscad.appdata.xml.in2:22
+msgid ""
+"PythonSCAD is also a rewarding way to learn programming — a few lines of "
+"Python can produce a model you can hold in your hand after 3D printing. "
+"OpenSCAD scripts remain supported alongside native Python."
+msgstr ""
+"PythonSCAD — также отличный способ изучить программирование: несколько строк "
+"Python могут создать модель, которую можно удержать в руке после 3D-печати. "
+"Скрипты OpenSCAD по-прежнему поддерживаются наряду с нативным Python."
+
+#~ msgid "Network Import List"
+#~ msgstr "Список сетевого импорта"
+
+#~ msgid "micron"
+#~ msgstr "микрон"
+
+#~ msgid "millimeter"
+#~ msgstr "миллиметр"
+
+#~ msgid "centimeter"
+#~ msgstr "сантиметр"
+
+#~ msgid "meter"
+#~ msgstr "метр"
+
+#~ msgid "inch"
+#~ msgstr "дюйм"
+
+#~ msgid "foot"
+#~ msgstr "фут"
+
+#~ msgid "model"
+#~ msgstr "модель"
+
+#~ msgid "none"
+#~ msgstr "нет"
+
+#~ msgid "selected-only"
+#~ msgstr "только-выбранный"
+
+#~ msgid "a6"
+#~ msgstr "a6"
+
+#~ msgid "a5"
+#~ msgstr "a5"
+
+#~ msgid "a4"
+#~ msgstr "a4"
+
+#~ msgid "a3"
+#~ msgstr "a3"
+
+#~ msgid "letter"
+#~ msgstr "letter"
+
+#~ msgid "legal"
+#~ msgstr "legal"
+
+#~ msgid "tabloid"
+#~ msgstr "tabloid"
+
+#~ msgid "landscape"
+#~ msgstr "альбомная"
+
+#~ msgid "auto"
+#~ msgstr "авто"
+
+#~ msgid "ResetSampleText"
+#~ msgstr "Сбросить пример текста"
+
+#, fuzzy
+#~ msgid "Preview"
+#~ msgstr "&Предпросмотр"
+
+#~ msgid "Export as &AMF..."
+#~ msgstr "Экспортировать в &AMF..."
+
+#~ msgid "E&xport"
+#~ msgstr "&Экспортировать"
+
+#~ msgid "Features"
+#~ msgstr "Функции"
+
+#~ msgid "ViewportControlWidget"
+#~ msgstr "Управление вьюпортом"
+
+#, c-format
+#~ msgid "axis-%d"
+#~ msgstr "ось-%d"
+
+#, c-format
+#~ msgid "axis-inverted-%d"
+#~ msgstr "ось-инвертированная-%d"
+
+#~ msgid "%1 Files (*%2)"
+#~ msgstr "Файлы %1 (*%2)"
+
+#~ msgid "Export CSG File"
+#~ msgstr "Экспортировать файл CSG"
+
+#~ msgid "CSG Files (*.csg)"
+#~ msgstr "Файлы CSG (*.csg)"
+
+#~ msgid "Export Image"
+#~ msgstr "Экспортировать изображение"
+
+#~ msgid "PNG Files (*.png)"
+#~ msgstr "Файлы PNG (*.png)"
+
+#, fuzzy
+#~ msgid "Error-&Log"
+#~ msgstr "Журнал ошибок"
+
+#~ msgid "Script-based 3D modeling app with Python support"
+#~ msgstr "Твердотельная 3D-САПР для программистов"
+
+#~ msgid ""
+#~ "PythonSCAD is a software for creating solid 3D CAD models. Unlike most "
+#~ "free software for creating 3D models (such as Blender) it does not focus "
+#~ "on the artistic aspects of 3D modelling but instead on the CAD aspects. "
+#~ "Thus it might be the application you are looking for when you are "
+#~ "planning to create 3D models of machine parts but pretty sure is not what "
+#~ "you are looking for when you are more interested in creating computer-"
+#~ "animated movies."
+#~ msgstr ""
+#~ "PythonSCAD — это приложение для создания трёхмерных моделей САПР. В "
+#~ "отличие от большинства аналогичных свободных программ (например, "
+#~ "Blender), в PythonSCAD основной упор сделан не на художественных аспектах "
+#~ "моделирования, а на автоматизации проектирования. Другими словами, "
+#~ "PythonSCAD больше подходит для изготовления трёхмерных моделей "
+#~ "механизмов, чем для создания компьютерной анимации. "
+
+#~ msgid ""
+#~ "PythonSCAD is not an interactive modeller. Instead it is something like a "
+#~ "3D-compiler that reads in a script file that describes the object and "
+#~ "renders the 3D model from this script file. This gives you (the designer) "
+#~ "full control over the modelling process and enables you to easily change "
+#~ "any step in the modelling process or make designs that are defined by "
+#~ "configurable parameters."
+#~ msgstr ""
+#~ "PythonSCAD не является интерактивным редактором моделей. Это скорее "
+#~ "компилятор, который считывает описывающий объект скрипт и отрисовывает "
+#~ "соответствующую модель. Это расширяет возможности моделирования и "
+#~ "позволяет легко изменить любой из этапов этого процесса. Вы можете "
+#~ "создавать любые модели на основе настраиваемых параметров."
+
+#~ msgid ""
+#~ "PythonSCAD provides two main modelling techniques: First there is "
+#~ "constructive solid geometry (aka CSG) and second there is extrusion of 2D "
+#~ "outlines. As data exchange format for this 2D outlines Autocad DXF files "
+#~ "are used. In addition to 2D paths for extrusion it is also possible to "
+#~ "read design parameters from DXF files. Besides DXF files PythonSCAD can "
+#~ "read and create 3D models in the STL and OFF file formats."
+#~ msgstr ""
+#~ "PythonSCAD предлагает два основных метода моделирования: конструктивная "
+#~ "сплошная геометрия и экструзия. Для задания двухмерных контуров "
+#~ "используются файлы Autocad DXF. В дополнение к двухмерному пути "
+#~ "экструзии, возможно чтение проектных параметров из файлов DX. Помимо "
+#~ "файлов DXF, PythonSCAD может читать и создавать 3D-модели в форматах STL "
+#~ "и OFF."
+
+#~ msgid "PythonSCAD Font List"
+#~ msgstr "Список шрифтов, доступных в PythonSCAD"
+
+#~ msgid "Copy to Clipboard"
+#~ msgstr "Скопировать в буфер"
+
+#~ msgid "Filter:"
+#~ msgstr "Фильтр:"
+
+#~ msgid ""
+#~ "<html><head/><body><p>This list shows the fonts currently registered with "
+#~ "OpenSCAD.</p><p>Example:</p><pre style=\" margin-top:12px; margin-"
+#~ "bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+#~ "indent:0px;\"><span style=\" font-family:'Courier New,courier';\">  "
+#~ "text(&quot;OpenSCAD&quot;, font = &quot;DejaVu Sans&quot;);</span></"
+#~ "pre><pre style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; "
+#~ "margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" "
+#~ "font-family:'Courier New,courier';\">  text(&quot;OpenSCAD&quot;, font = "
+#~ "&quot;Liberation Sans:style=Italic&quot;);</span></pre></body></html>"
+#~ msgstr ""
+#~ "<html><head/><body><p>В этом списке перечислены шрифты, которые можно "
+#~ "использовать в OpenSCAD.</p><p>Пример кода:</p><pre style=\" margin-"
+#~ "top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
+#~ "indent:0; text-indent:0px;\"><span style=\" font-family:'Courier "
+#~ "New,courier';\">  text(&quot;OpenSCAD&quot;, font = &quot;DejaVu "
+#~ "Sans&quot;);</span></pre><pre style=\" margin-top:0px; margin-"
+#~ "bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+#~ "indent:0px;\"><span style=\" font-family:'Courier New,courier';\">  "
+#~ "text(&quot;OpenSCAD&quot;, font = &quot;Liberation "
+#~ "Sans:style=Italic&quot;);</span></pre></body></html>"
+
+#~ msgid ""
+#~ "The document has been modified.\n"
+#~ "Do you really want to reload the file?"
+#~ msgstr ""
+#~ "Документ был изменён.\n"
+#~ "Перезагрузить файл?"
+
+#~ msgid "Untitled.scad"
+#~ msgstr "Безымянный.scad"
+
+#~ msgid "The document has been modified."
+#~ msgstr "Документ был изменён."
+
+#~ msgid "Do you want to save all your changes?"
+#~ msgstr "Вы хотите сохранить все свои изменения?"
+
+#~ msgid "Swap Mouse Buttons"
+#~ msgstr "Поменять кнопки мыши"
+
+#, fuzzy
+#~ msgid "Line"
+#~ msgstr "Перенос строк"
+
+#, fuzzy
+#~ msgid "Filename"
+#~ msgstr "Скопировать имя файла"
+
+#, fuzzy
+#~ msgid "Font Lists"
+#~ msgstr "Список &шрифтов"
+
+#~ msgid "Hide Editor"
+#~ msgstr "Скрыть редактор"
+
+#~ msgid "Surfaces"
+#~ msgstr "Поверхности"
+
+#~ msgid "F10"
+#~ msgstr "F10"
+
+#~ msgid "Hide Console"
+#~ msgstr "Скрыть консоль"
+
+#~ msgid "Hide Customizer"
+#~ msgstr "Скрыть настройщик"
+
+#~ msgid "Hide Error Log"
+#~ msgstr "Скрыть журнал ошибок"
+
+#~ msgid "Hide Animation Toolbar/Window"
+#~ msgstr "Скрыть анимацию"
+
+#~ msgid "Hide Viewport-Control"
+#~ msgstr "Скрыть управление вьюпортом"
+
+#~ msgid "OpenCSG"
+#~ msgstr "OpenCSG"
+
+#~ msgid "CGAL"
+#~ msgstr "CGAL"
+
+#~ msgid "Default to ASCII STL export"
+#~ msgstr "По умолчанию экспорт в ASCII STL"
+
+#~ msgid "%1"
+#~ msgstr "%1"
+
+#~ msgid "absolute"
+#~ msgstr "Абсолютные значения"
+
+#~ msgid "translate"
+#~ msgstr "Смещение"
+
+#~ msgid "rotate"
+#~ msgstr "Вращение"
+
+#~ msgid "fov"
+#~ msgstr "Поле обзора"
+
+#~ msgid "play animation"
+#~ msgstr "Запустить анимацию"
+
+#~ msgid "pause animation"
+#~ msgstr "Приостановить анимацию"
+
+#~ msgid "Upload Error"
+#~ msgstr "Ошибка загрузки"
+
+#~ msgid "Print Service not available"
+#~ msgstr "Сервис печати не доступен"
+
+#~ msgid "Enable OpenCSG"
+#~ msgstr "Включить OpenCSG"
+
+#~ msgid "Enable for OpenGL 1.x"
+#~ msgstr "Включить для OpenGL 1.x"
+
+#~ msgid ""
+#~ "Warning: You may experience OpenCSG rendering errors.\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Предупреждение: возможны ошибки рендеринга OpenCSG.\n"
+#~ "\n"
+
+#~ msgid "save preset"
+#~ msgstr "сохранить предустановку"
+
+#~ msgid "delete current preset"
+#~ msgstr "удалить выбранную предустановку"
+
+#~ msgid "add new preset"
+#~ msgstr "создать предустановку"
+
+#~ msgid "reset all parameters to the currently selected preset"
+#~ msgstr "сбросить все параметры к выбранной предустановке"
+
+#, fuzzy
+#~ msgid "Search"
+#~ msgstr "Искать строчку"
+
+#~ msgid "changes on current preset not saved"
+#~ msgstr "изменения текущей предустановки не сохранены"
+
+#~ msgid ""
+#~ "The changes on the current preset %1 are not saved yet. Do you really "
+#~ "want to reset this preset and lose your changes?"
+#~ msgstr ""
+#~ "Текущая предустановка %1 изменена, но не сохранена. Сбросить "
+#~ "предустановку с потерей изменений?"
+
+#, fuzzy
+#~ msgid "Save current preset"
+#~ msgstr "сохранить выбранную предустановку"
+
+#~ msgid "JSON file read only"
+#~ msgstr "файл JSON только для чтения"
+
+#~ msgid ""
+#~ "The current preset %1 contains changes, but is not saved yet. Do you "
+#~ "really want to change the preset and lose your changes?"
+#~ msgstr ""
+#~ "Текущая предустановка %1 изменена, но не сохранена. Выбрать другую "
+#~ "предустановку с потерей изменений?"
+
+#~ msgid "Do you want to delete the current preset?"
+#~ msgstr "Удалить выбранную предустановку?"
+
+#~ msgid "Do you want to delete the current preset '%1'?"
+#~ msgstr "Удалить выбранную предустановку «%1»?"
+
+#~ msgid "The set name  %1 already exists. Do you want overwrite it?"
+#~ msgstr "Название «%1» уже существует. Перезаписать?"
+
+#~ msgid "(not supported)"
+#~ msgstr "(не поддерживается)"
+
+#, fuzzy
+#~ msgid "ErrorLog"
+#~ msgstr "Ошибка"
+
+#, fuzzy
+#~ msgid "Find Previous"
+#~ msgstr "Искать пре&дыдущее"
+
+#, fuzzy
+#~ msgid "Some of the tabs are modified."
+#~ msgstr "Документ был изменён."
+
+#~ msgid "Saved design '%s'."
+#~ msgstr "Проект «%s» сохранён."
+
+#~ msgid "Prev."
+#~ msgstr "Пред."
+
+#~ msgid "&New"
+#~ msgstr "&Создать"
+
+#~ msgid "&Open..."
+#~ msgstr "&Открыть..."
+
+#~ msgid "Editor Type"
+#~ msgstr "Редактор"
+
+#~ msgid "Simple Editor"
+#~ msgstr "Простой редактор"
+
+#~ msgid "QScintilla Editor"
+#~ msgstr "Редактор QScintilla"
+
+#~ msgid "Allow opening multiple documents"
+#~ msgstr "Разрешить открытие нескольких документов"
+
+#~ msgid "/"
+#~ msgstr "/"
+
+#~ msgid "Untitled.csg"
+#~ msgstr "Безымянный.csg"
+
+#~ msgid "Untitled.png"
+#~ msgstr "Безымянный.png"
+
+#~ msgid "no preset selected"
+#~ msgstr "Предустановка не выбрана"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Shapes"
+#~ msgstr "Формы"
+
+#~ msgid "Untitled%1"
+#~ msgstr "Безымянный%1"
+
+#~ msgid ""
+#~ "The current tab has been modified since its last render (F6).\n"
+#~ "Do you really want to export the previous content?"
+#~ msgstr ""
+#~ "Текущая вкладка изменена после последнего рендера (F6).\n"
+#~ "Действительно экспортировать предыдущее содержимое?"
+
+#~ msgid ""
+#~ "The rendered data is from a different tab.\n"
+#~ "Do you really want to export another tab's content?"
+#~ msgstr ""
+#~ "Отрендеренные данные относятся к другой вкладке.\n"
+#~ "Действительно экспортировать содержимое другой вкладки?"

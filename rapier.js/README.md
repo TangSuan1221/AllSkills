@@ -1,0 +1,1 @@
+**⚠️ This repository has been merged into the main Rapier repository: https://github.com/dimforge/rapier (into the `typescript` directory) ⚠️**

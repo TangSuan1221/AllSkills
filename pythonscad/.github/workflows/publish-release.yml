@@ -1,0 +1,186 @@
+name: Publish Release
+
+# Triggered by the local signing script (scripts/sign-windows-release.ps1)
+# after it has signed and re-uploaded the Windows artifacts.
+#
+# This workflow:
+#   1. Downloads all release assets (signed artifacts already in place).
+#   2. Computes SHA256/SHA512 checksums and uploads the sidecar + checksums.txt.
+#   3. Removes the pre-release flag, making the release publicly visible.
+#
+# It can also be triggered manually from the GitHub Actions UI for re-runs
+# (e.g. if a checksum file was missing or the release needs to be republished).
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release tag to publish (leave empty to find latest pre-release)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write # zizmor: ignore[excessive-permissions] tracked in #613
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve release tag
+        id: resolve
+        uses: actions/github-script@v9
+        env:
+          INPUT_RELEASE_TAG: ${{ github.event.inputs.release_tag }}
+        with:
+          script: |
+            const inputTag = process.env.INPUT_RELEASE_TAG;
+
+            let release;
+            let releaseTag;
+
+            if (inputTag) {
+              try {
+                const { data: rel } = await github.rest.repos.getReleaseByTag({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  tag: inputTag,
+                });
+                release = rel;
+                releaseTag = inputTag;
+              } catch (error) {
+                core.setFailed(`Release not found for tag: ${inputTag}`);
+                return;
+              }
+            } else {
+              const { data: releases } = await github.rest.repos.listReleases({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                per_page: 10,
+              });
+
+              release = releases.find(r => r.prerelease || r.draft);
+              if (!release) {
+                core.setFailed('No pre-release or draft release found. Pass release_tag explicitly.');
+                return;
+              }
+              releaseTag = release.tag_name;
+            }
+
+            console.log(`📦 Publishing release: ${releaseTag} (id ${release.id})`);
+            core.setOutput('release_id', release.id);
+            core.setOutput('release_tag', releaseTag);
+            core.setOutput('release_url', release.html_url);
+
+      - name: Download all release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ steps.resolve.outputs.release_tag }}
+        run: |
+          mkdir -p release-assets
+          cd release-assets
+          gh release download "$RELEASE_TAG" -R "${{ github.repository }}"
+          echo "Downloaded assets:"
+          ls -lh
+
+      - name: Verify Windows artifact signatures
+        run: |
+          set -e
+          if ! command -v osslsigncode &>/dev/null; then
+            sudo apt-get install -y --no-install-recommends osslsigncode
+          fi
+          shopt -s nullglob
+          exes=(release-assets/*-Installer.exe)
+          if [ ${#exes[@]} -eq 0 ]; then
+            echo "No Windows installer found — skipping signature check."
+            exit 0
+          fi
+          failed=()
+          for f in "${exes[@]}"; do
+            echo "Verifying: $(basename "$f")"
+            if osslsigncode verify -in "$f" > /tmp/osslsigncode.out 2>&1; then
+              echo "  ✅ Valid signature"
+            else
+              cat /tmp/osslsigncode.out
+              echo "  ❌ Invalid or missing signature"
+              failed+=("$(basename "$f")")
+            fi
+          done
+          if [ ${#failed[@]} -gt 0 ]; then
+            echo ""
+            echo "ERROR: Unsigned or improperly signed artifacts: ${failed[*]}"
+            echo "Run scripts/sign-windows-release.ps1 before triggering this workflow."
+            exit 1
+          fi
+          echo "All Windows installers have valid Authenticode signatures."
+
+      - name: Compute and upload checksums
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ steps.resolve.outputs.release_tag }}
+        run: |
+          set -e
+          cd release-assets
+
+          skip_suffixes='.sha256 .sha512 .asc'
+          CHECKSUMS_TXT="checksums.txt"
+          SHA256_TMP=$(mktemp)
+          SHA512_TMP=$(mktemp)
+          printf '# SHA256\n' > "$SHA256_TMP"
+          printf '# SHA512\n' > "$SHA512_TMP"
+
+          for f in *; do
+            [ -f "$f" ] || continue
+            base=$(basename "$f")
+            skip=
+            for suf in $skip_suffixes; do
+              case "$base" in *"$suf") skip=1; break ;; esac
+            done
+            [ "$base" = "$CHECKSUMS_TXT" ] && skip=1
+            [ -n "$skip" ] && continue
+
+            echo "Hashing: $base"
+            sha256sum "$f" | tee "${f}.sha256" | awk -v b="$base" '{print $1 "  " b}' >> "$SHA256_TMP"
+            sha512sum "$f" | tee "${f}.sha512" | awk -v b="$base" '{print $1 "  " b}' >> "$SHA512_TMP"
+          done
+
+          cat "$SHA256_TMP" "$SHA512_TMP" > "$CHECKSUMS_TXT"
+          rm -f "$SHA256_TMP" "$SHA512_TMP"
+
+          echo "--- $CHECKSUMS_TXT ---"
+          cat "$CHECKSUMS_TXT"
+
+          shopt -s nullglob
+          uploads=()
+          for x in *.sha256 *.sha512; do uploads+=( "$x" ); done
+          [ -f "$CHECKSUMS_TXT" ] && uploads+=( "$CHECKSUMS_TXT" )
+          if [ ${#uploads[@]} -gt 0 ]; then
+            gh release upload "$RELEASE_TAG" "${uploads[@]}" -R "${{ github.repository }}" --clobber
+          fi
+
+      - name: Publish release
+        uses: actions/github-script@v9
+        env:
+          RELEASE_ID: ${{ steps.resolve.outputs.release_id }}
+          RELEASE_TAG: ${{ steps.resolve.outputs.release_tag }}
+          RELEASE_URL: ${{ steps.resolve.outputs.release_url }}
+        with:
+          # Use bot account PAT so the resulting `release: released` event
+          # can trigger downstream workflows (e.g. publish-to-pypi.yml).
+          # The default GITHUB_TOKEN cannot trigger other workflows.
+          github-token: ${{ secrets.RELEASE_TOKEN }}
+          script: |
+            const releaseId = Number(process.env.RELEASE_ID);
+            const releaseTag = process.env.RELEASE_TAG;
+            const releaseUrl = process.env.RELEASE_URL;
+
+            await github.rest.repos.updateRelease({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              release_id: releaseId,
+              draft: false,
+              prerelease: false,
+              make_latest: 'true',
+            });
+
+            console.log(`✅ Release ${releaseTag} published successfully!`);
+            console.log(`🔗 ${releaseUrl}`);

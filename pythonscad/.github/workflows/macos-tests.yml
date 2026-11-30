@@ -1,0 +1,146 @@
+name: macOS Experimental Tests
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      debug_enabled:
+        type: boolean
+        description: 'Run the build with ssh debugging enabled'
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build_and_test:
+    strategy:
+      matrix:
+        os: [macos-26]
+        # Intel (macos-15-intel) is no longer usable: Homebrew 6.0 dropped Intel
+        # bottles (Tier 3, Sep 2026), so installs compile from source and hit
+        # the 90-minute job timeout. See #1026.
+        # Use upstream's OSMesa backend for offscreen CI rendering rather
+        # than Apple's software renderer (openscad/openscad#7074).
+    runs-on:  ${{ matrix.os }}
+    name: ${{ matrix.os }} qt6
+    # If it's not done in 90 minutes, something is wrong.
+    # Default is 6 hours, which is a bit long to wait.
+    timeout-minutes: 90
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v7
+      with:
+        submodules: 'recursive'
+        persist-credentials: false
+    - name: Fetch tags for version detection
+      run: |
+        git fetch --unshallow --tags || git fetch --tags
+        git describe --tags --always --dirty
+    - name: Setup (detached) tmate ssh session if enabled
+      if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
+      uses: mxschmitt/action-tmate@v3
+      timeout-minutes: 15
+      with:
+        detached: true
+        limit-access-to-actor: true
+    - name: Workaround for https://github.com/actions/runner-images/issues/9966
+      run: |
+        brew unlink python3
+        brew link --overwrite python3
+    - name: Install dependencies
+      env:
+        # Also setdefault'd in get-dependencies.py for non-CI callers (#1132).
+        HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: 1
+      run: |
+        ./scripts/get-dependencies.py --yes --profile pythonscad-qt6
+        brew install openscad/homebrew-tap/osmesa
+        test -x "$(tr -d '\n' < third_party/macos-pyqt6-qt/prefix)/bin/qmake"
+    - name: Install Python test dependencies (IPython + pexpect for --ipython tests)
+      run: |
+        # Homebrew Python on macOS is "externally managed" (PEP 668),
+        # so we go through pip --break-system-packages with a fallback
+        # to plain pip for older runner images. ipython and pexpect
+        # need to be importable by the *system* python3 because that
+        # is what the embedded interpreter resolves at runtime.
+        #
+        # `ipython>=9,<10` matches the bundle dependency group in
+        # `pyproject.toml`. We deliberately exercise the same
+        # major version that binary bundles (AppImage / .app /
+        # Windows installer) and the published pip wheel ship, so
+        # CI catches regressions in the version users actually run.
+        python3 -m pip install --break-system-packages --upgrade 'ipython>=9,<10' pexpect \
+          || python3 -m pip install --upgrade 'ipython>=9,<10' pexpect
+    - name: Build OpenSCAD
+      run: |
+        mkdir build
+        cd build
+        QT_PREFIX="$(tr -d '\n' < ../third_party/macos-pyqt6-qt/prefix)"
+        cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_UNITY_BUILD=OFF -DEXPERIMENTAL=ON -DSNAPSHOT=ON -DUSE_CCACHE=OFF -DUSE_BUILTIN_OPENCSG=ON -DENABLE_LIBFIVE=ON \
+          -DCMAKE_PREFIX_PATH="${QT_PREFIX};/opt/homebrew" \
+          -DENABLE_OSMESA=ON -DDEFAULT_OFFSCREEN_CONTEXT=osmesa
+        export NUMCPU=$(($(sysctl -n hw.ncpu) * 3 / 2))
+        make -j$NUMCPU
+        "$QT_PREFIX/bin/macdeployqt" pythonscad.app -no-strip
+    - name: Verify OSMesa offscreen rendering
+      run: |
+        build/pythonscad.app/Contents/MacOS/pythonscad --info > /tmp/pythonscad-gl-info.txt 2>&1
+        cat /tmp/pythonscad-gl-info.txt
+        grep -F 'GL context creator: OSMesa' /tmp/pythonscad-gl-info.txt
+        # The regression stays enabled with the replacement renderer (#1190).
+        cd build
+        ctest --show-only=json-v1 -R '^previewtest_skin_rotate_extrude-tests$' > /tmp/skin-tests.json
+        python3 - <<'PY'
+        import json
+        with open('/tmp/skin-tests.json') as stream:
+            tests = json.load(stream)['tests']
+        assert len(tests) == 1, tests
+        assert not any(p['name'] == 'DISABLED' and p['value'] for p in tests[0]['properties']), tests
+        PY
+    - name: Run macOS sanity check
+      run: |
+        # Run sanity check to validate deployment targets of bundled libraries.
+        # Skip architecture and minos checks: test builds are single-arch and
+        # use Homebrew Python, whose Tahoe bottle stamps minos 26.0. The 15.0
+        # floor is enforced on the macos-15 release job, not here.
+        python3 ./scripts/macosx-sanity-check.py --skip-arch-check --allow-homebrew-deps \
+          --skip-deployment-target-check \
+          build/pythonscad.app/Contents/MacOS/pythonscad
+    - name: Verify Python setup
+      run: |
+        echo "=== Checking pythonscad-python symlink ==="
+        ls -l build/pythonscad.app/Contents/MacOS/pythonscad-python
+        echo ""
+        echo "=== Verifying bundled Python framework ==="
+        if [ -d build/pythonscad.app/Contents/Frameworks/Python.framework ]; then
+          echo "✓ Python.framework is bundled in app"
+        else
+          echo "✗ Python.framework NOT bundled - app won't be portable!"
+        fi
+        echo ""
+        echo "=== Testing simple Python execution ==="
+        echo 'from openscad import *; print("Python module loaded"); cube(10).show()' > /tmp/test.py
+        build/pythonscad.app/Contents/MacOS/pythonscad /tmp/test.py -o /tmp/test.png --render --trust-python
+    - name: Run Test Suite
+      # Disable pdf export test on macOS because Cairo >= 1.18 on Homebrew uses the
+      # Quartz backend which doesn't have the Liberation Sans font we use.
+      run: |
+        cd build
+        export NUMCPU=$(($(sysctl -n hw.ncpu) * 3 / 2))
+        ctest -j$NUMCPU -E pdfexporttest --output-on-failure
+    - name: Upload Test Result Report
+      uses: actions/upload-artifact@v7
+      if: ${{ always() }}
+      with:
+        name: Test Result Report (MacOS ${{ matrix.os }})
+        path: |
+          build/Testing/Temporary/*_report.html
+          build/Testing/Temporary/LastTest.log

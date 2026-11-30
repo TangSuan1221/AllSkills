@@ -1,0 +1,10 @@
+[book]
+authors = ["Carson Katri"]
+language = "en"
+src = "src"
+title = "Geometry Script"
+
+[output.html]
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["style.css"]
